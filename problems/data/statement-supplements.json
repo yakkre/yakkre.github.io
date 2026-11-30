@@ -6241,6 +6241,78 @@
       "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
       "sourceSha256": "2e885cc4764a5c4920cddc2399af166eb6e6b384bb481ccc17f2535d48922c38",
       "verified": "2026-11-30"
+    },
+    "usamo:2002:1": {
+      "text": "Let $S$ be a set with $2002$ elements, and let $N$ be an integer with $0 \\leq N \\leq 2^{2002}$. Prove that it is possible to color every subset of $S$ either black or white so that the following conditions hold:\n\n(a) the union of any two white subsets is white;\n\n(b) the union of any two black subsets is black;\n\n(c) there are exactly $N$ white subsets.\n\nProposed by Gabriel Carroll.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2002-notes.tex",
+      "sourceYear": 2002,
+      "sourceProblem": "1",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2002/1",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "2ff069188cd46424eddffcea4f9966dbd44a16e1a8c8d31a3a5ad3ce1ba793b4",
+      "verified": "2026-11-30"
+    },
+    "usamo:2002:2": {
+      "text": "Let $ABC$ be a triangle such that \\[ \\left( \\cot \\frac{A}{2} \\right)^2 + \\left( 2\\cot \\frac{B}{2} \\right)^2 + \\left( 3\\cot \\frac{C}{2} \\right)^2 = \\left( \\frac{6s}{7r} \\right)^2, \\] where $s$ and $r$ denote its semiperimeter and its inradius, respectively. Prove that triangle $ABC$ is similar to a triangle $T$ whose side lengths are all positive integers with no common divisors and determine these integers.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2002-notes.tex",
+      "sourceYear": 2002,
+      "sourceProblem": "2",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2002/2",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "2ff069188cd46424eddffcea4f9966dbd44a16e1a8c8d31a3a5ad3ce1ba793b4",
+      "verified": "2026-11-30"
+    },
+    "usamo:2002:3": {
+      "text": "Prove that any monic polynomial (a polynomial with leading coefficient $1$) of degree $n$ with real coefficients is the average of two monic polynomials of degree $n$ with $n$ real roots.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2002-notes.tex",
+      "sourceYear": 2002,
+      "sourceProblem": "3",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2002/3",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "2ff069188cd46424eddffcea4f9966dbd44a16e1a8c8d31a3a5ad3ce1ba793b4",
+      "verified": "2026-11-30"
+    },
+    "usamo:2002:4": {
+      "text": "Determine all functions $f \\colon \\mathbb{R} \\to \\mathbb{R}$ such that \\[ f(x^2 - y^2) = x f(x) - y f(y) \\] for all pairs of real numbers $x$ and $y$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2002-notes.tex",
+      "sourceYear": 2002,
+      "sourceProblem": "4",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2002/4",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "2ff069188cd46424eddffcea4f9966dbd44a16e1a8c8d31a3a5ad3ce1ba793b4",
+      "verified": "2026-11-30"
+    },
+    "usamo:2002:5": {
+      "text": "Let $a$, $b$ be integers greater than $2$. Prove that there exists a positive integer $k$ and a finite sequence $n_1, n_2, \\dots, n_k$ of positive integers such that $n_1 = a$, $n_k = b$, and $n_i n_{i+1}$ is divisible by $n_i + n_{i+1}$ for each $i$ ($1 \\leq i < k$).\n\nProposed by Gabriel Carroll.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2002-notes.tex",
+      "sourceYear": 2002,
+      "sourceProblem": "5",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2002/5",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "2ff069188cd46424eddffcea4f9966dbd44a16e1a8c8d31a3a5ad3ce1ba793b4",
+      "verified": "2026-11-30"
+    },
+    "usamo:2002:6": {
+      "text": "I have an $n \\times n$ sheet of stamps, from which I've been asked to tear out blocks of three adjacent stamps in a single row or column. (I can only tear along the perforations separating adjacent stamps, and each block must come out of the sheet in one piece.) Let $b(n)$ be the smallest number of blocks I can tear out and make it impossible to tear out any more blocks. Prove that there are real constants $c$ and $d$ such that \\[ \\frac{1}{7} n^2 - cn \\leq b(n) \\leq \\frac{1}{5} n^2 + dn \\] for all $n > 0$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2002-notes.tex",
+      "sourceYear": 2002,
+      "sourceProblem": "6",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2002/6",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "2ff069188cd46424eddffcea4f9966dbd44a16e1a8c8d31a3a5ad3ce1ba793b4",
+      "verified": "2026-11-30"
     }
   }
 }

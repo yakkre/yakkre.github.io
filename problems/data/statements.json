@@ -1946,32 +1946,56 @@
       "transcription": "Mathematically equivalent wording and normalized LaTeX; matched to the complete printed statement."
     },
     "isl:1998:A1": {
-      "text": "Let $a_{1},a_{2},\\ldots ,a_{n}$ be positive real numbers such that $a_{1}+a_{2}+\\cdots +a_{n}<1$. Prove that\n\n\\[ \\frac{a_{1} a_{2} \\cdots a_{n} \\left[ 1 - (a_{1} + a_{2} + \\cdots + a_{n}) \\right] }{(a_{1} + a_{2} + \\cdots + a_{n})( 1 - a_{1})(1 - a_{2}) \\cdots (1 - a_{n})} \\leq \\frac{1}{ n^{n+1}}. \\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25342&length=1",
-      "archiveRow": 25342,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18486.json"
+      "text": "Let $a_1,a_2,\\ldots,a_n$ be positive real numbers such that $a_1+a_2+\\cdots+a_n<1$. Prove that\n\n\\[\\frac{a_1a_2\\cdots a_n\\left[1-(a_1+a_2+\\cdots+a_n)\\right]}{(a_1+a_2+\\cdots+a_n)(1-a_1)(1-a_2)\\cdots(1-a_n)}\\leq\\frac{1}{n^{n+1}}.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "A1",
+      "sourceFormat": "pdf",
+      "sourcePage": 309,
+      "sourceSection": "A1",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:A2": {
-      "text": "Let $r_{1},r_{2},\\ldots ,r_{n}$ be real numbers greater than or equal to 1. Prove that\n\n\\[ \\frac{1}{r_{1} + 1} + \\frac{1}{r_{2} + 1} + \\cdots +\\frac{1}{r_{n}+1} \\geq \\frac{n}{ \\sqrt[n]{r_{1}r_{2} \\cdots r_{n}}+1}. \\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25343&length=1",
-      "archiveRow": 25343,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18487.json"
+      "text": "Let $r_1,r_2,\\ldots,r_n$ be real numbers greater than or equal to $1$. Prove that\n\n\\[\\frac1{r_1+1}+\\frac1{r_2+1}+\\cdots+\\frac1{r_n+1}\\geq\\frac{n}{\\sqrt[n]{r_1r_2\\cdots r_n}+1}.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 310,
+      "sourceSection": "A2",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:A3": {
-      "text": "Let $x,y$ and $z$ be positive real numbers such that $xyz=1$. Prove that\n\n\\[\n\\frac{x^{3}}{(1 + y)(1 + z)}+\\frac{y^{3}}{(1 + z)(1 + x)}+\\frac{z^{3}}{(1 + x)(1 + y)}\n\\geq \\frac{3}{4}.\n\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25344&length=1",
-      "archiveRow": 25344,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18488.json"
+      "text": "Let $x,y$ and $z$ be positive real numbers such that $xyz=1$. Prove that\n\n\\[\\frac{x^3}{(1+y)(1+z)}+\\frac{y^3}{(1+z)(1+x)}+\\frac{z^3}{(1+x)(1+y)}\\geq\\frac34.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 312,
+      "sourceSection": "A3",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:A4": {
-      "text": "For any two nonnegative integers $n$ and $k$ satisfying $n\\geq k$, we define the number $c(n,k)$ as follows:\n\n• $c\\left(n,0\\right)=c\\left(n,n\\right)=1$ for all $n\\geq 0$;\n\n• $c\\left(n+1,k\\right)=2^{k}c\\left(n,k\\right)+c\\left(n,k-1\\right)$ for $n\\geq k\\geq 1$.\n\nProve that $c\\left(n,k\\right)=c\\left(n,n-k\\right)$ for all $n\\geq k\\geq 0$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25345&length=1",
-      "archiveRow": 25345,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18489.json"
+      "text": "Let $n\\geq k\\geq0$ be integers. The numbers $c(n,k)$ are defined as follows:\n\n\\[\\begin{aligned}c(n,0)&=c(n,n)=1\\quad n\\geq0;\\\\ c(n+1,k)&=2^kc(n,k)+c(n,k-1)\\quad n\\geq k\\geq1.\\end{aligned}\\]\n\nProve that $c(n,k)=c(n,n-k)$ for all $n\\geq k\\geq0$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "A4",
+      "sourceFormat": "pdf",
+      "sourcePage": 314,
+      "sourceSection": "A4",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:A5": {
       "text": "Determine the least possible value of $f(1998),$ where $f:\\Bbb{N}\\to \\Bbb{N}$ is a function such that for all $m,n\\in {\\Bbb N}$,\n\n\\[f\\left( n^{2}f(m)\\right) =m\\left( f(n)\\right) ^{2}. \\]",
@@ -1983,32 +2007,56 @@
       "retrieved": "2026-10-25"
     },
     "isl:1998:C1": {
-      "text": "A rectangular array of numbers is given. In each row and each column, the sum of all numbers is an integer. Prove that each nonintegral number $x$ in the array can be changed into either $\\lceil x\\rceil $ or $\\lfloor x\\rfloor $ so that the row-sums and column-sums remain unchanged. (Note that $\\lceil x\\rceil $ is the least integer greater than or equal to $x$, while $\\lfloor x\\rfloor $ is the greatest integer less than or equal to $x$.)",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25352&length=1",
-      "archiveRow": 25352,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18499.json"
+      "text": "A rectangular array of numbers is given. In each row and each column, the sum of all numbers is an integer. Prove that each nonintegral number $x$ in the array can be changed to either $\\lceil x\\rceil$ or $\\lfloor x\\rfloor$ so that the row-sums and column-sums remain unchanged. (Note that $\\lceil x\\rceil$ is the least integer greater than or equal to $x$, while $\\lfloor x\\rfloor$ is the greatest integer less than or equal to $x$.)",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "C1",
+      "sourceFormat": "pdf",
+      "sourcePage": 331,
+      "sourceSection": "C1",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:C2": {
-      "text": "Let $n$ be an integer greater than 2. A positive integer is said to be attainable if it is 1 or can be obtained from 1 by a sequence of operations with the following properties:\n\n1.) The first operation is either addition or multiplication.\n\n2.) Thereafter, additions and multiplications are used alternately.\n\n3.) In each addition, one can choose independently whether to add 2 or $n$\n\n4.) In each multiplication, one can choose independently whether to multiply by 2 or by $n$.\n\nA positive integer which cannot be so obtained is said to be unattainable.\n\na.) Prove that if $n\\geq 9$, there are infinitely many unattainable positive integers.\n\nb.) Prove that if $n=3$, all positive integers except 7 are attainable.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25353&length=1",
-      "archiveRow": 25353,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18500.json"
+      "text": "Let $n$ be an integer greater than $2$. A positive integer is said to be attainable if it is $1$ or can be obtained from $1$ by a sequence of operations with the following properties:\n\n1. The first operation is either addition or multiplication.\n\n2. Thereafter, additions and multiplications are used alternately.\n\n3. In each addition, one can choose independently whether to add $2$ or $n$.\n\n4. In each multiplication, one can choose independently whether to multiply by $2$ or by $n$.\n\nA positive integer which cannot be so obtained is said to be unattainable.\n\n(a) Prove that if $n\\geq9$, there are infinitely many unattainable positive integers.\n\n(b) Prove that if $n=3$, all positive integers except $7$ are attainable.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "C2",
+      "sourceFormat": "pdf",
+      "sourcePage": 332,
+      "sourceSection": "C2",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:C3": {
-      "text": "Cards numbered 1 to 9 are arranged at random in a row. In a move, one may choose any block of consecutive cards whose numbers are in ascending or descending order, and switch the block around. For example, 9 1 $\\underline{6\\ 5\\ 3}$ $2\\ 7\\ 4\\ 8$ may be changed to $9 1$ $\\underline{3\\ 5\\ 6}$ $2\\ 7\\ 4\\ 8$. Prove that in at most 12 moves, one can arrange the 9 cards so that their numbers are in ascending or descending order.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25354&length=1",
-      "archiveRow": 25354,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18501.json"
+      "text": "Cards numbered 1 to 9 are arranged at random in a row. In a move, one may choose any block of consecutive cards whose numbers are in ascending or descending order, and switch the block around. For example, $9\\ 1\\ \\underline{6\\ 5\\ 3}\\ 2\\ 7\\ 4\\ 8$ may be changed to $9\\ 1\\ \\underline{3\\ 5\\ 6}\\ 2\\ 7\\ 4\\ 8$. Prove that in at most 12 moves, one can arrange the 9 cards so that their numbers are in ascending or descending order.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "C3",
+      "sourceFormat": "pdf",
+      "sourcePage": 334,
+      "sourceSection": "C3",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:C4": {
-      "text": "Let $U=\\{1,2,\\ldots ,n\\}$, where $n\\geq 3$. A subset $S$ of $U$ is said to be split by an arrangement of the elements of $U$ if an element not in $S$ occurs in the arrangement somewhere between two elements of $S$. For example, 13542 splits $\\{1,2,3\\}$ but not $\\{3,4,5\\}$. Prove that for any $n-2$ subsets of $U$, each containing at least 2 and at most $n-1$ elements, there is an arrangement of the elements of $U$ which splits all of them.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25355&length=1",
-      "archiveRow": 25355,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18502.json"
+      "text": "Let $U=\\{1,2,\\ldots,n\\}$, where $n\\geq3$. A subset $S$ of $U$ is said to be split by an arrangement of the elements of $U$ if an element not in $S$ occurs in the arrangement somewhere between two elements of $S$. For example, $13542$ splits $\\{1,2,3\\}$ but not $\\{3,4,5\\}$. Prove that for any $n-2$ subsets of $U$, each containing at least $2$ and at most $n-1$ elements, there is an arrangement of the elements of $U$ which splits all of them.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "C4",
+      "sourceFormat": "pdf",
+      "sourcePage": 335,
+      "sourceSection": "C4",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:C5": {
       "text": "In a contest, there are $m$ candidates and $n$ judges, where $n\\geq 3$ is an odd integer. Each candidate is evaluated by each judge as either pass or fail. Suppose that each pair of judges agrees on at most $k$ candidates. Prove that\\[{\\frac{k}{m}} \\geq {\\frac{n-1}{2n}}. \\]",
@@ -2020,18 +2068,30 @@
       "retrieved": "2026-10-25"
     },
     "isl:1998:C6": {
-      "text": "Ten points are marked in the plane so that no three of them lie on a line. Each pair of points is connected with a segment. Each of these segments is painted with one of $k$ colors, in such a way that for any $k$ of the ten points, there are $k$ segments each joining two of them and no two being painted with the same color. Determine all integers $k$, $1\\leq k\\leq 10$, for which this is possible.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25356&length=1",
-      "archiveRow": 25356,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18504.json"
+      "text": "Ten points are marked in the plane so that no three of them lie on a line. Each pair of points is connected with a segment. Each of these segments is painted with one of $k$ colors, in such a way that for any $k$ of the ten points, there are $k$ segments each joining two of them and no two being painted with the same color. Determine all integers $k$, $1\\leq k\\leq10$, for which this is possible.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "C6",
+      "sourceFormat": "pdf",
+      "sourcePage": 337,
+      "sourceSection": "C6",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:C7": {
       "text": "A solitaire game is played on an $m\\times n$ rectangular board, using $mn$ markers which are white on one side and black on the other. Initially, each square of the board contains a marker with its white side up, except for one corner square, which contains a marker with its black side up. In each move, one may take away one marker with its black side up, but must then turn over all markers which are in squares having an edge in common with the square of the removed marker. Determine all pairs $(m,n)$ of positive integers such that all markers can be removed from the board.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25357&length=1",
-      "archiveRow": 25357,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18505.json"
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "C7",
+      "sourceFormat": "pdf",
+      "sourcePage": 339,
+      "sourceSection": "C7",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:G1": {
       "text": "A convex quadrilateral $ABCD$ has perpendicular diagonals. The perpendicular bisectors of $AB,CD$ meet at a unique interior point $P$. Prove that $ABCD$ is cyclic if and only if triangles $ABP,CDP$ have equal areas.",
@@ -2131,32 +2191,56 @@
       "retrieved": "2026-10-25"
     },
     "isl:1998:N2": {
-      "text": "Determine all pairs $(a,b)$ of real numbers such that $a \\lfloor bn \\rfloor =b \\lfloor an \\rfloor $ for all positive integers $n$. (Note that $\\lfloor x\\rfloor $ denotes the greatest integer less than or equal to $x$.)",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25346&length=1",
-      "archiveRow": 25346,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18492.json"
+      "text": "Determine all pairs $(a,b)$ of real numbers such that $a\\lfloor bn\\rfloor=b\\lfloor an\\rfloor$ for all positive integers $n$. (Note that $\\lfloor x\\rfloor$ denotes the greatest integer less than or equal to $x$.)",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "N2",
+      "sourceFormat": "pdf",
+      "sourcePage": 319,
+      "sourceSection": "N2",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:N3": {
-      "text": "Determine the smallest integer $n\\geq 4$ for which one can choose four different numbers $a,b,c$ and $d$ from any $n$ distinct integers such that $a+b-c-d$ is divisible by $20$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25347&length=1",
-      "archiveRow": 25347,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18493.json"
+      "text": "Determine the smallest integer $n\\geq4$ for which one can choose four different numbers $a,b,c$ and $d$ from any $n$ distinct integers such that $a+b-c-d$ is divisible by $20$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "N3",
+      "sourceFormat": "pdf",
+      "sourcePage": 321,
+      "sourceSection": "N3",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:N4": {
-      "text": "A sequence of integers $ a_{1},a_{2},a_{3},\\ldots$ is defined as follows: $ a_{1} \\equal{} 1$ and for $ n\\geq 1$, $ a_{n \\plus{} 1}$ is the smallest integer greater than $ a_{n}$ such that $ a_{i} \\plus{} a_{j}\\neq 3a_{k}$ for any $ i,j$ and $ k$ in $ \\{1,2,3,\\ldots ,n \\plus{} 1\\}$, not necessarily distinct. Determine $ a_{1998}$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25348&length=1",
-      "archiveRow": 25348,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18494.json"
+      "text": "A sequence of integers $a_1,a_2,a_3,\\ldots$ is defined as follows: $a_1=1$ and for $n\\geq1$, $a_{n+1}$ is the smallest integer greater than $a_n$ such that $a_i+a_j\\ne3a_k$ for any $i,j$ and $k$ in $\\{1,2,3,\\ldots,n+1\\}$, not necessarily distinct. Determine $a_{1998}$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "N4",
+      "sourceFormat": "pdf",
+      "sourcePage": 322,
+      "sourceSection": "N4",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:N5": {
-      "text": "Determine all positive integers $n$ for which there exists an integer $m$ such that ${2^{n}-1}$ is a divisor of ${m^{2}+9}$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25349&length=1",
-      "archiveRow": 25349,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18495.json"
+      "text": "Determine all positive integers $n$ for which there exists an integer $m$ such that $2^n-1$ is a divisor of $m^2+9$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "N5",
+      "sourceFormat": "pdf",
+      "sourcePage": 324,
+      "sourceSection": "N5",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:N6": {
       "text": "For any positive integer $n$, let $\\tau (n)$ denote the number of its positive divisors (including 1 and itself). Determine all positive integers $m$ for which there exists a positive integer $n$ such that $\\frac{\\tau (n^{2})}{\\tau (n)}=m$.",
@@ -2168,18 +2252,30 @@
       "retrieved": "2026-10-25"
     },
     "isl:1998:N7": {
-      "text": "Prove that for each positive integer $n$, there exists a positive integer with the following properties: It has exactly $n$ digits. None of the digits is 0. It is divisible by the sum of its digits.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25350&length=1",
-      "archiveRow": 25350,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18497.json"
+      "text": "Prove that for each positive integer $n$, there exists a positive integer with the following properties:\n\n1. It has exactly $n$ digits.\n\n2. None of the digits is 0.\n\n3. It is divisible by the sum of its digits.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "N7",
+      "sourceFormat": "pdf",
+      "sourcePage": 327,
+      "sourceSection": "N7",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1998:N8": {
-      "text": "Let $a_{0},a_{1},a_{2},\\ldots $ be an increasing sequence of nonnegative integers such that every nonnegative integer can be expressed uniquely in the form $a_{i}+2a_{j}+4a_{k}$, where $i,j$ and $k$ are not necessarily distinct. Determine $a_{1998}$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25351&length=1",
-      "archiveRow": 25351,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1998 IMO Shortlist/18498.json"
+      "text": "Let $a_0,a_1,a_2,\\ldots$ be an increasing sequence of nonnegative integers such that every nonnegative integer can be expressed uniquely in the form $a_i+2a_j+4a_k$, where $i,j$ and $k$ are not necessarily distinct. Determine $a_{1998}$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1998,
+      "sourceProblem": "N8",
+      "sourceFormat": "pdf",
+      "sourcePage": 329,
+      "sourceSection": "N8",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:A1": {
       "text": "Let $n \\geq 2$ be a fixed integer. Find the least constant $C$ such the inequality\n\n\\[\\sum_{i<j} x_{i}x_{j} \\left(x^{2}_{i}+x^{2}_{j} \\right) \\leq C\n\\left(\\sum_{i}x_{i} \\right)^4\\]\n\nholds for any $x_{1}, \\ldots ,x_{n} \\geq 0$ (the sum on the left consists of $\\binom{n}{2}$ summands). For this constant $C$, characterize the instances of equality.",

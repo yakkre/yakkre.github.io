@@ -96,20 +96,29 @@ export async function statementElement(key) {
 // Text is shown with white-space: pre-wrap, so the line break before and after a $$…$$ / \[…\] display would
 // add a blank line on top of the display's own margin. Drop one line break on each side of every display, and the
 // indentation of an indented display line (left alone, spaces between two displays render as a blank line).
-// Displays with nothing between them (one $$…$$ per line) are stacked like the rows of an align, not a margin apart.
+// Displays one per line (at most one line break between them) are stacked like the rows of an align; a blank line
+// between two displays keeps their usual margin. Decided from the text before any line break is dropped.
+// Each display is handled once: a second run (overlapping previews) would see the dropped line breaks as stacking.
+const DISPLAY = 'mjx-container[display="true"]';
+const tightened = new WeakSet();
+export const isStackedGap = text => /^[ \t]*\n?[ \t]*$/.test(text);
 export function tightenDisplayMath(el) {
-  const displays = [...el.querySelectorAll('mjx-container[display="true"]')];
+  const displays = [...el.querySelectorAll(DISPLAY)].filter(m => !tightened.has(m));
+  displays.forEach(m => tightened.add(m));
+  const stackedOn = new Map();   // display -> the display it is stacked under
+  for (const m of displays) {
+    let prev = m.previousSibling, gap = '';
+    while (prev?.nodeType === 3) { gap = prev.data + gap; prev = prev.previousSibling; }
+    if (prev?.matches?.(DISPLAY) && isStackedGap(gap)) stackedOn.set(m, prev);
+  }
   for (const m of displays) {
     const prev = m.previousSibling, next = m.nextSibling;
     if (prev?.nodeType === 3) prev.data = prev.data.replace(/[ \t]*\n?[ \t]*$/, '');
     if (next?.nodeType === 3) next.data = next.data.replace(/^[ \t]*\n?/, '');
   }
   for (const m of displays) {
-    let prev = m.previousSibling;
-    while (prev?.nodeType === 3 && !prev.data) prev = prev.previousSibling;
-    const stacked = prev?.matches?.('mjx-container[display="true"]') ?? false;
-    m.classList.toggle('display-stacked', stacked);
-    prev?.classList?.toggle('display-continues', stacked);
+    m.classList.toggle('display-stacked', stackedOn.has(m));
+    stackedOn.get(m)?.classList.toggle('display-continues', true);
   }
 }
 // Typeset LaTeX inside an element (used for reader notes). Rejects if MathJax can't load.

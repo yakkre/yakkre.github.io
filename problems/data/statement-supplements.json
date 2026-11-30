@@ -6769,6 +6769,84 @@
       "sourceLabel": "Official ELMO contest paper",
       "sourceSha256": "10aa582ed2cf504a6fe64079720e16103ba6828dc789ffe3f83d91b40ef8ff82",
       "verified": "2026-11-30"
+    },
+    "elmo:2022:1": {
+      "text": "Let $n>1$ be an integer. The numbers $1,\\ldots,n$ are written on a board. Aliceurill and Bobasaur take turns circling an uncircled number on the board, with Aliceurill going first. When the product of the circled numbers becomes a multiple of $n$, the game ends and the last player to have circled a number loses. For which values of $n$ can Bobasaur guarantee victory?",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2022.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2022/1",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "0d2acf70663a4c380ff7afb7e9c527f72c9e8bab47bf484fd03a6284dc0497a5",
+      "verified": "2026-11-30"
+    },
+    "elmo:2022:2": {
+      "text": "Find all monic nonconstant polynomials $P$ with integer coefficients for which there exist positive integers $a$ and $m$ such that for all positive integers $n\\equiv a\\pmod m$, $P(n)$ is nonzero, and\n\n\\[2022\\cdot\\frac{(n+1)^{n+1}-n^n}{P(n)}\\]\n\nis an integer.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2022.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2022/2",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "0d2acf70663a4c380ff7afb7e9c527f72c9e8bab47bf484fd03a6284dc0497a5",
+      "verified": "2026-11-30"
+    },
+    "elmo:2022:3": {
+      "text": "Let $P$ be a regular 2022-gon with area 1. Find a real number $c$ such that, if points $A$ and $B$ are chosen independently and uniformly at random on the perimeter of $P$, then the probability that $AB\\geq c$ is $\\frac12$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2022.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2022/3",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "0d2acf70663a4c380ff7afb7e9c527f72c9e8bab47bf484fd03a6284dc0497a5",
+      "verified": "2026-11-30"
+    },
+    "elmo:2022:4": {
+      "text": "Let $ABCDE$ be a convex pentagon such that $\\triangle ABE$, $\\triangle BEC$, and $\\triangle EDB$ are similar (with vertices in order). Lines $BE$ and $CD$ intersect at point $T$. Prove that line $AT$ is tangent to the circumcircle of $\\triangle ACD$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2022.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2022/4",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "0d2acf70663a4c380ff7afb7e9c527f72c9e8bab47bf484fd03a6284dc0497a5",
+      "verified": "2026-11-30"
+    },
+    "elmo:2022:5": {
+      "text": "Let $n\\geq3$ be a positive integer. There are $n^3$ users on a social media network called Everyone Likes Meeting Online (ELMO), and some pairs of these users are ELMObuddies. A set of at least three ELMO users forms an ELMOclub if and only if all pairs of members of the set are ELMObuddies. It is known that among every $n$ users, some three form an ELMOclub. Prove that there is an ELMOclub with five members.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2022.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2022/5",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "0d2acf70663a4c380ff7afb7e9c527f72c9e8bab47bf484fd03a6284dc0497a5",
+      "verified": "2026-11-30"
+    },
+    "elmo:2022:6": {
+      "text": "Find all functions $f:\\mathbb Z\\to\\mathbb Z$ such that, for all integers $m$ and $n$,\n\n\\[f(f(m)-n)+f(f(n)-m)=f(m+n).\\]",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2022.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "6",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2022/6",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "0d2acf70663a4c380ff7afb7e9c527f72c9e8bab47bf484fd03a6284dc0497a5",
+      "verified": "2026-11-30"
     }
   }
 }

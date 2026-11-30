@@ -1,6 +1,10 @@
 // Verified statements can be browsed before their solution methods are classified.
 // The reviewed catalogue remains authoritative whenever the same key arrives later.
-export function withStatementOnlyProblems(problems, statements, contests = ['usatst', 'rmm']) {
+// Contest keys, including the ones queued for classification (user, 2026-11-30): Codex adds their statements to
+// statement-supplements.json ahead of the worker. ISL is fully classified, so its supplements never show on their own.
+export const CONTEST_NAMES = {usatst:'USA TST', rmm:'RMM', usatstst:'USA TSTST', usamo:'USAMO', elmo:'ELMO',
+  chinatst:'China TST', egmo:'EGMO', apmo:'APMO', balkansl:'Balkan MO Shortlist', balticway:'Baltic Way'};
+export function withStatementOnlyProblems(problems, statements, contests = Object.keys(CONTEST_NAMES)) {
   const keys = new Set(problems.map(p => p.key));
   const added = [];
   for (const [key, s] of Object.entries(statements || {})) {
@@ -14,7 +18,7 @@ export function withStatementOnlyProblems(problems, statements, contests = ['usa
     let url;
     try { url = new URL(s.sourceUrl); } catch { continue; }
     if (url.protocol !== 'https:') continue;
-    added.push({key, contest, contestName:{usatst:'USA TST', usatstst:'USA TSTST', usamo:'USAMO'}[contest] || 'RMM', year, id,
+    added.push({key, contest, contestName:CONTEST_NAMES[contest] || contest, year, id,
       section:id.startsWith('SL ') ? 'Shortlist' : 'Contest', subject:'',
       statementOnly:true, primaryTag:null, tags:[], explanation:'Classification pending.',
       aopsUrl:url.hostname === 'artofproblemsolving.com' || url.hostname.endsWith('.artofproblemsolving.com') ? s.sourceUrl : null,

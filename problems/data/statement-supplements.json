@@ -6613,6 +6613,84 @@
       "sourceLabel": "Official ELMO contest paper",
       "sourceSha256": "64ea7c68a2415c09a732ace3a772b415dd3d2e74fa83c30ab6a89a7185472742",
       "verified": "2026-11-30"
+    },
+    "elmo:2024:1": {
+      "text": "In convex quadrilateral $ABCD$, let diagonals $\\overline{AC}$ and $\\overline{BD}$ intersect at $E$. Let the circumcircles of $ADE$ and $BCE$ intersect $\\overline{AB}$ again at $P\\ne A$ and $Q\\ne B$, respectively. Let the circumcircle of $ACP$ intersect $\\overline{AD}$ again at $R\\ne A$, and let the circumcircle of $BDQ$ intersect $\\overline{BC}$ again at $S\\ne B$. Prove that $A,B,R,$ and $S$ are concyclic.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2024.pdf",
+      "sourceYear": 2024,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2024/1",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "7fdf909d61e602ad5aa68255fa23ab832a4ea09ce3d0ff5ddebd4fe0cf3e72a8",
+      "verified": "2026-11-30"
+    },
+    "elmo:2024:2": {
+      "text": "For positive integers $a$ and $b$, an $(a,b)$-shuffle of a deck of $a+b$ cards is any shuffle that preserves the relative order of the top $a$ cards and the relative order of the bottom $b$ cards. Let $n,k,a_1,a_2,\\ldots,a_k,b_1,b_2,\\ldots,b_k$ be fixed positive integers such that $a_i+b_i=n$ for all $1\\leq i\\leq k$. Big Bird has a deck of $n$ cards and will perform an $(a_i,b_i)$-shuffle for each $1\\leq i\\leq k$, in ascending order of $i$. Suppose that Big Bird can reverse the order of the deck. Prove that Big Bird can also achieve any of the $n!$ permutations of the cards.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2024.pdf",
+      "sourceYear": 2024,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2024/2",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "7fdf909d61e602ad5aa68255fa23ab832a4ea09ce3d0ff5ddebd4fe0cf3e72a8",
+      "verified": "2026-11-30"
+    },
+    "elmo:2024:3": {
+      "text": "For some positive integer $n$, Elmo writes down the equation\n\n\\[x_1+x_2+\\cdots+x_n=x_1+x_2+\\cdots+x_n.\\]\n\nElmo inserts at least one $f$ to the left side of the equation and adds parentheses to create a valid functional equation. For example, if $n=3$, Elmo could have created the equation\n\n\\[f(x_1+f(f(x_2)+x_3))=x_1+x_2+x_3.\\]\n\nCookie Monster comes up with a function $f:\\mathbb Q\\to\\mathbb Q$ which is a solution to Elmo’s functional equation. (In other words, Elmo’s equation is satisfied for all choices of $x_1,\\ldots,x_n\\in\\mathbb Q$). Is it possible that there is no integer $k$ (possibly depending on $f$) such that $f^k(x)=x$ for all $x$?",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2024.pdf",
+      "sourceYear": 2024,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2024/3",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "7fdf909d61e602ad5aa68255fa23ab832a4ea09ce3d0ff5ddebd4fe0cf3e72a8",
+      "verified": "2026-11-30"
+    },
+    "elmo:2024:4": {
+      "text": "Let $n$ be a positive integer. Find the number of sequences $a_0,a_1,a_2,\\ldots,a_{2n}$ of integers in the range $[0,n]$ such that for all integers $0\\leq k\\leq n$ and all nonnegative integers $m$, there exists an integer $k\\leq i\\leq2k$ such that $\\lfloor k/2^m\\rfloor=a_i$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2024.pdf",
+      "sourceYear": 2024,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2024/4",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "7fdf909d61e602ad5aa68255fa23ab832a4ea09ce3d0ff5ddebd4fe0cf3e72a8",
+      "verified": "2026-11-30"
+    },
+    "elmo:2024:5": {
+      "text": "In triangle $ABC$ with $AB<AC$ and $AB+AC=2BC$, let $M$ be the midpoint of $\\overline{BC}$. Choose point $P$ on the extension of $\\overline{BA}$ past $A$ and point $Q$ on segment $\\overline{AC}$ such that $M$ lies on $\\overline{PQ}$. Let $X$ be on the opposite side of $\\overline{AB}$ from $C$ such that $\\overline{AX}\\parallel\\overline{BC}$ and $AX=AP=AQ$. Let $\\overline{BX}$ intersect the circumcircle of $BMQ$ again at $Y\\ne B$, and let $\\overline{CX}$ intersect the circumcircle of $CMP$ again at $Z\\ne C$. Prove that $A,Y,$ and $Z$ are collinear.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2024.pdf",
+      "sourceYear": 2024,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2024/5",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "7fdf909d61e602ad5aa68255fa23ab832a4ea09ce3d0ff5ddebd4fe0cf3e72a8",
+      "verified": "2026-11-30"
+    },
+    "elmo:2024:6": {
+      "text": "For a prime $p$, let $\\mathbb F_p$ denote the integers modulo $p$, and let $\\mathbb F_p^{(4)}[x]$ be the set of quartic polynomials with coefficients in $\\mathbb F_p$. Find all $p$ for which there exists a polynomial $P(x)\\in\\mathbb F_p^{(4)}[x]$ such that for all integers $k$, there exists some integer $\\ell$ such that $P(\\ell)\\equiv k\\pmod p$. (Note that there are $p^4(p-1)$ quartic polynomials in $\\mathbb F_p$ in total.)",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2024.pdf",
+      "sourceYear": 2024,
+      "sourceProblem": "6",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2024/6",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "7fdf909d61e602ad5aa68255fa23ab832a4ea09ce3d0ff5ddebd4fe0cf3e72a8",
+      "verified": "2026-11-30"
     }
   }
 }

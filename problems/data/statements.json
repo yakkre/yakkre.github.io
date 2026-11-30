@@ -3347,18 +3347,30 @@
       "retrieved": "2026-10-21T16:11:19.686Z"
     },
     "isl:2004:A2": {
-      "text": "Let $a_0$, $a_1$, $a_2$, ... be an infinite sequence of real numbers satisfying the equation $a_n=\\left|a_{n+1}-a_{n+2}\\right|$ for all $n\\geq 0$, where $a_0$ and $a_1$ are two different positive reals.\n\nCan this sequence $a_0$, $a_1$, $a_2$, ... be bounded?\n\nProposed by Mihai Bălună, Romania",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25465&length=1",
-      "archiveRow": 25465,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/24075.json"
+      "text": "An infinite sequence $a_0,a_1,a_2,\\ldots$ of real numbers satisfies the condition \\[a_n=|a_{n+1}-a_{n+2}|\\qquad\\text{for every }n\\geq0\\] with $a_0$ and $a_1$ positive and distinct. Can this sequence be bounded?",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 4,
+      "sourceSection": "A2",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:A3": {
-      "text": "Does there exist a function $s\\colon \\mathbb{Q} \\rightarrow \\{-1,1\\}$ such that if $x$ and $y$ are distinct rational numbers satisfying ${xy=1}$ or ${x+y\\in \\{0,1\\}}$, then ${s(x)s(y)=-1}$? Justify your answer.\n\nProposed by Dan Brown, Canada",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25469&length=1",
-      "archiveRow": 25469,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/30462.json"
+      "text": "Does there exist a function $s:\\mathbb{Q}\\to\\{-1,1\\}$ such that if $x$ and $y$ are distinct rational numbers satisfying $xy=1$ or $x+y\\in\\{0,1\\}$, then $s(x)s(y)=-1$? Justify your answer.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 4,
+      "sourceSection": "A3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:A4": {
       "text": "Find all polynomials $f$ with real coefficients such that for all reals $a,b,c$ such that $ab+bc+ca = 0$ we have the following relations\n\n\\[ f(a-b) + f(b-c) + f(c-a) = 2f(a+b+c). \\]",
@@ -3370,67 +3382,121 @@
       "retrieved": "2026-10-21T16:11:20.901Z"
     },
     "isl:2004:A5": {
-      "text": "If $a$, $b$, $c$ are three positive real numbers such that $ab+bc+ca = 1$, prove that\\[ \\sqrt[3]{ \\frac{1}{a} + 6b} + \\sqrt[3]{\\frac{1}{b} + 6c} + \\sqrt[3]{\\frac{1}{c} + 6a } \\leq \\frac{1}{abc}. \\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25470&length=1",
-      "archiveRow": 25470,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/30865.json"
+      "text": "Let $a,b,c>0$ and $ab+bc+ca=1$. Prove the inequality \\[\\sqrt[3]{\\frac1a+6b}+\\sqrt[3]{\\frac1b+6c}+\\sqrt[3]{\\frac1c+6a}\\leq\\frac1{abc}.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "A5",
+      "sourceFormat": "pdf",
+      "sourcePage": 4,
+      "sourceSection": "A5",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:A6": {
-      "text": "Find all functions $f:\\mathbb{R} \\to \\mathbb{R}$ satisfying the equation\\[\nf(x^2+y^2+2f(xy)) = (f(x+y))^2.\n\\]for all $x,y \\in \\mathbb{R}$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25474&length=1",
-      "archiveRow": 25474,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/33734.json"
+      "text": "Find all functions $f:\\mathbb{R}\\to\\mathbb{R}$ satisfying the equation \\[f(x^2+y^2+2f(xy))=(f(x+y))^2\\qquad\\text{for all }x,y\\in\\mathbb{R}.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "A6",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "A6",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:A7": {
-      "text": "Let ${a_1,a_2,\\dots,a_n}$ be positive real numbers, ${n>1}$. Denote by $g_n$ their geometric mean, and by $A_1,A_2,\\dots,A_n$ the sequence of arithmetic means defined by\\[ A_k=\\frac{a_1+a_2+\\cdots+a_k}{k},\\qquad k=1,2,\\dots,n. \\]Let $G_n$ be the geometric mean of $A_1,A_2,\\dots,A_n$. Prove the inequality\\[\nn \\root n\\of{\\frac{G_n}{A_n}}+ \\frac{g_n}{G_n}\\le n+1 \\]and establish the cases of equality.\n\nProposed by Finbarr Holland, Ireland",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25484&length=1",
-      "archiveRow": 25484,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/41115.json"
+      "text": "Let $a_1,a_2,\\ldots,a_n$ be positive real numbers, $n>1$. Denote by $g_n$ their geometric mean, and by $A_1,A_2,\\ldots,A_n$ the sequence of arithmetic means defined by $A_k=\\frac{a_1+a_2+\\cdots+a_k}{k}$, $k=1,2,\\ldots,n$. Let $G_n$ be the geometric mean of $A_1,A_2,\\ldots,A_n$. Prove the inequality \\[n\\sqrt[n]{\\frac{G_n}{A_n}}+\\frac{g_n}{G_n}\\leq n+1\\] and establish the cases of equality.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "A7",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "A7",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:C1": {
-      "text": "There are $10001$ students at an university. Some students join together to form several clubs (a student may belong to different clubs). Some clubs join together to form several societies (a club may belong to different societies). There are a total of $k$ societies. Suppose that the following conditions hold:\n\ni.) Each pair of students are in exactly one club.\n\nii.) For each student and each society, the student is in exactly one club of the society.\n\niii.) Each club has an odd number of students. In addition, a club with ${2m+1}$ students ( $m$ is a positive integer) is\nin exactly $m$ societies.\n\nFind all possible values of $k$.\n\nProposed by Guihua Gong, Puerto Rico",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25485&length=1",
-      "archiveRow": 25485,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/41116.json"
+      "text": "There are $10001$ students at a university. Some students join together to form several clubs (a student may belong to different clubs). Some clubs join together to form several societies (a club may belong to different societies). There are a total of $k$ societies. Suppose that the following conditions hold:\n\n(i) Each pair of students are in exactly one club.\n\n(ii) For each student and each society, the student is in exactly one club of the society.\n\n(iii) Each club has an odd number of students. In addition, a club with $2m+1$ students ($m$ is a positive integer) is in exactly $m$ societies.\n\nFind all possible values of $k$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "C1",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "C1",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:C2": {
-      "text": "Let ${n}$ and $k$ be positive integers. There are given ${n}$ circles in the plane. Every two of them intersect at two distinct points, and all points of intersection they determine are pairwise distinct (i. e. no three circles have a common point). No three circles have a point in common. Each intersection point must be colored with one of $n$ distinct colors so that each color is used at least once and exactly $k$ distinct colors occur on each circle. Find all values of $n\\geq 2$ and $k$ for which such a coloring is possible.\n\nProposed by Horst Sewerin, Germany",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25466&length=1",
-      "archiveRow": 25466,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/24077.json"
+      "text": "Let $n$ and $k$ be positive integers. There are given $n$ circles in the plane. Every two of them intersect at two distinct points, and all points of intersection they determine are distinct. Each intersection point must be colored with one of $n$ distinct colors so that each color is used at least once, and exactly $k$ distinct colors occur on each circle. Find all values of $n\\geq2$ and $k$ for which such a coloring is possible.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "C2",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "C2",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:C3": {
-      "text": "The following operation is allowed on a finite graph: Choose an arbitrary cycle of length 4 (if there is any), choose an arbitrary edge in that cycle, and delete it from the graph. For a fixed integer ${n\\ge 4}$, find the least number of edges of a graph that can be obtained by repeated applications of this operation from the complete graph on $n$ vertices (where each pair of vertices are joined by an edge).\n\nProposed by Norman Do, Australia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25478&length=1",
-      "archiveRow": 25478,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/40115.json"
+      "text": "The following operation is allowed on a finite graph: Choose an arbitrary cycle of length $4$ (if there is any), choose an arbitrary edge in that cycle, and delete it from the graph. For a fixed integer $n\\geq4$, find the least number of edges of a graph that can be obtained by repeated applications of this operation from the complete graph on $n$ vertices (where each pair of vertices are joined by an edge).",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "C3",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "C3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:C4": {
-      "text": "Consider a matrix of size $n\\times n$ whose entries are real numbers of absolute value not exceeding $1$. The sum of all entries of the matrix is $0$. Let $n$ be an even positive integer. Determine the least number $C$ such that every such matrix necessarily has a row or a column with the sum of its entries not exceeding $C$ in absolute value.\n\nProposed by Marcin Kuczma, Poland",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25487&length=1",
-      "archiveRow": 25487,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/41119.json"
+      "text": "Consider a matrix of size $n\\times n$ whose entries are real numbers of absolute value not exceeding $1$, and the sum of all entries is $0$. Let $n$ be an even positive integer. Determine the least number $C$ such that every such matrix necessarily has a row or a column with the sum of its entries not exceeding $C$ in absolute value.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "C4",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "C4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:C5": {
-      "text": "$A$ and $B$ play a game, given an integer $N$, $A$ writes down $1$ first, then every player sees the last number written and if it is $n$ then in his turn he writes $n+1$ or $2n$, but his number cannot be bigger than $N$. The player who writes $N$ wins. For which values of $N$ does $B$ win?\n\nProposed by A. Slinko & S. Marshall, New Zealand",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25480&length=1",
-      "archiveRow": 25480,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/40197.json"
+      "text": "Let $N$ be a positive integer. Two players $A$ and $B$, taking turns, write numbers from the set $\\{1,\\ldots,N\\}$ on a blackboard. $A$ begins the game by writing $1$ on his first move. Then, if a player has written $n$ on a certain move, his adversary is allowed to write $n+1$ or $2n$ (provided the number he writes does not exceed $N$). The player who writes $N$ wins. We say that $N$ is of type $A$ or of type $B$ according as $A$ or $B$ has a winning strategy.\n\n(a) Determine whether $N=2004$ is of type $A$ or of type $B$.\n\n(b) Find the least $N>2004$ whose type is different from that of $2004$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "C5",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "C5",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:C6": {
-      "text": "For an ${n\\times n}$ matrix $A$, let $X_{i}$ be the set of entries in row $i$, and $Y_{j}$ the set of entries in column $j$, ${1\\leq i,j\\leq n}$. We say that $A$ is golden if ${X_{1},\\dots ,X_{n},Y_{1},\\dots ,Y_{n}}$ are distinct sets. Find the least integer $n$ such that there exists a ${2004\\times 2004}$ golden matrix with entries in the set ${\\{1,2,\\dots ,n\\}}$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25471&length=1",
-      "archiveRow": 25471,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/30903.json"
+      "text": "For an $n\\times n$ matrix $A$, let $X_i$ be the set of entries in row $i$, and $Y_j$ the set of entries in column $j$, $1\\leq i,j\\leq n$. We say that $A$ is golden if $X_1,\\ldots,X_n,Y_1,\\ldots,Y_n$ are distinct sets. Find the least integer $n$ such that there exists a $2004\\times 2004$ golden matrix with entries in the set $\\{1,2,\\ldots,n\\}$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "C6",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "C6",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:C7": {
       "text": "Define a \"hook\" to be a figure made up of six unit squares as shown below in the picture, or any of the figures obtained by applying rotations and reflections to this figure.\n\n![A hook](figures/isl-2004-C7.png)\n\nDetermine all $ m\\times n$ rectangles that can be covered without gaps and without overlaps with hooks such that\n\n• the rectangle is covered without gaps and without overlaps\n\n• no part of a hook covers area outside the rectangle.",
@@ -3451,11 +3517,17 @@
       ]
     },
     "isl:2004:C8": {
-      "text": "For a finite graph $G$, let $f(G)$ be the number of triangles and $g(G)$ the number of tetrahedra formed by edges of $G$. Find the least constant $c$ such that\\[g(G)^3\\le c\\cdot f(G)^4\\]for every graph $G$.\n\nProposed by Marcin Kuczma, Poland",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25486&length=1",
-      "archiveRow": 25486,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/41118.json"
+      "text": "For a finite graph $G$, let $f(G)$ be the number of triangles and $g(G)$ the number of tetrahedra formed by edges of $G$. Find the least constant $c$ such that \\[g(G)^3\\leq c\\cdot f(G)^4\\qquad\\text{for every graph }G.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "C8",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "C8",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:G1": {
       "text": "Let $ABC$ be an acute triangle with $AB\\ne AC$. The circle with diameter $BC$ meets $AB,AC$ at $M,N$, respectively. Let $O$ be the midpoint of $BC$, and let $R$ be the intersection of the bisectors of $\\angle BAC$ and $\\angle MON$. Prove that the circumcircles of $BMR,CNR$ have a common point on segment $BC$.",
@@ -3546,32 +3618,56 @@
       "sourceLabel": "The IMO Compendium: 2004 shortlist reproduction; not a direct organizer booklet"
     },
     "isl:2004:N1": {
-      "text": "Let $\\tau(n)$ denote the number of positive divisors of the positive integer $n$. Prove that there exist infinitely many positive integers $a$ such that the equation $ \\tau(an)=n $ does not have a positive integer solution $n$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25476&length=1",
-      "archiveRow": 25476,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/34224.json"
+      "text": "Let $\\tau(n)$ denote the number of positive divisors of the positive integer $n$. Prove that there exist infinitely many positive integers $a$ such that the equation \\[\\tau(an)=n\\] does not have a positive integer solution $n$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "N1",
+      "sourceFormat": "pdf",
+      "sourcePage": 7,
+      "sourceSection": "N1",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:N2": {
-      "text": "The function $f$ from the set $\\mathbb{N}$ of positive integers into itself is defined by the equality\\[f(n)=\\sum_{k=1}^{n} \\gcd(k,n),\\qquad n\\in \\mathbb{N}.\\]\na) Prove that $f(mn)=f(m)f(n)$ for every two relatively prime ${m,n\\in\\mathbb{N}}$.\n\nb) Prove that for each $a\\in\\mathbb{N}$ the equation $f(x)=ax$ has a solution.\n\nc) Find all ${a\\in\\mathbb{N}}$ such that the equation $f(x)=ax$ has a unique solution.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25472&length=1",
-      "archiveRow": 25472,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/30906.json"
+      "text": "The function $\\psi$ from the set $\\mathbb{N}$ of positive integers into itself is defined by the equality \\[\\psi(n)=\\sum_{k=1}^n(k,n),\\qquad n\\in\\mathbb{N},\\] where $(k,n)$ denotes the greatest common divisor of $k$ and $n$.\n\n(a) Prove that $\\psi(mn)=\\psi(m)\\psi(n)$ for every two relatively prime $m,n\\in\\mathbb{N}$.\n\n(b) Prove that for each $a\\in\\mathbb{N}$ the equation $\\psi(x)=ax$ has a solution.\n\n(c) Find all $a\\in\\mathbb{N}$ such that the equation $\\psi(x)=ax$ has a unique solution.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "N2",
+      "sourceFormat": "pdf",
+      "sourcePage": 7,
+      "sourceSection": "N2",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:N3": {
-      "text": "Find all functions $ f: \\mathbb{N^{*}}\\to \\mathbb{N^{*}}$ satisfying\n\\[ \\left(f^{2}\\left(m\\right)+f\\left(n\\right)\\right) \\mid \\left(m^{2}+n\\right)^{2}\\]\nfor any two positive integers $ m$ and $ n$.\n\nRemark. The abbreviation $ \\mathbb{N^{*}}$ stands for the set of all positive integers: $ \\mathbb{N^{*}}=\\left\\{1,2,3,...\\right\\}$.\nBy $ f^{2}\\left(m\\right)$, we mean $ \\left(f\\left(m\\right)\\right)^{2}$ (and not $ f\\left(f\\left(m\\right)\\right)$).\n\nProposed by Mohsen Jamali, Iran",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25468&length=1",
-      "archiveRow": 25468,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/27188.json"
+      "text": "A function $f$ from the set of positive integers $\\mathbb{N}$ into itself is such that for all $m,n\\in\\mathbb{N}$ the number $(m^2+n)^2$ is divisible by $f^2(m)+f(n)$. Prove that $f(n)=n$ for each $n\\in\\mathbb{N}$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "N3",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "N3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:N4": {
-      "text": "Let $k$ be a fixed integer greater than 1, and let ${m=4k^2-5}$. Show that there exist positive integers $a$ and $b$ such that the sequence $(x_n)$ defined by\\[x_0=a,\\quad x_1=b,\\quad x_{n+2}=x_{n+1}+x_n\\quad\\text{for}\\quad n=0,1,2,\\dots,\\]has all of its terms relatively prime to $m$.\n\nProposed by Jaroslaw Wroblewski, Poland",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25475&length=1",
-      "archiveRow": 25475,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/33810.json"
+      "text": "Let $k$ be a fixed integer greater than $1$, and let $m=4k^2-5$. Show that there exist positive integers $a$ and $b$ such that the sequence $(x_n)$ defined by \\[x_0=a,\\qquad x_1=b,\\qquad x_{n+2}=x_{n+1}+x_n\\quad\\text{for }n=0,1,2,\\ldots\\] has all of its terms relatively prime to $m$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "N4",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "N4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:N5": {
       "text": "We call a positive integer alternating if every two consecutive digits in its decimal representation are of different parity.\n\nFind all positive integers $n$ such that $n$ has a multiple which is alternating.",
@@ -3583,18 +3679,30 @@
       "retrieved": "2026-10-21T16:11:23.446Z"
     },
     "isl:2004:N6": {
-      "text": "Given an integer ${n>1}$, denote by $P_{n}$ the product of all positive integers $x$ less than $n$ and such that $n$ divides ${x^2-1}$. For each ${n>1}$, find the remainder of $P_{n}$ on division by $n$.\n\nProposed by John Murray, Ireland",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25483&length=1",
-      "archiveRow": 25483,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/41072.json"
+      "text": "Given an integer $n>1$, denote by $P_n$ the product of all positive integers $x$ less than $n$ and such that $n$ divides $x^2-1$. For each $n>1$, find the remainder of $P_n$ on division by $n$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "N6",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "N6",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2004:N7": {
-      "text": "Let $p$ be an odd prime and $n$ a positive integer. In the coordinate plane, eight distinct points with integer coordinates lie on a circle with diameter of length $p^{n}$. Prove that there exists a triangle with vertices at three of the given points such that the squares of its side lengths are integers divisible by $p^{n+1}$.\n\nProposed by Alexander Ivanov, Bulgaria",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25482&length=1",
-      "archiveRow": 25482,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/41068.json"
+      "text": "Let $p$ be an odd prime and $n$ a positive integer. In the coordinate plane, eight distinct points with integer coordinates lie on a circle with diameter of length $p^n$. Prove that there exists a triangle with vertices at three of the given points such that the squares of its side lengths are integers divisible by $p^{n+1}$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl04.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "N7",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "N7",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "0247127740c512c27c58b7e2e82d468e8aa73ed844f5ced3cd5a6a73709dece3",
+      "verified": "2026-11-30"
     },
     "isl:2005:A1": {
       "text": "Find all monic polynomials $p(x)$ with integer coefficients of degree two for which there exists a polynomial $q(x)$ with integer coefficients such that $p(x)q(x)$ is a polynomial having all coefficients $\\pm1$.",

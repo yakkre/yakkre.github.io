@@ -6457,6 +6457,84 @@
       "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
       "sourceSha256": "90285c89f671de4fd6b3d30079a6daab245886b3649b0d5defe11ffe13296538",
       "verified": "2026-11-30"
+    },
+    "elmo:2026:1": {
+      "text": "Let $P_1,P_2$ and $P_3$ be distinct points on a circle $\\Omega$. For all positive integers $1\\leq i\\leq23$, define $P_{i+3}$ as the reflection of $P_i$ over line $P_{i+1}P_{i+2}$. Prove that $P_{20}P_{26}$ is tangent to $\\Omega$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2026.pdf",
+      "sourceYear": 2026,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2026/1",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "40fd06238df5eab79532d81ba7ef04057437407a715891a2c4050527d7caa618",
+      "verified": "2026-11-30"
+    },
+    "elmo:2026:2": {
+      "text": "An $n\\times n$ Latin square is an $n\\times n$ grid of cells where each cell contains exactly one positive integer between $1$ and $n$, each row contains the numbers $1$ to $n$ in some order, and each column contains the numbers $1$ to $n$ in some order. Call four numbers stable if there are either exactly two or exactly four distinct values among them. For which positive integers $n$ is it possible to construct an $n\\times n$ Latin square such that every quadruple of four distinct cells forming the corners of a grid rectangle has entries which are stable?",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2026.pdf",
+      "sourceYear": 2026,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2026/2",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "40fd06238df5eab79532d81ba7ef04057437407a715891a2c4050527d7caa618",
+      "verified": "2026-11-30"
+    },
+    "elmo:2026:3": {
+      "text": "Determine all integers $n\\geq2$ such that there exists an integer polynomial $P(x)\\in\\mathbb Z[x]$ of degree at most $0.9n$ such that the range of $P$ modulo $n$ is the same as the set of zeros of $P$ modulo $n$.\n\nThe range of $P$ modulo $n$ is the set of all integers $0\\leq y\\leq n-1$ such that there exists a positive integer $x$ where $P(x)-y$ is a multiple of $n$.\n\nThe set of zeros of $P$ modulo $n$ is the set of all integers $0\\leq x\\leq n-1$ such that $P(x)$ is a multiple of $n$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2026.pdf",
+      "sourceYear": 2026,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2026/3",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "40fd06238df5eab79532d81ba7ef04057437407a715891a2c4050527d7caa618",
+      "verified": "2026-11-30"
+    },
+    "elmo:2026:4": {
+      "text": "For an integer $n$, let $\\tau(n)$ denote the number of positive integer divisors of $n$. For each positive integer $k$, let $S_k=\\{\\tau(k),\\tau(2k),\\tau(3k),\\cdots\\}$. If $S_a=S_b$ for two positive integers $a$ and $b$, prove that $\\tau(a^n)=\\tau(b^n)$ for all positive integers $n\\geq1$.\n\nTwo sets are equal if and only if every number which appears in one set also appears in the other set.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2026.pdf",
+      "sourceYear": 2026,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2026/4",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "40fd06238df5eab79532d81ba7ef04057437407a715891a2c4050527d7caa618",
+      "verified": "2026-11-30"
+    },
+    "elmo:2026:5": {
+      "text": "Let $\\mathbb N$ denote the set of all positive integers. Find all functions $f:\\mathbb N\\to\\mathbb N$ such that\n\n\\[f(f(n)^m)=2^{f(m)^n}\\]\n\nfor all $m,n\\in\\mathbb N$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2026.pdf",
+      "sourceYear": 2026,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2026/5",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "40fd06238df5eab79532d81ba7ef04057437407a715891a2c4050527d7caa618",
+      "verified": "2026-11-30"
+    },
+    "elmo:2026:6": {
+      "text": "Let $n$ be a positive integer. There are $n(n+1)$ points chosen on the circumference of a circle, and each of these points is colored one of $n$ colors such that each color appears exactly $n+1$ times. Elmo wishes to choose $n$ non-overlapping arcs of the circle such that both endpoints of each arc are selected points of the same color, and this color is different for each of the $n$ chosen arcs. Prove that Elmo can select the arcs in at least $n+1$ distinct ways.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2026.pdf",
+      "sourceYear": 2026,
+      "sourceProblem": "6",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2026/6",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "40fd06238df5eab79532d81ba7ef04057437407a715891a2c4050527d7caa618",
+      "verified": "2026-11-30"
     }
   }
 }

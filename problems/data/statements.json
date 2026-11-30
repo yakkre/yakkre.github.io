@@ -4093,39 +4093,69 @@
       "retrieved": "2026-10-19T17:26:00.574Z"
     },
     "isl:2007:A2": {
-      "text": "Consider those functions $ f: \\mathbb{N} \\mapsto \\mathbb{N}$ which satisfy the condition\n\\[ f(m \\plus{} n) \\geq f(m) \\plus{} f(f(n)) \\minus{} 1\n\\]\nfor all $ m,n \\in \\mathbb{N}.$ Find all possible values of $ f(2007).$ Author: Nikolai Nikolov, Bulgaria",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25545&length=1",
-      "archiveRow": 25545,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214702.json"
+      "text": "Consider those functions $f:\\mathbb{N}\\to\\mathbb{N}$ which satisfy the condition \\[f(m+n)\\geq f(m)+f(f(n))-1\\] for all $m,n\\in\\mathbb{N}$. Find all possible values of $f(2007)$.\n\n($\\mathbb{N}$ denotes the set of all positive integers.)",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 11,
+      "sourceSection": "A2",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:A3": {
-      "text": "Let $ n$ be a positive integer, and let $ x$ and $ y$ be a positive real number such that $ x^n \\plus{} y^n \\equal{} 1.$ Prove that\n\\[ \\left(\\sum^n_{k \\equal{} 1} \\frac {1 \\plus{} x^{2k}}{1 \\plus{} x^{4k}} \\right) \\cdot \\left( \\sum^n_{k \\equal{} 1} \\frac {1 \\plus{} y^{2k}}{1 \\plus{} y^{4k}} \\right) < \\frac {1}{(1 \\minus{} x) \\cdot (1 \\minus{} y)}.\n\\]\n\nAuthor: Juhan Aru, Estonia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25546&length=1",
-      "archiveRow": 25546,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214703.json"
+      "text": "Let $n$ be a positive integer, and let $x$ and $y$ be positive real numbers such that $x^n+y^n=1$. Prove that \\[\\left(\\sum_{k=1}^{n}\\frac{1+x^{2k}}{1+x^{4k}}\\right)\\left(\\sum_{k=1}^{n}\\frac{1+y^{2k}}{1+y^{4k}}\\right)<\\frac{1}{(1-x)(1-y)}.\\]",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 13,
+      "sourceSection": "A3",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:A4": {
-      "text": "Find all functions $ f: \\mathbb{R}^{ \\plus{} }\\to\\mathbb{R}^{ \\plus{} }$ satisfying $ f\\left(x \\plus{} f\\left(y\\right)\\right) \\equal{} f\\left(x \\plus{} y\\right) \\plus{} f\\left(y\\right)$ for all pairs of positive reals $ x$ and $ y$. Here, $ \\mathbb{R}^{ \\plus{} }$ denotes the set of all positive reals.\n\nProposed by Paisan Nakmahachalasint, Thailand",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25537&length=1",
-      "archiveRow": 25537,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/211465.json"
+      "text": "Find all functions $f:\\mathbb{R}^+\\to\\mathbb{R}^+$ such that \\[f(x+f(y))=f(x+y)+f(y)\\] for all $x,y\\in\\mathbb{R}^+$. (Symbol $\\mathbb{R}^+$ denotes the set of all positive real numbers.)",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "A4",
+      "sourceFormat": "pdf",
+      "sourcePage": 15,
+      "sourceSection": "A4",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:A5": {
-      "text": "Let $ c > 2,$ and let $ a(1), a(2), \\ldots$ be a sequence of nonnegative real numbers such that\n\\[ a(m \\plus{} n) \\leq 2 \\cdot a(m) \\plus{} 2 \\cdot a(n) \\text{ for all } m,n \\geq 1,\n\\]\nand $ a\\left(2^k \\right) \\leq \\frac {1}{(k \\plus{} 1)^c} \\text{ for all } k \\geq 0.$ Prove that the sequence $ a(n)$ is bounded.\n\nAuthor: Vjekoslav Kovač, Croatia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25547&length=1",
-      "archiveRow": 25547,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214704.json"
+      "text": "Let $c>2$, and let $a(1),a(2),\\ldots$ be a sequence of nonnegative real numbers such that \\[a(m+n)\\leq 2a(m)+2a(n)\\qquad\\text{for all }m,n\\geq 1,\\] and \\[a(2^k)\\leq\\frac{1}{(k+1)^c}\\qquad\\text{for all }k\\geq 0.\\] Prove that the sequence $a(n)$ is bounded.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "A5",
+      "sourceFormat": "pdf",
+      "sourcePage": 17,
+      "sourceSection": "A5",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:A6": {
-      "text": "Let $ a_1, a_2, \\ldots, a_{100}$ be nonnegative real numbers such that $ a^2_1 \\plus{} a^2_2 \\plus{} \\ldots \\plus{} a^2_{100} \\equal{} 1.$ Prove that\n\\[ a^2_1 \\cdot a_2 \\plus{} a^2_2 \\cdot a_3 \\plus{} \\ldots \\plus{} a^2_{100} \\cdot a_1 < \\frac {12}{25}.\n\\]\nAuthor: Marcin Kuzma, Poland",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25548&length=1",
-      "archiveRow": 25548,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214705.json"
+      "text": "Let $a_1,a_2,\\ldots,a_{100}$ be nonnegative real numbers such that $a_1^2+a_2^2+\\cdots+a_{100}^2=1$. Prove that \\[a_1^2a_2+a_2^2a_3+\\cdots+a_{100}^2a_1<\\frac{12}{25}.\\]",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "A6",
+      "sourceFormat": "pdf",
+      "sourcePage": 21,
+      "sourceSection": "A6",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:A7": {
       "text": "Let $ n$ be a positive integer. Consider\n\n\\[ S = \\left\\{ (x,y,z) \\mid x,y,z \\in \\{ 0, 1, \\ldots, n\\}, x + y + z > 0 \\right \\}\n\\]\n\nas a set of $ (n + 1)^{3} - 1$ points in the three-dimensional space. Determine the smallest possible number of planes, the union of which contains $ S$ but does not include $ (0,0,0)$.\n\nAuthor: Gerhard Wöginger, Netherlands",
@@ -4137,11 +4167,17 @@
       "retrieved": "2026-10-19T17:26:02.293Z"
     },
     "isl:2007:C1": {
-      "text": "Let $ n > 1$ be an integer. Find all sequences $ a_1, a_2, \\ldots a_{n^2 \\plus{} n}$ satisfying the following conditions:\n\\[ \\text{ (a) } a_i \\in \\left\\{0,1\\right\\} \\text{ for all } 1 \\leq i \\leq n^2 \\plus{} n;\n\\]\n\n\\[ \\text{ (b) } a_{i \\plus{} 1} \\plus{} a_{i \\plus{} 2} \\plus{} \\ldots \\plus{} a_{i \\plus{} n} < a_{i \\plus{} n \\plus{} 1} \\plus{} a_{i \\plus{} n \\plus{} 2} \\plus{} \\ldots \\plus{} a_{i \\plus{} 2n} \\text{ for all } 0 \\leq i \\leq n^2 \\minus{} n.\n\\]\nAuthor: Dusan Dukic, Serbia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25549&length=1",
-      "archiveRow": 25549,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214707.json"
+      "text": "Let $n>1$ be an integer. Find all sequences $a_1,a_2,\\ldots,a_{n^2+n}$ satisfying the following conditions:\n\n(a) $a_i\\in\\{0,1\\}$ for all $1\\leq i\\leq n^2+n$;\n\n(b) $a_{i+1}+a_{i+2}+\\cdots+a_{i+n}<a_{i+n+1}+a_{i+n+2}+\\cdots+a_{i+2n}$ for all $0\\leq i\\leq n^2-n$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "C1",
+      "sourceFormat": "pdf",
+      "sourcePage": 26,
+      "sourceSection": "C1",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:C2": {
       "text": "A rectangle $ D$ is partitioned in several ($ \\ge2$) rectangles with sides parallel to those of $ D$. Given that any line parallel to one of the sides of $ D$, and having common points with the interior of $ D$, also has common interior points with the interior of at least one rectangle of the partition; prove that there is at least one rectangle of the partition having no common points with $ D$'s boundary.\n\nAuthor: Kei Irie, Japan",
@@ -4153,25 +4189,43 @@
       "retrieved": "2026-10-19T17:26:03.611Z"
     },
     "isl:2007:C3": {
-      "text": "Find all positive integers $ n$ for which the numbers in the set $ S \\equal{} \\{1,2, \\ldots,n \\}$ can be colored red and blue, with the following condition being satisfied: The set $ S \\times S \\times S$ contains exactly $ 2007$ ordered triples $ \\left(x, y, z\\right)$ such that:\n\n(i) the numbers $ x$, $ y$, $ z$ are of the same color,\nand\n(ii) the number $ x \\plus{} y \\plus{} z$ is divisible by $ n$.\n\nAuthor: Gerhard Wöginger, Netherlands",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25550&length=1",
-      "archiveRow": 25550,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214709.json"
+      "text": "Find all positive integers $n$, for which the numbers in the set $S=\\{1,2,\\ldots,n\\}$ can be colored red and blue, with the following condition being satisfied: the set $S\\times S\\times S$ contains exactly $2007$ ordered triples $(x,y,z)$ such that (i) $x,y,z$ are of the same color and (ii) $x+y+z$ is divisible by $n$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "C3",
+      "sourceFormat": "pdf",
+      "sourcePage": 31,
+      "sourceSection": "C3",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:C4": {
-      "text": "Let $ A_0 \\equal{} (a_1,\\dots,a_n)$ be a finite sequence of real numbers. For each $ k\\geq 0$, from the sequence $ A_k \\equal{} (x_1,\\dots,x_k)$ we construct a new sequence $ A_{k \\plus{} 1}$ in the following way.\n1. We choose a partition $ \\{1,\\dots,n\\} \\equal{} I\\cup J$, where $ I$ and $ J$ are two disjoint sets, such that the expression\n\\[ \\left|\\sum_{i\\in I}x_i \\minus{} \\sum_{j\\in J}x_j\\right|\n\\]\nattains the smallest value. (We allow $ I$ or $ J$ to be empty; in this case the corresponding sum is 0.) If there are several such partitions, one is chosen arbitrarily.\n2. We set $ A_{k \\plus{} 1} \\equal{} (y_1,\\dots,y_n)$ where $ y_i \\equal{} x_i \\plus{} 1$ if $ i\\in I$, and $ y_i \\equal{} x_i \\minus{} 1$ if $ i\\in J$.\nProve that for some $ k$, the sequence $ A_k$ contains an element $ x$ such that $ |x|\\geq\\frac n2$.\n\nAuthor: Omid Hatami, Iran",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25544&length=1",
-      "archiveRow": 25544,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214669.json"
+      "text": "Let $A_0=(a_1,\\ldots,a_n)$ be a finite sequence of real numbers. For each $k\\geq 0$, from the sequence $A_k=(x_1,\\ldots,x_n)$ we construct a new sequence $A_{k+1}$ in the following way.\n\n1. We choose a partition $\\{1,\\ldots,n\\}=I\\cup J$, where $I$ and $J$ are two disjoint sets, such that the expression \\[\\left|\\sum_{i\\in I}x_i-\\sum_{j\\in J}x_j\\right|\\] attains the smallest possible value. (We allow the sets $I$ or $J$ to be empty; in this case the corresponding sum is $0$.) If there are several such partitions, one is chosen arbitrarily.\n\n2. We set $A_{k+1}=(y_1,\\ldots,y_n)$, where $y_i=x_i+1$ if $i\\in I$, and $y_i=x_i-1$ if $i\\in J$.\n\nProve that for some $k$, the sequence $A_k$ contains an element $x$ such that $|x|\\geq n/2$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "C4",
+      "sourceFormat": "pdf",
+      "sourcePage": 32,
+      "sourceSection": "C4",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:C5": {
-      "text": "In the Cartesian coordinate plane define the strips $ S_n \\equal{} \\{(x,y)|n\\le x < n \\plus{} 1\\}$ for every integer $ n.$ Assume each strip $ S_n$ is colored either red or blue, and let $ a$ and $ b$ be two distinct positive integers. Prove that there exists a rectangle with side length $ a$ and $ b$ such that its vertices have the same color.\n\nProposed by Radu Gologan and Dan Schwarz, Romania.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25533&length=1",
-      "archiveRow": 25533,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/195043.json"
+      "text": "In the Cartesian coordinate plane define the strip $S_n=\\{(x,y)\\mid n\\leq x<n+1\\}$ for every integer $n$. Assume that each strip $S_n$ is colored either red or blue, and let $a$ and $b$ be two distinct positive integers. Prove that there exists a rectangle with side lengths $a$ and $b$ such that its vertices have the same color.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "C5",
+      "sourceFormat": "pdf",
+      "sourcePage": 33,
+      "sourceSection": "C5",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:C6": {
       "text": "In a mathematical competition some competitors are friends. Friendship is always mutual. Call a group of competitors a clique if each two of them are friends. (In particular, any group of fewer than two competitiors is a clique.) The number of members of a clique is called its size.\n\nGiven that, in this competition, the largest size of a clique is even, prove that the competitors can be arranged into two rooms such that the largest size of a clique contained in one room is the same as the largest size of a clique contained in the other room.\n\nAuthor: Vasily Astakhov, Russia",
@@ -4183,18 +4237,30 @@
       "retrieved": "2026-10-19T17:26:04.909Z"
     },
     "isl:2007:C7": {
-      "text": "Let $ \\alpha < \\frac {3 \\minus{} \\sqrt {5}}{2}$ be a positive real number. Prove that there exist positive integers $ n$ and $ p > \\alpha \\cdot 2^n$ for which one can select $ 2 \\cdot p$ pairwise distinct subsets $ S_1, \\ldots, S_p, T_1, \\ldots, T_p$ of the set $ \\{1,2, \\ldots, n\\}$ such that $ S_i \\cap T_j \\neq \\emptyset$ for all $ 1 \\leq i,j \\leq p$\n\nAuthor: Gerhard Wöginger, Austria",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25551&length=1",
-      "archiveRow": 25551,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214710.json"
+      "text": "Let $\\alpha<\\frac{3-\\sqrt5}{2}$ be a positive real number. Prove that there exist positive integers $n$ and $p>\\alpha\\cdot 2^n$ for which one can select $2p$ pairwise distinct subsets $S_1,\\ldots,S_p,T_1,\\ldots,T_p$ of the set $\\{1,2,\\ldots,n\\}$ such that $S_i\\cap T_j\\neq\\varnothing$ for all $1\\leq i,j\\leq p$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "C7",
+      "sourceFormat": "pdf",
+      "sourcePage": 37,
+      "sourceSection": "C7",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:C8": {
-      "text": "Given is a convex polygon $ P$ with $ n$ vertices. Triangle whose vertices lie on vertices of $ P$ is called good if all its sides are unit length. Prove that there are at most $ \\frac {2n}{3}$ good triangles.\n\nAuthor: Vyacheslav Yasinskiy, Ukraine",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25536&length=1",
-      "archiveRow": 25536,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/207871.json"
+      "text": "Given a convex $n$-gon $P$ in the plane. For every three vertices of $P$, consider the triangle determined by them. Call such a triangle good if all its sides are of unit length.\n\nProve that there are not more than $\\frac23 n$ good triangles.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "C8",
+      "sourceFormat": "pdf",
+      "sourcePage": 38,
+      "sourceSection": "C8",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:G1": {
       "text": "In triangle $ABC$, the bisector of $\\angle C$ meets the circumcircle again at $R$, and meets the perpendicular bisectors of $BC,CA$ at $P,Q$, respectively. If $S,T$ are the midpoints of $BC,CA$, prove that triangles $RQT$ and $RPS$ have equal areas.",
@@ -4277,53 +4343,95 @@
       "transcription": "Mathematically equivalent wording and normalized LaTeX; checked against the complete printed statement."
     },
     "isl:2007:N1": {
-      "text": "Find all pairs of natural numbers $ (a, b)$ such that $ 7^a \\minus{} 3^b$ divides $ a^4 \\plus{} b^2$.\n\nAuthor: Stephan Wagner, Austria",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25534&length=1",
-      "archiveRow": 25534,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/201181.json"
+      "text": "Find all pairs $(k,n)$ of positive integers for which $7^k-3^n$ divides $k^4+n^2$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "N1",
+      "sourceFormat": "pdf",
+      "sourcePage": 56,
+      "sourceSection": "N1",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:N2": {
-      "text": "Let $b,n > 1$ be integers. Suppose that for each $k > 1$ there exists an integer $a_k$ such that $b - a^n_k$ is divisible by $k$. Prove that $b = A^n$ for some integer $A$.\n\nAuthor: Dan Brown, Canada",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25552&length=1",
-      "archiveRow": 25552,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214712.json"
+      "text": "Let $b,n>1$ be integers. Suppose that for each $k>1$ there exists an integer $a_k$ such that $b-a_k^n$ is divisible by $k$. Prove that $b=A^n$ for some integer $A$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "N2",
+      "sourceFormat": "pdf",
+      "sourcePage": 57,
+      "sourceSection": "N2",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:N3": {
-      "text": "Let $ X$ be a set of 10,000 integers, none of them is divisible by 47. Prove that there exists a 2007-element subset $ Y$ of $ X$ such that $ a \\minus{} b \\plus{} c \\minus{} d \\plus{} e$ is not divisible by 47 for any $ a,b,c,d,e \\in Y.$\n\nAuthor: Gerhard Wöginger, Netherlands",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25553&length=1",
-      "archiveRow": 25553,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214713.json"
+      "text": "Let $X$ be a set of $10\\,000$ integers, none of them is divisible by $47$. Prove that there exists a $2007$-element subset $Y$ of $X$ such that $a-b+c-d+e$ is not divisible by $47$ for any $a,b,c,d,e\\in Y$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "N3",
+      "sourceFormat": "pdf",
+      "sourcePage": 58,
+      "sourceSection": "N3",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:N4": {
-      "text": "For every integer $ k \\geq 2,$ prove that $ 2^{3k}$ divides the number\n\\[ \\binom{2^{k \\plus{} 1}}{2^{k}} \\minus{} \\binom{2^{k}}{2^{k \\minus{} 1}}\n\\]\nbut $ 2^{3k \\plus{} 1}$ does not.\n\nAuthor: Waldemar Pompe, Poland",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25554&length=1",
-      "archiveRow": 25554,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214716.json"
+      "text": "For every integer $k\\geq 2$, prove that $2^{3k}$ divides the number \\[\\binom{2^{k+1}}{2^k}-\\binom{2^k}{2^{k-1}}\\] but $2^{3k+1}$ does not.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "N4",
+      "sourceFormat": "pdf",
+      "sourcePage": 59,
+      "sourceSection": "N4",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:N5": {
-      "text": "Find all surjective functions $ f: \\mathbb{N} \\to \\mathbb{N}$ such that for every $ m,n \\in \\mathbb{N}$ and every prime $ p,$ the number $ f(m + n)$ is divisible by $ p$ if and only if $ f(m) + f(n)$ is divisible by $ p$.\n\nAuthor: Mohsen Jamaali and Nima Ahmadi Pour Anari, Iran",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25555&length=1",
-      "archiveRow": 25555,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214717.json"
+      "text": "Find all surjective functions $f:\\mathbb N\\to\\mathbb N$ such that for every $m,n\\in\\mathbb N$ and every prime $p$, the number $f(m+n)$ is divisible by $p$ if and only if $f(m)+f(n)$ is divisible by $p$.\n\n($\\mathbb N$ is the set of all positive integers.)",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "N5",
+      "sourceFormat": "pdf",
+      "sourcePage": 61,
+      "sourceSection": "N5",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:N6": {
-      "text": "Let $ k$ be a positive integer. Prove that the number $ (4 \\cdot k^2 \\minus{} 1)^2$ has a positive divisor of the form $ 8kn \\minus{} 1$ if and only if $ k$ is even.\n\n[Actual IMO 2007 Problem, posed as question 5 in the contest, which was used as a lemma in the official solutions for problem N6 as shown above.](http://www.mathlinks.ro/viewtopic.php?p=894656#894656)\n\nAuthor: Kevin Buzzard and Edward Crane, United Kingdom",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25556&length=1",
-      "archiveRow": 25556,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214725.json"
+      "text": "Let $k$ be a positive integer. Prove that the number $(4k^2-1)^2$ has a positive divisor of the form $8kn-1$ if and only if $k$ is even.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "N6",
+      "sourceFormat": "pdf",
+      "sourcePage": 63,
+      "sourceSection": "N6",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2007:N7": {
-      "text": "For a prime $ p$ and a given integer $ n$ let $ \\nu_p(n)$ denote the exponent of $ p$ in the prime factorisation of $ n!$. Given $ d \\in \\mathbb{N}$ and $ \\{p_1,p_2,\\ldots,p_k\\}$ a set of $ k$ primes, show that there are infinitely many positive integers $ n$ such that $ d\\mid \\nu_{p_i}(n)$ for all $ 1 \\leq i \\leq k$.\n\nAuthor: Tejaswi Navilarekkallu, India",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25543&length=1",
-      "archiveRow": 25543,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2007 IMO Shortlist/214654.json"
+      "text": "For a prime $p$ and a positive integer $n$, denote by $\\nu_p(n)$ the exponent of $p$ in the prime factorization of $n!$. Given a positive integer $d$ and a finite set $\\{p_1,\\ldots,p_k\\}$ of primes. Show that there are infinitely many positive integers $n$ such that $d\\mid\\nu_{p_i}(n)$ for all $1\\leq i\\leq k$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "N7",
+      "sourceFormat": "pdf",
+      "sourcePage": 64,
+      "sourceSection": "N7",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79",
+      "verified": "2026-11-30"
     },
     "isl:2008:A1": {
       "text": "Find all functions $ f: (0, \\infty) \\mapsto (0, \\infty)$ (so $ f$ is a function from the positive real numbers) such that\n\n\\[ \\frac {\\left( f(w) \\right)^2 + \\left( f(x) \\right)^2}{f(y^2) + f(z^2) } = \\frac {w^2 + x^2}{y^2 + z^2}\n\\]\n\nfor all positive real numbers $ w,x,y,z,$ satisfying $ wx = yz.$\n\nAuthor: Hojoo Lee, South Korea",

@@ -2633,39 +2633,69 @@
       "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/219756.json"
     },
     "isl:2001:A1": {
-      "text": "Let $ T$ denote the set of all ordered triples $ (p,q,r)$ of nonnegative integers. Find all functions $ f: T \\rightarrow \\mathbb{R}$ satisfying\n\\[ f(p,q,r) = \\begin{cases} 0 & \\text{if} \\; pqr = 0,\n1 + \\frac{1}{6}(f(p + 1,q - 1,r) + f(p - 1,q + 1,r) &\n+ f(p - 1,q,r + 1) + f(p + 1,q,r - 1) &\n+ f(p,q + 1,r - 1) + f(p,q - 1,r + 1)) & \\text{otherwise} \\end{cases}\n\\]\nfor all nonnegative integers $ p$, $ q$, $ r$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25399&length=1",
-      "archiveRow": 25399,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17447.json"
+      "text": "Let $T$ denote the set of all ordered triples $(p,q,r)$ of nonnegative integers. Find all functions $f:T\\to\\mathbb{R}$ such that \\[f(p,q,r)=\\begin{cases}0,&\\text{if }pqr=0,\\\\1+\\tfrac16\\bigl\\{f(p+1,q-1,r)+f(p-1,q+1,r)\\\\\\qquad+f(p-1,q,r+1)+f(p+1,q,r-1)\\\\\\qquad+f(p,q+1,r-1)+f(p,q-1,r+1)\\bigr\\},&\\text{otherwise.}\\end{cases}\\]",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "A1",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "A1",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:A2": {
-      "text": "Let $a_0, a_1, a_2, \\ldots$ be an arbitrary infinite sequence of positive numbers. Show that the inequality $1 + a_n > a_{n-1} \\sqrt[n]{2}$ holds for infinitely many positive integers $n$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25400&length=1",
-      "archiveRow": 25400,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17448.json"
+      "text": "Let $a_0,a_1,a_2,\\ldots$ be an arbitrary infinite sequence of positive numbers. Show that the inequality $1+a_n>a_{n-1}\\sqrt[n]{2}$ holds for infinitely many positive integers $n$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "A2",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:A3": {
-      "text": "Let $x_1,x_2,\\ldots,x_n$ be arbitrary real numbers. Prove the inequality\n\n\\[\n\\frac{x_1}{1+x_1^2} + \\frac{x_2}{1+x_1^2 + x_2^2} + \\cdots +\n\\frac{x_n}{1 + x_1^2 + \\cdots + x_n^2} < \\sqrt{n}.\n\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25401&length=1",
-      "archiveRow": 25401,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17449.json"
+      "text": "Let $x_1,x_2,\\ldots,x_n$ be arbitrary real numbers. Prove the inequality \\[\\frac{x_1}{1+x_1^2}+\\frac{x_2}{1+x_1^2+x_2^2}+\\cdots+\\frac{x_n}{1+x_1^2+\\cdots+x_n^2}<\\sqrt{n}.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "A3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:A4": {
-      "text": "Find all functions $f: \\mathbb{R} \\rightarrow \\mathbb{R}$, satisfying\\[\nf(xy)(f(x) - f(y)) = (x-y)f(x)f(y)\n\\]for all $x,y$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25402&length=1",
-      "archiveRow": 25402,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17450.json"
+      "text": "Find all functions $f:\\mathbb{R}\\to\\mathbb{R}$, satisfying \\[f(xy)(f(x)-f(y))=(x-y)f(x)f(y)\\] for all $x,y$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "A4",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "A4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:A5": {
-      "text": "Find all positive integers $a_1, a_2, \\ldots, a_n$ such that\n\n\\[\n\\frac{99}{100} = \\frac{a_0}{a_1} + \\frac{a_1}{a_2} + \\cdots +\n\\frac{a_{n-1}}{a_n},\n\\]\nwhere $a_0 = 1$ and $(a_{k+1}-1)a_{k-1} \\geq a_k^2(a_k - 1)$ for $k = 1,2,\\ldots,n-1$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25403&length=1",
-      "archiveRow": 25403,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17452.json"
+      "text": "Find all positive integers $a_1,a_2,\\ldots,a_n$ such that \\[\\frac{99}{100}=\\frac{a_0}{a_1}+\\frac{a_1}{a_2}+\\cdots+\\frac{a_{n-1}}{a_n},\\] where $a_0=1$ and $(a_{k+1}-1)a_{k-1}\\geq a_k^2(a_k-1)$ for $k=1,2,\\ldots,n-1$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "A5",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "A5",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:A6": {
       "text": "Prove that for all positive real numbers $a,b,c$,\\[ \\frac{a}{\\sqrt{a^2 + 8bc}} + \\frac{b}{\\sqrt{b^2 + 8ca}} + \\frac{c}{\\sqrt{c^2 + 8ab}} \\geq 1. \\]",
@@ -2677,11 +2707,17 @@
       "retrieved": "2026-10-23"
     },
     "isl:2001:C1": {
-      "text": "Let $A = (a_1, a_2, \\ldots, a_{2001})$ be a sequence of positive integers. Let $m$ be the number of 3-element subsequences $(a_i,a_j,a_k)$ with $1 \\leq i < j < k \\leq 2001$, such that $a_j = a_i + 1$ and $a_k = a_j + 1$. Considering all such sequences $A$, find the greatest value of $m$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25404&length=1",
-      "archiveRow": 25404,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17453.json"
+      "text": "Let $A=(a_1,a_2,\\ldots,a_{2001})$ be a sequence of positive integers. Let $m$ be the number of $3$-element subsequences $(a_i,a_j,a_k)$ with $1\\leq i<j<k\\leq 2001$, such that $a_j=a_i+1$ and $a_k=a_j+1$. Considering all such sequences $A$, find the greatest value of $m$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "C1",
+      "sourceFormat": "pdf",
+      "sourcePage": 7,
+      "sourceSection": "C1",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:C2": {
       "text": "Let $n$ be an odd integer greater than 1 and let $c_1, c_2, \\ldots, c_n$ be integers. For each permutation $a = (a_1, a_2, \\ldots, a_n)$ of $\\{1,2,\\ldots,n\\}$, define $S(a) = \\sum_{i=1}^n c_i a_i$. Prove that there exist permutations $a \\neq b$ of $\\{1,2,\\ldots,n\\}$ such that $n!$ is a divisor of $S(a)-S(b)$.",
@@ -2693,39 +2729,69 @@
       "retrieved": "2026-10-23"
     },
     "isl:2001:C3": {
-      "text": "Define a $ k$-clique to be a set of $ k$ people such that every pair of them are acquainted with each other. At a certain party, every pair of 3-cliques has at least one person in common, and there are no 5-cliques. Prove that there are two or fewer people at the party whose departure leaves no 3-clique remaining.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25405&length=1",
-      "archiveRow": 25405,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17455.json"
+      "text": "Define a $k$-clique to be a set of $k$ people such that every pair of them are acquainted with each other. At a certain party, every pair of $3$-cliques has at least one person in common, and there are no $5$-cliques. Prove that there are two or fewer people at the party whose departure leaves no $3$-clique remaining.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "C3",
+      "sourceFormat": "pdf",
+      "sourcePage": 7,
+      "sourceSection": "C3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:C4": {
-      "text": "A set of three nonnegative integers $\\{x,y,z\\}$ with $x < y < z$ is called historic if $\\{z-y,y-x\\} = \\{1776,2001\\}$. Show that the set of all nonnegative integers can be written as the union of pairwise disjoint historic sets.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25406&length=1",
-      "archiveRow": 25406,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17456.json"
+      "text": "A set of three nonnegative integers $\\{x,y,z\\}$ with $x<y<z$ is called historic if $\\{z-y,y-x\\}=\\{1776,2001\\}$. Show that the set of all nonnegative integers can be written as the union of pairwise disjoint historic sets.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "C4",
+      "sourceFormat": "pdf",
+      "sourcePage": 7,
+      "sourceSection": "C4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:C5": {
-      "text": "Find all finite sequences $(x_0, x_1, \\ldots,x_n)$ such that for every $j$, $0 \\leq j \\leq n$, $x_j$ equals the number of times $j$ appears in the sequence.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25407&length=1",
-      "archiveRow": 25407,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17457.json"
+      "text": "Find all finite sequences $(x_0,x_1,\\ldots,x_n)$ such that for every $j$, $0\\leq j\\leq n$, $x_j$ equals the number of times $j$ appears in the sequence.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "C5",
+      "sourceFormat": "pdf",
+      "sourcePage": 7,
+      "sourceSection": "C5",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:C6": {
-      "text": "For a positive integer $n$ define a sequence of zeros and ones to be balanced if it contains $n$ zeros and $n$ ones. Two balanced sequences $a$ and $b$ are neighbors if you can move one of the $2n$ symbols of $a$ to another position to form $b$. For instance, when $n = 4$, the balanced sequences $01101001$ and $00110101$ are neighbors because the third (or fourth) zero in the first sequence can be moved to the first or second position to form the second sequence. Prove that there is a set $S$ of at most $\\frac{1}{n+1} \\binom{2n}{n}$ balanced sequences such that every balanced sequence is equal to or is a neighbor of at least one sequence in $S$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25408&length=1",
-      "archiveRow": 25408,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17458.json"
+      "text": "For a positive integer $n$ define a sequence of zeros and ones to be balanced if it contains $n$ zeros and $n$ ones. Two balanced sequences $a$ and $b$ are neighbors if you can move one of the $2n$ symbols of $a$ to another position to form $b$. For instance, when $n=4$, the balanced sequences $01101001$ and $00110101$ are neighbors because the third (or fourth) zero in the first sequence can be moved to the first or second position to form the second sequence. Prove that there is a set $S$ of at most $\\frac{1}{n+1}\\binom{2n}{n}$ balanced sequences such that every balanced sequence is equal to or is a neighbor of at least one sequence in $S$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "C6",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "C6",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:C7": {
-      "text": "A pile of $n$ pebbles is placed in a vertical column. This configuration is modified according to the following rules. A pebble can be moved if it is at the top of a column which contains at least two more pebbles than the column immediately to its right. (If there are no pebbles to the right, think of this as a column with 0 pebbles.) At each stage, choose a pebble from among those that can be moved (if there are any) and place it at the top of the column to its right. If no pebbles can be moved, the configuration is called a final configuration. For each $n$, show that, no matter what choices are made at each stage, the final configuration obtained is unique. Describe that configuration in terms of $n$.\n\n[IMO ShortList 2001, combinatorics problem 7, alternative](http://www.mathlinks.ro/Forum/viewtopic.php?p=119189)",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25409&length=1",
-      "archiveRow": 25409,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17459.json"
+      "text": "A pile of $n$ pebbles is placed in a vertical column. This configuration is modified according to the following rules. A pebble can be moved if it is at the top of a column which contains at least two more pebbles than the column immediately to its right. (If there are no pebbles to the right, think of this as a column with $0$ pebbles.) At each stage, choose a pebble from among those that can be moved (if there are any) and place it at the top of the column to its right. If no pebbles can be moved, the configuration is called a final configuration. For each $n$, show that, no matter what choices are made at each stage, the final configuration obtained is unique. Describe that configuration in terms of $n$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "C7",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "C7",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:C8": {
       "text": "Twenty-one girls and twenty-one boys took part in a mathematical competition. It turned out that each contestant solved at most six problems, and for each pair of a girl and a boy, there was at least one problem that was solved by both the girl and the boy. Show that there is a problem that was solved by at least three girls and at least three boys.",
@@ -2825,32 +2891,56 @@
       "sourceLabel": "Attributed reproduction of the 2001 shortlist booklet hosted by the IMO Compendium"
     },
     "isl:2001:N1": {
-      "text": "Prove that there is no positive integer $n$ such that, for $k = 1,2,\\ldots,9$, the leftmost digit (in decimal notation) of $(n+k)!$ equals $k$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25416&length=1",
-      "archiveRow": 25416,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17470.json"
+      "text": "Prove that there is no positive integer $n$ such that, for $k=1,2,\\ldots,9$, the leftmost digit (in decimal notation) of $(n+k)!$ equals $k$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "N1",
+      "sourceFormat": "pdf",
+      "sourcePage": 12,
+      "sourceSection": "N1",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:N2": {
-      "text": "Consider the system\\begin{align*}x + y &= z + u, \\\\ 2xy &= zu.\\end{align*}Find the greatest value of the real constant $m$ such that $m \\leq x/y$ for any positive integer solution $(x,y,z,u)$ of the system, with $x \\geq y$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25417&length=1",
-      "archiveRow": 25417,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17471.json"
+      "text": "Consider the system \\[\\begin{aligned}x+y&=z+u\\\\2xy&=zu.\\end{aligned}\\] Find the greatest value of the real constant $m$ such that $m\\leq x/y$ for any positive integer solution $(x,y,z,u)$ of the system, with $x\\geq y$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "N2",
+      "sourceFormat": "pdf",
+      "sourcePage": 12,
+      "sourceSection": "N2",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:N3": {
-      "text": "Let $ a_1 \\equal{} 11^{11}, \\, a_2 \\equal{} 12^{12}, \\, a_3 \\equal{} 13^{13}$, and $ a_n \\equal{} |a_{n \\minus{} 1} \\minus{} a_{n \\minus{} 2}| \\plus{} |a_{n \\minus{} 2} \\minus{} a_{n \\minus{} 3}|, n \\geq 4.$ Determine $ a_{14^{14}}$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25418&length=1",
-      "archiveRow": 25418,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17472.json"
+      "text": "Let $a_1=11^{11}$, $a_2=12^{12}$, $a_3=13^{13}$, and \\[a_n=|a_{n-1}-a_{n-2}|+|a_{n-2}-a_{n-3}|,\\qquad n\\geq4.\\] Determine $a_{14^{14}}$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "N3",
+      "sourceFormat": "pdf",
+      "sourcePage": 12,
+      "sourceSection": "N3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:N4": {
-      "text": "Let $p \\geq 5$ be a prime number. Prove that there exists an integer $a$ with $1 \\leq a \\leq p-2$ such that neither $a^{p-1}-1$ nor $(a+1)^{p-1}-1$ is divisible by $p^2$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25419&length=1",
-      "archiveRow": 25419,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17473.json"
+      "text": "Let $p\\geq5$ be a prime number. Prove that there exists an integer $a$ with $1\\leq a\\leq p-2$ such that neither $a^{p-1}-1$ nor $(a+1)^{p-1}-1$ is divisible by $p^2$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "N4",
+      "sourceFormat": "pdf",
+      "sourcePage": 12,
+      "sourceSection": "N4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2001:N5": {
       "text": "Let $a > b > c > d$ be positive integers and suppose that\\[ ac + bd = (b+d+a-c)(b+d-a+c). \\]Prove that $ab + cd$ is not prime.",
@@ -2862,11 +2952,17 @@
       "retrieved": "2026-10-23"
     },
     "isl:2001:N6": {
-      "text": "Is it possible to find $100$ positive integers not exceeding $25,000$, such that all pairwise sums of them are different?",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25420&length=1",
-      "archiveRow": 25420,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17475.json"
+      "text": "Is it possible to find $100$ positive integers not exceeding $25{,}000$, such that all pairwise sums of them are different?",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl01.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "N6",
+      "sourceFormat": "pdf",
+      "sourcePage": 12,
+      "sourceSection": "N6",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "7dfd09cd518ef057cd60118bab65b7f9ca6ce7c5586994d2e8d403230003de44",
+      "verified": "2026-11-30"
     },
     "isl:2002:A1": {
       "text": "Find all functions $f$ from the reals to the reals such that \\[f(f(x)+y)=2x+f(f(y)-x)\\] for all real $x,y$.",

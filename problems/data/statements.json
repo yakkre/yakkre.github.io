@@ -1472,39 +1472,69 @@
       "retrieved": "2026-10-27"
     },
     "isl:1996:A1": {
-      "text": "Suppose that $a, b, c > 0$ such that $abc = 1$. Prove that\\[ \\frac{ab}{ab + a^5 + b^5} + \\frac{bc}{bc + b^5 + c^5} + \\frac{ca}{ca + c^5 + a^5} \\leq 1. \\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25317&length=1",
-      "archiveRow": 25317,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/7812.json"
+      "text": "Let $a,b,$ and $c$ be positive real numbers such that $abc=1$. Prove that\n\n\\[\\frac{ab}{a^5+b^5+ab}+\\frac{bc}{b^5+c^5+bc}+\\frac{ca}{c^5+a^5+ca}\\leq1.\\]\n\nWhen does equality hold?",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "A1",
+      "sourceFormat": "pdf",
+      "sourcePage": 296,
+      "sourceSection": "A1",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:A2": {
-      "text": "Let $ a_1 \\geq a_2 \\geq \\ldots \\geq a_n$ be real numbers such that for all integers $ k > 0,$\\[ a^k_1 \\plus{} a^k_2 \\plus{} \\ldots \\plus{} a^k_n \\geq 0.\\]\n\nLet $ p \\equal{}\\max\\{|a_1|, \\ldots, |a_n|\\}.$ Prove that $ p \\equal{} a_1$ and that\n\n\\[ (x \\minus{} a_1) \\cdot (x \\minus{} a_2) \\cdots (x \\minus{} a_n) \\leq x^n \\minus{} a^n_1\\]for all $ x > a_1.$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25299&length=1",
-      "archiveRow": 25299,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219647.json"
+      "text": "Let $a_1\\geq a_2\\geq\\cdots\\geq a_n$ be real numbers such that\n\n\\[a_1^k+a_2^k+\\cdots+a_n^k\\geq0\\]\n\nfor all integers $k>0$. Let $p=\\max\\{|a_1|,\\ldots,|a_n|\\}$. Prove that $p=a_1$ and that\n\n\\[(x-a_1)(x-a_2)\\cdots(x-a_n)\\leq x^n-a_1^n\\]\n\nfor all $x>a_1$.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 296,
+      "sourceSection": "A2",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:A3": {
-      "text": "Let $ a > 2$ be given, and starting $ a_0 \\equal{} 1, a_1 \\equal{} a$ define recursively:\n\n\\[ a_{n\\plus{}1} \\equal{} \\left(\\frac{a^2_n}{a^2_{n\\minus{}1}} \\minus{} 2 \\right) \\cdot a_n.\\]\n\nShow that for all integers $ k > 0,$ we have: $ \\sum^k_{i \\equal{} 0} \\frac{1}{a_i} < \\frac12 \\cdot (2 \\plus{} a \\minus{} \\sqrt{a^2\\minus{}4}).$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25300&length=1",
-      "archiveRow": 25300,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219649.json"
+      "text": "Let $a>2$ be given, and define recursively\n\n\\[a_0=1,\\quad a_1=a,\\quad a_{n+1}=\\left(\\frac{a_n^2}{a_{n-1}^2}-2\\right)a_n.\\]\n\nShow that for all $k\\in\\mathbb N$, we have\n\n\\[\\frac1{a_0}+\\frac1{a_1}+\\frac1{a_2}+\\cdots+\\frac1{a_k}<\\frac12\\left(2+a-\\sqrt{a^2-4}\\right).\\]",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 296,
+      "sourceSection": "A3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:A4": {
-      "text": "Let $ a_{1}, a_{2}...a_{n}$ be non-negative reals, not all zero. Show that that\n(a) The polynomial $ p(x) \\equal{} x^{n} \\minus{} a_{1}x^{n \\minus{} 1} \\plus{} ... \\minus{} a_{n \\minus{} 1}x \\minus{} a_{n}$ has preceisely 1 positive real root $ R$.\n(b) let $ A \\equal{} \\sum_{i \\equal{} 1}^n a_{i}$ and $ B \\equal{} \\sum_{i \\equal{} 1}^n ia_{i}$. Show that $ A^{A} \\leq R^{B}$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25319&length=1",
-      "archiveRow": 25319,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/91052.json"
+      "text": "Let $a_1,a_2,\\ldots,a_n$ be nonnegative real numbers, not all zero.\n\n(a) Prove that $x^n-a_1x^{n-1}-\\cdots-a_{n-1}x-a_n=0$ has precisely one positive real root.\n\n(b) Let $A=\\sum_{j=1}^n a_j$, $B=\\sum_{j=1}^n ja_j$, and let $R$ be the positive real root of the equation in part (a). Prove that\n\n\\[A^A\\leq R^B.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "A4",
+      "sourceFormat": "pdf",
+      "sourcePage": 296,
+      "sourceSection": "A4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:A5": {
-      "text": "Let $ P(x)$ be the real polynomial function, $ P(x) \\equal{} ax^3 \\plus{} bx^2 \\plus{} cx \\plus{} d.$ Prove that if $ |P(x)| \\leq 1$ for all $ x$ such that $ |x| \\leq 1,$ then\n\n\\[ |a| \\plus{} |b| \\plus{} |c| \\plus{} |d| \\leq 7.\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25301&length=1",
-      "archiveRow": 25301,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219650.json"
+      "text": "Let $P(x)$ be the real polynomial function $P(x)=ax^3+bx^2+cx+d$. Prove that if $|P(x)|\\leq1$ for all $x$ such that $|x|\\leq1$, then\n\n\\[|a|+|b|+|c|+|d|\\leq7.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "A5",
+      "sourceFormat": "pdf",
+      "sourcePage": 296,
+      "sourceSection": "A5",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:A6": {
       "text": "Let $n$ be an even positive integer. Prove that there exists a positive integer $k$ such that\n$$k=f(x)(x+1)^n+g(x)(x^n+1)$$\nfor some polynomials $f(x),g(x)$ having integer coefficients. If $k_0$ denotes the least such $k$, determine $k_0$ as a function of $n$.",
@@ -1519,11 +1549,17 @@
       "sourceLabel": "The IMO Compendium: 1996 shortlist reproduction; not a direct organizer booklet"
     },
     "isl:1996:A7": {
-      "text": "Let $ f$ be a function from the set of real numbers $ \\mathbb{R}$ into itself such for all $ x \\in \\mathbb{R},$ we have $ |f(x)| \\leq 1$ and\n\n\\[ f \\left( x \\plus{} \\frac{13}{42} \\right) \\plus{} f(x) \\equal{} f \\left( x \\plus{} \\frac{1}{6} \\right) \\plus{} f \\left( x \\plus{} \\frac{1}{7} \\right).\\]\n\nProve that $ f$ is a periodic function (that is, there exists a non-zero real number $ c$ such $ f(x\\plus{}c) \\equal{} f(x)$ for all $ x \\in \\mathbb{R}$).",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25303&length=1",
-      "archiveRow": 25303,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219655.json"
+      "text": "Let $f$ be a function from the set of real numbers $\\mathbb R$ into itself such that for all $x\\in\\mathbb R$, we have $|f(x)|\\leq1$ and\n\n\\[f\\left(x+\\frac{13}{42}\\right)+f(x)=f\\left(x+\\frac16\\right)+f\\left(x+\\frac17\\right).\\]\n\nProve that $f$ is a periodic function (that is, there exists a nonzero real number $c$ such that $f(x+c)=f(x)$ for all $x\\in\\mathbb R$).",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "A7",
+      "sourceFormat": "pdf",
+      "sourcePage": 297,
+      "sourceSection": "A7",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:A8": {
       "text": "Let $ \\mathbb{N}_0$ denote the set of nonnegative integers. Find all functions $ f$ from $ \\mathbb{N}_0$ to itself such that\n\n\\[ f(m + f(n)) = f(f(m)) + f(n)\\qquad \\text{for all} \\; m, n \\in \\mathbb{N}_0.\n\\]",
@@ -1535,11 +1571,17 @@
       "retrieved": "2026-10-26"
     },
     "isl:1996:A9": {
-      "text": "Let the sequence $ a(n), n \\equal{} 1,2,3, \\ldots$ be generated as follows with $ a(1) \\equal{} 0,$ and for $ n > 1:$\n\n\\[ a(n) \\equal{} a\\left( \\left \\lfloor \\frac{n}{2} \\right \\rfloor \\right) \\plus{} (\\minus{}1)^{\\frac{n(n\\plus{}1)}{2}}.\\]\n\n1.) Determine the maximum and minimum value of $ a(n)$ over $ n \\leq 1996$ and find all $ n \\leq 1996$ for which these extreme values are attained.\n\n2.) How many terms $ a(n), n \\leq 1996,$ are equal to 0?",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25304&length=1",
-      "archiveRow": 25304,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219658.json"
+      "text": "Let the sequence $a(n)$, $n=1,2,3,\\ldots$, be generated as follows: $a(1)=0$, and for $n>1$,\n\n\\[a(n)=a(\\left[n/2\\right])+(-1)^{\\frac{n(n+1)}2}.\\]\n\n(Here $\\left[t\\right]=$ the greatest integer $\\leq t$.)\n\n(a) Determine the maximum and minimum value of $a(n)$ over $n\\leq1996$ and find all $n\\leq1996$ for which these extreme values are attained.\n\n(b) How many terms $a(n)$, $n\\leq1996$, are equal to $0$?",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "A9",
+      "sourceFormat": "pdf",
+      "sourcePage": 297,
+      "sourceSection": "A9",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:C1": {
       "text": "We are given a positive integer $ r$ and a rectangular board $ ABCD$ with dimensions $ AB = 20, BC = 12$. The rectangle is divided into a grid of $ 20 \\times 12$ unit squares. The following moves are permitted on the board: one can move from one square to another only if the distance between the centers of the two squares is $ \\sqrt {r}$. The task is to find a sequence of moves leading from the square with $ A$ as a vertex to the square with $ B$ as a vertex.\n\n(a) Show that the task cannot be done if $ r$ is divisible by 2 or 3.\n\n(b) Prove that the task is possible when $ r = 73$.\n\n(c) Can the task be done when $ r = 97$?",
@@ -1551,25 +1593,43 @@
       "retrieved": "2026-10-26"
     },
     "isl:1996:C2": {
-      "text": "A square $ (n \\minus{} 1) \\times (n \\minus{} 1)$ is divided into $ (n \\minus{} 1)^2$ unit squares in the usual manner. Each of the $ n^2$ vertices of these squares is to be coloured red or blue. Find the number of different colourings such that each unit square has exactly two red vertices. (Two colouring schemse are regarded as different if at least one vertex is coloured differently in the two schemes.)",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25298&length=1",
-      "archiveRow": 25298,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/156356.json"
+      "text": "An $(n-1)\\times(n-1)$ square is divided into $(n-1)^2$ unit squares in the usual manner. Each of the $n^2$ vertices of these squares is to be colored red or blue. Find the number of different colorings such that each unit square has exactly two red vertices. (Two coloring schemes are regarded as different if at least one vertex is colored differently in the two schemes.)",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "C2",
+      "sourceFormat": "pdf",
+      "sourcePage": 299,
+      "sourceSection": "C2",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:C3": {
-      "text": "Let $ k,m,n$ be integers such that $ 1 < n \\leq m \\minus{} 1 \\leq k.$ Determine the maximum size of a subset $ S$ of the set $ \\{1,2,3, \\ldots, k\\minus{}1,k\\}$ such that no $ n$ distinct elements of $ S$ add up to $ m.$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25312&length=1",
-      "archiveRow": 25312,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219675.json"
+      "text": "Let $k,m,n$ be integers such that $1<n\\leq m-1\\leq k$. Determine the maximum size of a subset $S$ of the set $\\{1,2,3,\\ldots,k\\}$ such that no $n$ distinct elements of $S$ add up to $m$.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "C3",
+      "sourceFormat": "pdf",
+      "sourcePage": 300,
+      "sourceSection": "C3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:C4": {
-      "text": "Determine whether or nor there exist two disjoint infinite sets $ A$ and $ B$ of points in the plane satisfying the following conditions:\n\na.) No three points in $ A \\cup B$ are collinear, and the distance between any two points in $ A \\cup B$ is at least 1.\n\nb.) There is a point of $ A$ in any triangle whose vertices are in $ B,$ and there is a point of $ B$ in any triangle whose vertices are in $ A.$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25313&length=1",
-      "archiveRow": 25313,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219677.json"
+      "text": "Determine whether or not there exist two disjoint infinite sets $A$ and $B$ of points in the plane satisfying the following conditions:\n\n(i) No three points in $A\\cup B$ are collinear, and the distance between any two points in $A\\cup B$ is at least $1$.\n\n(ii) There is a point of $A$ in any triangle whose vertices are in $B$, and there is a point of $B$ in any triangle whose vertices are in $A$.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "C4",
+      "sourceFormat": "pdf",
+      "sourcePage": 300,
+      "sourceSection": "C4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:C5": {
       "text": "Let $ p,q,n$ be three positive integers with $ p + q < n$. Let $ (x_{0},x_{1},\\cdots ,x_{n})$ be an $ (n + 1)$-tuple of integers satisfying the following conditions :\n\n(a) $ x_{0} = x_{n} = 0$, and\n\n(b) For each $ i$ with $ 1\\leq i\\leq n$, either $ x_{i} - x_{i - 1} = p$ or $ x_{i} - x_{i - 1} = - q$.\n\nShow that there exist indices $ i < j$ with $ (i,j)\\neq (0,n)$, such that $ x_{i} = x_{j}$.",
@@ -1590,11 +1650,17 @@
       "retrieved": "2026-10-26"
     },
     "isl:1996:C7": {
-      "text": "let $ V$ be a finitive set and $ g$ and $ f$ be two injective surjective functions from $ V$ to $ V$.let $ T$ and $ S$ be two sets such that they are defined as following\"\n$ S \\equal{} \\{w \\in V: f(f(w)) \\equal{} g(g(w))\\}$\n$ T \\equal{} \\{w \\in V: f(g(w)) \\equal{} g(f(w))\\}$\nwe know that $ S \\cup T \\equal{} V$, prove:\nfor each $ w \\in V : f(w) \\in S$ if and only if $ g(w) \\in S$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25315&length=1",
-      "archiveRow": 25315,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/40064.json"
+      "text": "Let $U$ be a finite set and let $f,g$ be bijective functions from $U$ onto itself. Let\n\n\\[S=\\{w\\in U:f(f(w))=g(g(w))\\},\\qquad T=\\{w\\in U:f(g(w))=g(f(w))\\},\\]\n\nand suppose that $U=S\\cup T$. Prove that for $w\\in U$, $f(w)\\in S$ if and only if $g(w)\\in S$.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "C7",
+      "sourceFormat": "pdf",
+      "sourcePage": 300,
+      "sourceSection": "C7",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:G1": {
       "text": "Let $H$ be the orthocenter of triangle $ABC$, and let $P$ lie on its circumcircle, distinct from $A,B,C$. Let $E$ be the foot of altitude $BH$. Construct parallelograms $PAQB$ and $PARC$, and put $X=AQ\\cap HR$. Prove that $EX\\parallel AP$.",
@@ -1686,11 +1752,17 @@
       "transcription": "Mathematically equivalent wording and normalized LaTeX; matched to the complete printed statement."
     },
     "isl:1996:N1": {
-      "text": "Four integers are marked on a circle. On each step we simultaneously replace each number by the difference between this number and next number on the circle, moving in a clockwise direction; that is, the numbers $ a,b,c,d$ are replaced by $ a\\minus{}b,b\\minus{}c,c\\minus{}d,d\\minus{}a.$ Is it possible after 1996 such to have numbers $ a,b,c,d$ such the numbers $ |bc\\minus{}ad|, |ac \\minus{} bd|, |ab \\minus{} cd|$ are primes?",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25308&length=1",
-      "archiveRow": 25308,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219668.json"
+      "text": "Four integers are marked on a circle. At each step we simultaneously replace each number by the difference between this number and the next number on the circle, in a given direction (that is, the numbers $a,b,c,d$ are replaced by $a-b$, $b-c$, $c-d$, $d-a$). Is it possible after 1996 such steps to have numbers $a,b,c,d$ such that the numbers $|bc-ad|$, $|ac-bd|$, $|ab-cd|$ are primes?",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "N1",
+      "sourceFormat": "pdf",
+      "sourcePage": 299,
+      "sourceSection": "N1",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:N2": {
       "text": "The positive integers $ a$ and $ b$ are such that the numbers $ 15a + 16b$ and $ 16a - 15b$ are both squares of positive integers. What is the least possible value that can be taken on by the smaller of these two squares?",
@@ -1702,25 +1774,43 @@
       "retrieved": "2026-10-26"
     },
     "isl:1996:N3": {
-      "text": "A finite sequence of integers $ a_0, a_1, \\ldots, a_n$ is called quadratic if for each $ i$ in the set $ \\{1,2 \\ldots, n\\}$ we have the equality $ |a_i \\minus{} a_{i\\minus{}1}| \\equal{} i^2.$\n\na.) Prove that any two integers $ b$ and $ c,$ there exists a natural number $ n$ and a quadratic sequence with $ a_0 \\equal{} b$ and $ a_n \\equal{} c.$\n\nb.) Find the smallest natural number $ n$ for which there exists a quadratic sequence with $ a_0 \\equal{} 0$ and $ a_n \\equal{} 1996.$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25309&length=1",
-      "archiveRow": 25309,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219669.json"
+      "text": "A finite sequence of integers $a_0,a_1,\\ldots,a_n$ is called quadratic if for each $i\\in\\{1,2,\\ldots,n\\}$ we have the equality $|a_i-a_{i-1}|=i^2$.\n\n(a) Prove that for any two integers $b$ and $c$, there exist a natural number $n$ and a quadratic sequence with $a_0=b$ and $a_n=c$.\n\n(b) Find the smallest natural number $n$ for which there exists a quadratic sequence with $a_0=0$ and $a_n=1996$.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "N3",
+      "sourceFormat": "pdf",
+      "sourcePage": 299,
+      "sourceSection": "N3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:N4": {
-      "text": "Find all positive integers $ a$ and $ b$ for which\n\n\\[ \\left \\lfloor \\frac{a^2}{b} \\right \\rfloor \\plus{} \\left \\lfloor \\frac{b^2}{a} \\right \\rfloor \\equal{} \\left \\lfloor \\frac{a^2 \\plus{} b^2}{ab} \\right \\rfloor \\plus{} ab.\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25310&length=1",
-      "archiveRow": 25310,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219671.json"
+      "text": "Find all positive integers $a$ and $b$ for which\n\n\\[\\left[\\frac{a^2}{b}\\right]+\\left[\\frac{b^2}{a}\\right]=\\left[\\frac{a^2+b^2}{ab}\\right]+ab\\]\n\nwhere as usual, $\\left[t\\right]$ refers to greatest integer that is less than or equal to $t$.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "N4",
+      "sourceFormat": "pdf",
+      "sourcePage": 299,
+      "sourceSection": "N4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1996:N5": {
-      "text": "Show that there exists a bijective function $ f: \\mathbb{N}_{0}\\to \\mathbb{N}_{0}$ such that for all $ m,n\\in \\mathbb{N}_{0}$:\n\\[ f(3mn \\plus{} m \\plus{} n) \\equal{} 4f(m)f(n) \\plus{} f(m) \\plus{} f(n).\n\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25311&length=1",
-      "archiveRow": 25311,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219672.json"
+      "text": "Let $\\mathbb N_0$ denote the set of nonnegative integers. Find a bijective function $f$ from $\\mathbb N_0$ into $\\mathbb N_0$ such that for all $m,n\\in\\mathbb N_0$,\n\n\\[f(3mn+m+n)=4f(m)f(n)+f(m)+f(n).\\]",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "N5",
+      "sourceFormat": "pdf",
+      "sourcePage": 299,
+      "sourceSection": "N5",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1997:P1": {
       "text": "In the plane the points with integer coordinates are the vertices of unit squares. The squares are coloured alternately black and white (as on a chessboard). For any pair of positive integers $ m$ and $ n$, consider a right-angled triangle whose vertices have integer coordinates and whose legs, of lengths $ m$ and $ n$, lie along edges of the squares. Let $ S_1$ be the total area of the black part of the triangle and $ S_2$ be the total area of the white part. Let $ f(m,n) = | S_1 - S_2 |$.\n\na) Calculate $ f(m,n)$ for all positive integers $ m$ and $ n$ which are either both even or both odd.\n\nb) Prove that $ f(m,n) \\leq \\frac 12 \\max \\{m,n \\}$ for all $ m$ and $ n$.\n\nc) Show that there is no constant $ C\\in\\mathbb{R}$ such that $ f(m,n) < C$ for all $ m$ and $ n$.",

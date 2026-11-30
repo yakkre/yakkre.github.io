@@ -15847,7 +15847,7 @@
       "verified": "2026-11-27"
     },
     "usamo:2009:3": {
-      "text": "We define a chessboard polygon to be a simple polygon whose sides are situated along lines of the form $x=a$ or $y=b$, where $a$ and $b$ are integers. These lines divide the interior into unit squares, which are shaded alternately gray and white so that adjacent squares have different colors. To tile a chessboard polygon by dominoes is to exactly cover the polygon by non-overlapping $ 1 \\times 2$ rectangles. Finally, a tasteful tiling is one which avoids the two configurations of dominoes and colors shown on the left below. Two tilings of a $3 \\times 4$ rectangle are shown; the first one is tasteful, while the second is not, due to the vertical dominoes in the upper right corner.\n\nProve that (a) if a chessboard polygon can be tiled by dominoes, then it can be done so tastefully, and (b) such a tasteful tiling is unique.\n\nProposed by Sam Vandervelde.",
+      "text": "We define a chessboard polygon to be a simple polygon whose sides are situated along lines of the form $x=a$ or $y=b$, where $a$ and $b$ are integers. These lines divide the interior into unit squares, which are shaded alternately gray and white so that adjacent squares have different colors. To tile a chessboard polygon by dominoes is to exactly cover the polygon by non-overlapping $ 1 \\times 2$ rectangles. Finally, a tasteful tiling is one which avoids the two configurations of dominoes and colors shown on the left below. Two tilings of a $3 \\times 4$ rectangle are shown; the first one is tasteful, while the second is not, due to the vertical dominoes in the upper right corner.\n\n![Two forbidden domino configurations and two tilings of a 3 by 4 rectangle](figures/usamo-2009-3.png)\n\nProve that (a) if a chessboard polygon can be tiled by dominoes, then it can be done so tastefully, and (b) such a tasteful tiling is unique.\n\nProposed by Sam Vandervelde.",
       "kind": "official",
       "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2009-notes.tex",
       "sourceYear": 2009,
@@ -15856,7 +15856,16 @@
       "sourceSection": "USAMO 2009/3",
       "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
       "sourceSha256": "48cb55a120764c06630af17d241a2c49547eab78b26457b844ecfc61c1196dd8",
-      "verified": "2026-11-27"
+      "verified": "2026-11-30",
+      "figures": [
+        {
+          "src": "figures/usamo-2009-3.png",
+          "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2009-notes.pdf",
+          "sourcePage": 2,
+          "sourceSha256": "054a49c42bf430e9ace8668ed7b72e1ef2c6532968c3809e2d7ba301b4571f4b",
+          "cropped": "2026-11-30"
+        }
+      ]
     },
     "usamo:2009:4": {
       "text": "For $n \\ge 2$, let $a_1$, $a_2$, $\\dots$, $a_n$ be positive real numbers such that \\[ \\left( a_1 + a_2 + \\dots + a_n \\right) \\left( \\frac{1}{a_1} + \\frac{1}{a_2} + \\dots + \\frac{1}{a_n} \\right) \\le \\left( n + \\frac12 \\right)^2. \\] Prove that $\\max\\left( a_1, \\dots, a_n \\right) \\le 4 \\min\\left( a_1, \\dots, a_n \\right)$.\n\nProposed by Titu Andreescu.",
@@ -16181,9 +16190,21 @@
       "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
       "sourceSha256": "a7430f23cda8429a15ca9289a6d99b58868ecfef5d3392d4c96828c8e57c1a2f",
       "verified": "2026-11-27"
+    },
+    "isl:1994:G2": {
+      "text": "Corrected statement (following the source footnote):\n\n$ABCD$ is a quadrilateral with $BC$ parallel to $AD$. $M$ is the midpoint of $CD$, $P$ that of $MA$ and $Q$ that of $MB$. The lines $DP$ and $CQ$ meet at $N$. Prove that $N$ is not outside quadrilateral $ABCD$.\n\nSource note: the printed statement says triangle $ABM$. The source footnote identifies that assertion as false and replaces it with quadrilateral $ABCD$. The catalogue classifications refer to this corrected version.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1994,
+      "sourceProblem": "G2",
+      "sourcePage": 288,
+      "sourceLabel": "The IMO Compendium shortlist reproduction; corrected version specified in the printed footnote, not an organizer-original paper",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30",
+      "statementVersion": "corrected per source footnote",
+      "sourceCaveat": "The literal printed triangle ABM assertion is false. This active entry explicitly follows the source footnote correcting the target to quadrilateral ABCD, matching the current catalogue proofs. The original printed-version supplement remains on hold.",
+      "transcription": "Printed wording with triangle ABM replaced by quadrilateral ABCD as the source footnote specifies; correction labelled explicitly. Original printed-version supplement remains on hold."
     }
   },
-  "pendingKeys": [
-    "isl:1994:G2"
-  ]
+  "pendingKeys": []
 }

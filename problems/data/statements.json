@@ -1732,25 +1732,43 @@
       "retrieved": "2026-10-26"
     },
     "isl:1997:P10": {
-      "text": "Find all positive integers $ k$ for which the following statement is true: If $ F(x)$ is a polynomial with integer coefficients satisfying the condition $ 0 \\leq F(c) \\leq k$ for each $ c\\in \\{0,1,\\ldots,k \\plus{} 1\\}$, then $ F(0) \\equal{} F(1) \\equal{} \\ldots \\equal{} F(k \\plus{} 1)$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25331&length=1",
-      "archiveRow": 25331,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1997 IMO Shortlist/55042.json"
+      "text": "Find all positive integers $k$ for which the following statement is true:\n\nIf $F(x)$ is a polynomial with integer coefficients satisfying the condition\n\n\\[0\\leq F(c)\\leq k\\quad\\text{for each }c\\in\\{0,1,\\ldots,k+1\\},\\]\n\nthen $F(0)=F(1)=\\cdots=F(k+1)$.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1997,
+      "sourceProblem": "P10",
+      "sourceFormat": "pdf",
+      "sourcePage": 303,
+      "sourceSection": "P10",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1997:P11": {
-      "text": "Let $ P(x)$ be a polynomial with real coefficients such that $ P(x) > 0$ for all $ x \\geq 0.$ Prove that there exists a positive integer n such that $ (1 \\plus{} x)^n \\cdot P(x)$ is a polynomial with nonnegative coefficients.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25325&length=1",
-      "archiveRow": 25325,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1997 IMO Shortlist/219808.json"
+      "text": "Let $P(x)$ be a polynomial with real coefficients such that $P(x)>0$ for all $x\\geq0$. Prove that there exists a positive integer $n$ such that $(1+x)^nP(x)$ is a polynomial with nonnegative coefficients.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1997,
+      "sourceProblem": "P11",
+      "sourceFormat": "pdf",
+      "sourcePage": 303,
+      "sourceSection": "P11",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1997:P12": {
-      "text": "Let $ p$ be a prime number and $ f$ an integer polynomial of degree $ d$ such that $ f(0) = 0,f(1) = 1$ and $ f(n)$ is congruent to $ 0$ or $ 1$ modulo $ p$ for every integer $ n$. Prove that $ d\\geq p - 1$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25330&length=1",
-      "archiveRow": 25330,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1997 IMO Shortlist/49788.json"
+      "text": "Let $p$ be a prime number and let $f(x)$ be a polynomial of degree $d$ with integer coefficients such that:\n\n(i) $f(0)=0$, $f(1)=1$;\n\n(ii) for every positive integer $n$, the remainder of the division of $f(n)$ by $p$ is either $0$ or $1$.\n\nProve that $d\\geq p-1$.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1997,
+      "sourceProblem": "P12",
+      "sourceFormat": "pdf",
+      "sourcePage": 303,
+      "sourceSection": "P12",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1997:P13": {
       "text": "In town $ A,$ there are $ n$ girls and $ n$ boys, and each girl knows each boy. In town $ B,$ there are $ n$ girls $ g_1, g_2, \\ldots, g_n$ and $ 2n - 1$ boys $ b_1, b_2, \\ldots, b_{2n-1}.$ The girl $ g_i,$ $ i = 1, 2, \\ldots, n,$ knows the boys $ b_1, b_2, \\ldots, b_{2i-1},$ and no others. For all $ r = 1, 2, \\ldots, n,$ denote by $ A(r),B(r)$ the number of different ways in which $ r$ girls from town $ A,$ respectively town $ B,$ can dance with $ r$ boys from their own town, forming $ r$ pairs, each girl with a boy she knows. Prove that $ A(r) = B(r)$ for each $ r = 1, 2, \\ldots, n.$",
@@ -1772,10 +1790,16 @@
     },
     "isl:1997:P15": {
       "text": "An infinite arithmetic progression whose terms are positive integers contains the square of an integer and the cube of an integer. Show that it contains the sixth power of an integer.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25332&length=1",
-      "archiveRow": 25332,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1997 IMO Shortlist/658.json"
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1997,
+      "sourceProblem": "P15",
+      "sourceFormat": "pdf",
+      "sourcePage": 304,
+      "sourceSection": "P15",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1997:P16": {
       "text": "In an acute triangle $ABC$, let $AD,BE$ be altitudes and $AP,BQ$ internal angle bisectors. Let $I,O$ be the incenter and circumcenter. Prove that $D,E,I$ are collinear if and only if $P,Q,O$ are collinear.",
@@ -1809,18 +1833,30 @@
       "transcription": "Mathematically equivalent wording and normalized LaTeX; matched to the complete printed statement."
     },
     "isl:1997:P19": {
-      "text": "Let $ a_1\\geq \\cdots \\geq a_n \\geq a_{n \\plus{} 1} \\equal{} 0$ be real numbers. Show that\n\\[ \\sqrt {\\sum_{k \\equal{} 1}^n a_k} \\leq \\sum_{k \\equal{} 1}^n \\sqrt k (\\sqrt {a_k} \\minus{} \\sqrt {a_{k \\plus{} 1}}).\n\\]\nProposed by Romania",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25333&length=1",
-      "archiveRow": 25333,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1997 IMO Shortlist/6584.json"
+      "text": "Let $a_1\\geq\\cdots\\geq a_n\\geq a_{n+1}=0$ be a sequence of real numbers. Prove that\n\n\\[\\sqrt{\\sum_{k=1}^n a_k}\\leq\\sum_{k=1}^n\\sqrt k\\left(\\sqrt{a_k}-\\sqrt{a_{k+1}}\\right).\\]",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1997,
+      "sourceProblem": "P19",
+      "sourceFormat": "pdf",
+      "sourcePage": 304,
+      "sourceSection": "P19",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1997:P2": {
-      "text": "Let $ R_1,R_2, \\ldots$ be the family of finite sequences of positive integers defined by the following rules: $ R_1 \\equal{} (1),$ and if $ R_{n - 1} \\equal{} (x_1, \\ldots, x_s),$ then\n\n\\[ R_n \\equal{} (1, 2, \\ldots, x_1, 1, 2, \\ldots, x_2, \\ldots, 1, 2, \\ldots, x_s, n).\\]\n\nFor example, $ R_2 \\equal{} (1, 2),$ $ R_3 \\equal{} (1, 1, 2, 3),$ $ R_4 \\equal{} (1, 1, 1, 2, 1, 2, 3, 4).$ Prove that if $ n > 1,$ then the $ k$ th term from the left in $ R_n$ is equal to 1 if and only if the $ k$ th term from the right in $ R_n$ is different from 1.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25321&length=1",
-      "archiveRow": 25321,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1997 IMO Shortlist/219802.json"
+      "text": "Let $R_1,R_2,\\ldots$ be the family of finite sequences of positive integers defined by the following rules: $R_1=(1)$, and if $R_{n-1}=(x_1,\\ldots,x_s)$, then\n\n\\[R_n=(1,2,\\ldots,x_1,1,2,\\ldots,x_2,\\ldots,1,2,\\ldots,x_s,n).\\]\n\nFor example, $R_2=(1,2)$, $R_3=(1,1,2,3)$, $R_4=(1,1,1,2,1,2,3,4)$. Prove that if $n>1$, then the $k$th term from the left in $R_n$ is equal to $1$ if and only if the $k$th term from the right in $R_n$ is different from $1$.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1997,
+      "sourceProblem": "P2",
+      "sourceFormat": "pdf",
+      "sourcePage": 302,
+      "sourceSection": "P2",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1997:P20": {
       "text": "Choose $D$ inside side $BC$ of triangle $ABC$, and let $AD$ meet its circumcircle again at $X$. Let $P,Q$ be the perpendicular projections of $X$ onto $AB,AC$, and let $\\gamma$ have diameter $XD$. Prove that $PQ$ is tangent to $\\gamma$ if and only if $AB=AC$.",
@@ -1843,11 +1879,17 @@
       "retrieved": "2026-10-26"
     },
     "isl:1997:P22": {
-      "text": "Does there exist functions $ f,g: \\mathbb{R}\\to\\mathbb{R}$ such that $ f(g(x)) \\equal{} x^2$ and $ g(f(x)) \\equal{} x^k$ for all real numbers $ x$\n\na) if $ k \\equal{} 3$?\n\nb) if $ k \\equal{} 4$?",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25334&length=1",
-      "archiveRow": 25334,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1997 IMO Shortlist/665.json"
+      "text": "(a) Do there exist functions $f:\\mathbb R\\to\\mathbb R$ and $g:\\mathbb R\\to\\mathbb R$ such that\n\n\\[f(g(x))=x^2\\quad\\text{and}\\quad g(f(x))=x^3\\quad\\text{for all }x\\in\\mathbb R?\\]\n\n(b) Do there exist functions $f:\\mathbb R\\to\\mathbb R$ and $g:\\mathbb R\\to\\mathbb R$ such that\n\n\\[f(g(x))=x^2\\quad\\text{and}\\quad g(f(x))=x^4\\quad\\text{for all }x\\in\\mathbb R?\\]",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1997,
+      "sourceProblem": "P22",
+      "sourceFormat": "pdf",
+      "sourcePage": 305,
+      "sourceSection": "P22",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1997:P23": {
       "text": "In a convex quadrilateral $ABCD$, let $O=AC\\cap BD$. Suppose\n$$OA\\sin\\angle A+OC\\sin\\angle C=OB\\sin\\angle B+OD\\sin\\angle D.$$\nProve that $ABCD$ is cyclic.",
@@ -1882,18 +1924,30 @@
       "transcription": "Mathematically equivalent wording and normalized LaTeX; matched to the complete printed statement."
     },
     "isl:1997:P26": {
-      "text": "For every integer $ n \\geq 2$ determine the minimum value that the sum $ \\sum^n_{i\\equal{}0} a_i$ can take for nonnegative numbers $ a_0, a_1, \\ldots, a_n$ satisfying the condition $ a_0 \\equal{} 1,$ $ a_i \\leq a_{i\\plus{}1} \\plus{} a_{i\\plus{}2}$ for $ i \\equal{} 0, \\ldots, n \\minus{} 2.$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25327&length=1",
-      "archiveRow": 25327,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1997 IMO Shortlist/219814.json"
+      "text": "For every integer $n\\geq2$ determine the minimum value that the sum $a_0+a_1+\\cdots+a_n$ can take for nonnegative numbers $a_0,a_1,\\ldots,a_n$ satisfying the condition\n\n\\[a_0=1,\\qquad a_i\\leq a_{i+1}+a_{i+2}\\quad\\text{for }i=0,\\ldots,n-2.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1997,
+      "sourceProblem": "P26",
+      "sourceFormat": "pdf",
+      "sourcePage": 305,
+      "sourceSection": "P26",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1997:P3": {
-      "text": "For each finite set $ U$ of nonzero vectors in the plane we define $ l(U)$ to be the length of the vector that is the sum of all vectors in $ U.$ Given a finite set $ V$ of nonzero vectors in the plane, a subset $ B$ of $ V$ is said to be maximal if $ l(B)$ is greater than or equal to $ l(A)$ for each nonempty subset $ A$ of $ V.$\n\n(a) Construct sets of 4 and 5 vectors that have 8 and 10 maximal subsets respectively.\n\n(b) Show that, for any set $ V$ consisting of $ n \\geq 1$ vectors the number of maximal subsets is less than or equal to $ 2n.$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25322&length=1",
-      "archiveRow": 25322,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1997 IMO Shortlist/219803.json"
+      "text": "For each finite set $U$ of nonzero vectors in the plane we define $l(U)$ to be the length of the vector that is the sum of all vectors in $U$. Given a finite set $V$ of nonzero vectors in the plane, a subset $B$ of $V$ is said to be maximal if $l(B)$ is greater than or equal to $l(A)$ for each nonempty subset $A$ of $V$.\n\n(a) Construct sets of $4$ and $5$ vectors that have $8$ and $10$ maximal subsets respectively.\n\n(b) Show that for any set $V$ consisting of $n\\geq1$ vectors, the number of maximal subsets is less than or equal to $2n$.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1997,
+      "sourceProblem": "P3",
+      "sourceFormat": "pdf",
+      "sourcePage": 302,
+      "sourceSection": "P3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1997:P4": {
       "text": "An $ n \\times n$ matrix whose entries come from the set $ S = \\{1, 2, \\ldots , 2n - 1\\}$ is called a silver matrix if, for each $ i = 1, 2, \\ldots , n$, the $ i$-th row and the $ i$-th column together contain all elements of $ S$. Show that:\n\n(a) there is no silver matrix for $ n = 1997$;\n\n(b) silver matrices exist for infinitely many values of $ n$.",
@@ -1905,11 +1959,17 @@
       "retrieved": "2026-10-26"
     },
     "isl:1997:P6": {
-      "text": "(a) Let $ n$ be a positive integer. Prove that there exist distinct positive integers $ x, y, z$ such that\n\n\\[ x^{n\\minus{}1} \\plus{} y^n \\equal{} z^{n\\plus{}1}.\\]\n\n(b) Let $ a, b, c$ be positive integers such that $ a$ and $ b$ are relatively prime and $ c$ is relatively prime either to $ a$ or to $ b.$ Prove that there exist infinitely many triples $ (x, y, z)$ of distinct positive integers $ x, y, z$ such that\n\n\\[ x^a \\plus{} y^b \\equal{} z^c.\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25324&length=1",
-      "archiveRow": 25324,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1997 IMO Shortlist/219806.json"
+      "text": "(a) Let $n$ be a positive integer. Prove that there exist distinct positive integers $x,y,z$ such that\n\n\\[x^{n-1}+y^n=z^{n+1}.\\]\n\n(b) Let $a,b,c$ be positive integers such that $a$ and $b$ are relatively prime and $c$ is relatively prime either to $a$ or to $b$. Prove that there exist infinitely many triples $(x,y,z)$ of distinct positive integers $x,y,z$ such that\n\n\\[x^a+y^b=z^c.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1997,
+      "sourceProblem": "P6",
+      "sourceFormat": "pdf",
+      "sourcePage": 302,
+      "sourceSection": "P6",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30"
     },
     "isl:1997:P7": {
       "text": "A convex hexagon $ABCDEF$ satisfies $AB=BC$, $CD=DE$, and $EF=FA$. Prove that\n$$\\frac{BC}{BE}+\\frac{DE}{DA}+\\frac{FA}{FC}\\geq\\frac32,$$\nand determine when equality holds.",

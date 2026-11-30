@@ -6097,6 +6097,78 @@
       "sourcePdfUrl": "https://artofproblemsolving.com/downloads/printable_post_collections/4643",
       "sourcePdfSha256": "73ff0418fcfac72629da21d5fc8f76bb750f192afeb6d3033d7106a5e14324aa",
       "sourceCaveat": "Original problem numbers restart at 1 in the December and January papers. Dec/Jan in the key preserves the two original sessions; these are not flattened into a guessed 1–8 numbering."
+    },
+    "usamo:2004:1": {
+      "text": "Let $ABCD$ be a quadrilateral circumscribed about a circle, whose interior and exterior angles are at least $60$ degrees. Prove that \\[ \\frac{1}{3}|AB^3 - AD^3| \\le |BC^3 - CD^3| \\le 3|AB^3 - AD^3|. \\] When does equality hold?\n\nProposed by Titu Andreescu.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2004-notes.tex",
+      "sourceYear": 2004,
+      "sourceProblem": "1",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2004/1",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "89b38faa1af78123c4f8cfa5aac3c38528aaf36e094b92240ddbaa80405a9965",
+      "verified": "2026-11-30"
+    },
+    "usamo:2004:2": {
+      "text": "Let $a_1$, $a_2$, $\\dots$, $a_n$ be integers whose greatest common divisor is $1$. Let $S$ be a set of integers with the following properties:\n\n(a) $a_i \\in S$ for $i = 1, \\dots, n$.\n\n(b) $a_i - a_j \\in S$ for $i, j = 1, \\dots, n$, not necessarily distinct.\n\n(c) If $x, y \\in S$ and $x+y \\in S$, then $x-y \\in S$ too.\n\nProve that $S = \\mathbb{Z}$.\n\nProposed by Kiran Kedlaya.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2004-notes.tex",
+      "sourceYear": 2004,
+      "sourceProblem": "2",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2004/2",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "89b38faa1af78123c4f8cfa5aac3c38528aaf36e094b92240ddbaa80405a9965",
+      "verified": "2026-11-30"
+    },
+    "usamo:2004:3": {
+      "text": "For what real values of $k > 0$ is it possible to dissect a $1 \\times k$ rectangle into two similar but noncongruent polygons?\n\nProposed by Ricky Liu.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2004-notes.tex",
+      "sourceYear": 2004,
+      "sourceProblem": "3",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2004/3",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "89b38faa1af78123c4f8cfa5aac3c38528aaf36e094b92240ddbaa80405a9965",
+      "verified": "2026-11-30"
+    },
+    "usamo:2004:4": {
+      "text": "Alice and Bob play a game on a $6$ by $6$ grid. On his turn, a player chooses a rational number not yet appearing in the grid and writes it in an empty square of the grid. Alice goes first and then the players alternate. When all squares have numbers written in them, in each row, the square with the greatest number in that row is colored black. Alice wins if he can then draw a line from the top of the grid to the bottom of the grid that stays in black squares, and Bob wins if he can't. (If two squares share a vertex, Alice can draw a line from one to the other that stays in those two squares.) Find, with proof, a winning strategy for one of the players.\n\nProposed by Melanie Wood.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2004-notes.tex",
+      "sourceYear": 2004,
+      "sourceProblem": "4",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2004/4",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "89b38faa1af78123c4f8cfa5aac3c38528aaf36e094b92240ddbaa80405a9965",
+      "verified": "2026-11-30"
+    },
+    "usamo:2004:5": {
+      "text": "Let $a$, $b$, $c$ be positive reals. Prove that \\[ ( a^5-a^2+3 )( b^5-b^2+3 )( c^5-c^2+3 ) \\ge \\left( a+b+c \\right)^3. \\]\n\nProposed by Titu Andreescu.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2004-notes.tex",
+      "sourceYear": 2004,
+      "sourceProblem": "5",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2004/5",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "89b38faa1af78123c4f8cfa5aac3c38528aaf36e094b92240ddbaa80405a9965",
+      "verified": "2026-11-30"
+    },
+    "usamo:2004:6": {
+      "text": "A circle $\\omega$ is inscribed in a quadrilateral $ABCD$. Let $I$ be the center of $\\omega$. Suppose that \\[ (AI + DI)^2 + (BI + CI)^2 = (AB + CD)^2. \\] Prove that $ABCD$ is an isosceles trapezoid.\n\nProposed by Zuming Feng.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/USAMO-2004-notes.tex",
+      "sourceYear": 2004,
+      "sourceProblem": "6",
+      "sourceFormat": "tex",
+      "sourceSection": "USAMO 2004/6",
+      "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
+      "sourceSha256": "89b38faa1af78123c4f8cfa5aac3c38528aaf36e094b92240ddbaa80405a9965",
+      "verified": "2026-11-30"
     }
   }
 }

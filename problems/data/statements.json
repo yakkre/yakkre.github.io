@@ -2869,25 +2869,43 @@
       "archivePath": "Contest Collections/International Contests/IMO Shortlist/2001 IMO Shortlist/17475.json"
     },
     "isl:2002:A1": {
-      "text": "Find all functions $f$ from the reals to the reals such that\n\n\\[f\\left(f(x)+y\\right)=2x+f\\left(f(y)-x\\right)\\]\n\nfor all real $x,y$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25431&length=1",
-      "archiveRow": 25431,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17330.json"
+      "text": "Find all functions $f$ from the reals to the reals such that \\[f(f(x)+y)=2x+f(f(y)-x)\\] for all real $x,y$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "A1",
+      "sourceFormat": "pdf",
+      "sourcePage": 23,
+      "sourceSection": "A1",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:A2": {
-      "text": "Let $a_1,a_2,\\ldots$ be an infinite sequence of real numbers, for which there exists a real number $c$ with $0\\leq a_i\\leq c$ for all $i$, such that\\[\\left\\lvert a_i-a_j \\right\\rvert\\geq \\frac{1}{i+j} \\quad \\text{for all }i,\\ j \\text{ with } i \\neq j. \\]Prove that $c\\geq1$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25432&length=1",
-      "archiveRow": 25432,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17331.json"
+      "text": "Let $a_1,a_2,\\ldots$ be an infinite sequence of real numbers, for which there exists a real number $c$ with $0\\leq a_i\\leq c$ for all $i$, such that \\[|a_i-a_j|\\geq\\frac1{i+j}\\quad\\text{for all }i,j\\text{ with }i\\neq j.\\] Prove that $c\\geq1$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 24,
+      "sourceSection": "A2",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:A3": {
-      "text": "Let $P$ be a cubic polynomial given by $P(x)=ax^3+bx^2+cx+d$, where $a,b,c,d$ are integers and $a\\ne0$. Suppose that $xP(x)=yP(y)$ for infinitely many pairs $x,y$ of integers with $x\\ne y$. Prove that the equation $P(x)=0$ has an integer root.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25433&length=1",
-      "archiveRow": 25433,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17332.json"
+      "text": "Let $P$ be a cubic polynomial given by $P(x)=ax^3+bx^2+cx+d$, where $a,b,c,d$ are integers and $a\\neq0$. Suppose that $xP(x)=yP(y)$ for infinitely many pairs $x,y$ of integers with $x\\neq y$. Prove that the equation $P(x)=0$ has an integer root.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 26,
+      "sourceSection": "A3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:A4": {
       "text": "Find all functions $f$ from the reals to the reals such that\\[ \\left(f(x)+f(z)\\right)\\left(f(y)+f(t)\\right)=f(xy-zt)+f(xt+yz) \\]for all real $x,y,z,t$.",
@@ -2899,18 +2917,30 @@
       "retrieved": "2026-10-22T17:31:42.966Z"
     },
     "isl:2002:A5": {
-      "text": "Let $n$ be a positive integer that is not a perfect cube. Define real numbers $a,b,c$ by\n\n\\[a=\\root3\\of n\\kern1.5pt,\\qquad b={1\\over a-[a]}\\kern1pt,\\qquad c={1\\over b-}\\kern1.5pt,\\]\n\nwhere $[x]$ denotes the integer part of $x$. Prove that there are infinitely many such integers $n$ with the property that there exist integers $r,s,t$, not all zero, such that $ra+sb+tc=0$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25434&length=1",
-      "archiveRow": 25434,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17334.json"
+      "text": "Let $n$ be a positive integer that is not a perfect cube. Define real numbers $a,b,c$ by \\[a=\\sqrt[3]{n},\\qquad b=\\frac1{a-[a]},\\qquad c=\\frac1{b-[b]},\\] where $[x]$ denotes the integer part of $x$. Prove that there are infinitely many such integers $n$ with the property that there exist integers $r,s,t$, not all zero, such that $ra+sb+tc=0$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "A5",
+      "sourceFormat": "pdf",
+      "sourcePage": 30,
+      "sourceSection": "A5",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:A6": {
-      "text": "Let $A$ be a non-empty set of positive integers. Suppose that there are positive integers $b_1,\\ldots b_n$ and $c_1,\\ldots,c_n$ such that\n\n• for each $i$ the set $b_iA+c_i=\\left\\{b_ia+c_i\\colon a\\in A\\right\\}$ is a subset of $A$, and\n\n• the sets $b_iA+c_i$ and $b_jA+c_j$ are disjoint whenever $i\\ne j$\n\nProve that\\[{1\\over b_1}+\\,\\ldots\\,+{1\\over b_n}\\leq1.\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25435&length=1",
-      "archiveRow": 25435,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17335.json"
+      "text": "Let $A$ be a non-empty set of positive integers. Suppose that there are positive integers $b_1,\\ldots,b_n$ and $c_1,\\ldots,c_n$ such that\n\n(i) for each $i$ the set $b_iA+c_i=\\{b_i a+c_i:a\\in A\\}$ is a subset of $A$, and\n\n(ii) the sets $b_iA+c_i$ and $b_jA+c_j$ are disjoint whenever $i\\neq j$.\n\nProve that \\[\\frac1{b_1}+\\cdots+\\frac1{b_n}\\leq1.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "A6",
+      "sourceFormat": "pdf",
+      "sourcePage": 32,
+      "sourceSection": "A6",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:C1": {
       "text": "Let $n$ be a positive integer. Each point $(x,y)$ in the plane, where $x$ and $y$ are non-negative integers with $x+y<n$, is coloured red or blue, subject to the following condition: if a point $(x,y)$ is red, then so are all points $(x',y')$ with $x'\\leq x$ and $y'\\leq y$. Let $A$ be the number of ways to choose $n$ blue points with distinct $x$-coordinates, and let $B$ be the number of ways to choose $n$ blue points with distinct $y$-coordinates. Prove that $A=B$.",
@@ -2923,45 +2953,81 @@
     },
     "isl:2002:C2": {
       "text": "For $n$ an odd positive integer, the unit squares of an $n\\times n$ chessboard are coloured alternately black and white, with the four corners coloured black. A tromino is an $L$-shape formed by three connected unit squares. For which values of $n$ is it possible to cover all the black squares with non-overlapping trominos? When it is possible, what is the minimum number of trominos needed?",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25436&length=1",
-      "archiveRow": 25436,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17337.json"
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "C2",
+      "sourceFormat": "pdf",
+      "sourcePage": 36,
+      "sourceSection": "C2",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:C3": {
-      "text": "Let $n$ be a positive integer. A sequence of $n$ positive integers (not necessarily distinct) is called full if it satisfies the following condition: for each positive integer $k\\geq2$, if the number $k$ appears in the sequence then so does the number $k-1$, and moreover the first occurrence of $k-1$ comes before the last occurrence of $k$. For each $n$, how many full sequences are there ?",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25437&length=1",
-      "archiveRow": 25437,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17338.json"
+      "text": "Let $n$ be a positive integer. A sequence of $n$ positive integers (not necessarily distinct) is called full if it satisfies the following condition: for each positive integer $k\\geq2$, if the number $k$ appears in the sequence then so does the number $k-1$, and moreover the first occurrence of $k-1$ comes before the last occurrence of $k$. For each $n$, how many full sequences are there?",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "C3",
+      "sourceFormat": "pdf",
+      "sourcePage": 37,
+      "sourceSection": "C3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:C4": {
-      "text": "Let $T$ be the set of ordered triples $(x,y,z)$, where $x,y,z$ are integers with $0\\leq x,y,z\\leq9$. Players $A$ and $B$ play the following guessing game. Player $A$ chooses a triple $(x,y,z)$ in $T$, and Player $B$ has to discover $A$ 's triple in as few moves as possible. A move consists of the following: $B$ gives $A$ a triple $(a,b,c)$ in $T$, and $A$ replies by giving $B$ the number $\\left|x+y-a-b\\right |+\\left|y+z-b-c\\right|+\\left|z+x-c-a\\right|$. Find the minimum number of moves that $B$ needs to be sure of determining $A$ 's triple.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25438&length=1",
-      "archiveRow": 25438,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17339.json"
+      "text": "Let $T$ be the set of ordered triples $(x,y,z)$, where $x,y,z$ are integers with $0\\leq x,y,z\\leq9$. Players $A$ and $B$ play the following guessing game. Player $A$ chooses a triple $(x,y,z)$ in $T$, and Player $B$ has to discover $A$'s triple in as few moves as possible. A move consists of the following: $B$ gives $A$ a triple $(a,b,c)$ in $T$, and $A$ replies by giving $B$ the number $|x+y-a-b|+|y+z-b-c|+|z+x-c-a|$. Find the minimum number of moves that $B$ needs to be sure of determining $A$'s triple.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "C4",
+      "sourceFormat": "pdf",
+      "sourcePage": 38,
+      "sourceSection": "C4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:C5": {
       "text": "Let $r\\geq2$ be a fixed positive integer, and let $F$ be an infinite family of sets, each of size $r$, no two of which are disjoint. Prove that there exists a set of size $r-1$ that meets each set in $F$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25439&length=1",
-      "archiveRow": 25439,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17340.json"
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "C5",
+      "sourceFormat": "pdf",
+      "sourcePage": 39,
+      "sourceSection": "C5",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:C6": {
-      "text": "Let $n$ be an even positive integer. Show that there is a permutation $\\left(x_{1},x_{2},\\ldots,x_{n}\\right)$ of $\\left(1,\\,2,\\,\\ldots,n\\right)$ such that for every $i\\in\\left\\{1,\\ 2,\\ ...,\\ n\\right\\}$, the number $x_{i+1}$ is one of the numbers $2x_{i}$, $2x_{i}-1$, $2x_{i}-n$, $2x_{i}-n-1$. Hereby, we use the cyclic subscript convention, so that $x_{n+1}$ means $x_{1}$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25441&length=1",
-      "archiveRow": 25441,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17342.json"
+      "text": "Let $n$ be an even positive integer. Show that there is a permutation $x_1,x_2,\\ldots,x_n$ of $1,2,\\ldots,n$ such that for every $1\\leq i\\leq n$ the number $x_{i+1}$ is one of $2x_i$, $2x_i-1$, $2x_i-n$, $2x_i-n-1$ (where we take $x_{n+1}=x_1$).",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "C6",
+      "sourceFormat": "pdf",
+      "sourcePage": 40,
+      "sourceSection": "C6",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:C7": {
-      "text": "Among a group of 120 people, some pairs are friends. A weak quartet is a set of four people containing exactly one pair of friends. What is the maximum possible number of weak quartets ?",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25440&length=1",
-      "archiveRow": 25440,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17341.json"
+      "text": "Among a group of $120$ people, some pairs are friends. A weak quartet is a set of four people containing exactly one pair of friends. What is the maximum possible number of weak quartets?",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "C7",
+      "sourceFormat": "pdf",
+      "sourcePage": 41,
+      "sourceSection": "C7",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:G1": {
       "text": "Let $B$ lie on a circle $S_1$, and let $A\\ne B$ lie on its tangent at $B$. Choose $C\\notin S_1$ so that segment $AC$ cuts $S_1$ twice. A circle $S_2$ touches $AC$ at $C$ and touches $S_1$ at $D$, where $B,D$ are on opposite sides of $AC$. Prove that the circumcenter of $BCD$ lies on the circumcircle of $ABC$.",
@@ -3052,11 +3118,17 @@
       "sourceLabel": "Attributed reproduction of the 2002 shortlist booklet hosted by the IMO Compendium"
     },
     "isl:2002:N1": {
-      "text": "What is the smallest positive integer $t$ such that there exist integers $x_1,x_2,\\ldots,x_t$ with\\[x^3_1+x^3_2+\\,\\ldots\\,+x^3_t=2002^{2002}\\,?\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25427&length=1",
-      "archiveRow": 25427,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17324.json"
+      "text": "What is the smallest positive integer $t$ such that there exist integers $x_1,x_2,\\ldots,x_t$ with \\[x_1^3+x_2^3+\\cdots+x_t^3=2002^{2002}\\text{?}\\]",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "N1",
+      "sourceFormat": "pdf",
+      "sourcePage": 3,
+      "sourceSection": "N1",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:N2": {
       "text": "Let $n\\geq2$ be a positive integer, with divisors $1=d_1<d_2<\\,\\ldots<d_k=n$. Prove that $d_1d_2+d_2d_3+\\,\\ldots\\,+d_{k-1}d_k$ is always less than $n^2$, and determine when it is a divisor of $n^2$.",
@@ -3069,24 +3141,42 @@
     },
     "isl:2002:N3": {
       "text": "Let $p_1,p_2,\\ldots,p_n$ be distinct primes greater than $3$. Show that $2^{p_1p_2\\cdots p_n}+1$ has at least $4^n$ divisors.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25428&length=1",
-      "archiveRow": 25428,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17326.json"
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "N3",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "N3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:N4": {
-      "text": "Is there a positive integer $m$ such that the equation\\[ {1\\over a}+{1\\over b}+{1\\over c}+{1\\over abc}={m\\over a+b+c} \\]has infinitely many solutions in positive integers $a,b,c$?",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25429&length=1",
-      "archiveRow": 25429,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17327.json"
+      "text": "Is there a positive integer $m$ such that the equation \\[\\frac1a+\\frac1b+\\frac1c+\\frac1{abc}=\\frac{m}{a+b+c}\\] has infinitely many solutions in positive integers $a,b,c$?",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "N4",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "N4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:N5": {
-      "text": "Let $m,n\\geq2$ be positive integers, and let $a_1,a_2,\\ldots ,a_n$ be integers, none of which is a multiple of $m^{n-1}$. Show that there exist integers $e_1,e_2,\\ldots,e_n$, not all zero, with $\\left|{\\,e}_i\\,\\right|<m$ for all $i$, such that $e_1a_1+e_2a_2+\\,\\ldots\\,+e_na_n$ is a multiple of $m^n$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25430&length=1",
-      "archiveRow": 25430,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2002 IMO Shortlist/17328.json"
+      "text": "Let $m,n\\geq2$ be positive integers, and let $a_1,a_2,\\ldots,a_n$ be integers, none of which is a multiple of $m^{n-1}$. Show that there exist integers $e_1,e_2,\\ldots,e_n$, not all zero, with $|e_i|<m$ for all $i$, such that $e_1a_1+e_2a_2+\\cdots+e_na_n$ is a multiple of $m^n$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "N5",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "N5",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "a7153fb39459d3eda495d1323f666375ae967c571a490148999c19d1df13697f",
+      "verified": "2026-11-30"
     },
     "isl:2002:N6": {
       "text": "Find all pairs of positive integers $m,n\\geq3$ for which there exist infinitely many positive integers $a$ such that\\[ \\frac{a^m+a-1}{a^n+a^2-1} \\]is itself an integer.\n\nLaurentiu Panaitopol, Romania",

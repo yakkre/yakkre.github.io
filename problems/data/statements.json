@@ -2411,18 +2411,30 @@
       "retrieved": "2026-10-23"
     },
     "isl:2000:A2": {
-      "text": "Let $ a, b, c$ be positive integers satisfying the conditions $ b > 2a$ and $ c > 2b.$ Show that there exists a real number $ \\lambda$ with the property that all the three numbers $ \\lambda a, \\lambda b, \\lambda c$ have their fractional parts lying in the interval $ \\left(\\frac {1}{3}, \\frac {2}{3} \\right].$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25385&length=1",
-      "archiveRow": 25385,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/219751.json"
+      "text": "Let $a,b,c$ be positive integers satisfying the conditions $b>2a$ and $c>2b$. Show that there exists a real number $\\lambda$ with the property that all the three numbers $\\lambda a,\\lambda b,\\lambda c$ have their fractional parts lying in the interval $(\\frac13,\\frac23]$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 405,
+      "sourceSection": "A2",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:A3": {
-      "text": "Find all pairs of functions $ f : \\mathbb R \\to \\mathbb R$, $g : \\mathbb R \\to \\mathbb R$ such that\\[f \\left( x + g(y) \\right) = xf(y) - y f(x) + g(x) \\quad\\text{for all } x, y\\in\\mathbb{R}.\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25379&length=1",
-      "archiveRow": 25379,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/148108.json"
+      "text": "Find all pairs of functions $f:\\mathbb R\\to\\mathbb R,\\ g:\\mathbb R\\to\\mathbb R$ such that\n\n\\[f(x+g(y))=xf(y)-yf(x)+g(x)\\]\n\nfor all $x,y\\in\\mathbb R$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 407,
+      "sourceSection": "A3",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:A4": {
       "text": "The function $ F$ is defined on the set of nonnegative integers and takes nonnegative integer values satisfying the following conditions: for every $ n \\geq 0,$\n\n(i) $ F(4n) \\equal{} F(2n) \\plus{} F(n),$\n(ii) $ F(4n \\plus{} 2) \\equal{} F(4n) \\plus{} 1,$\n(iii) $ F(2n \\plus{} 1) \\equal{} F(2n) \\plus{} 1.$\n\nProve that for each positive integer $ m,$ the number of integers $ n$ with $ 0 \\leq n < 2^m$ and $ F(4n) \\equal{} F(3n)$ is $ F(2^{m \\plus{} 1}).$",
@@ -2441,18 +2453,30 @@
       "retrieved": "2026-10-23"
     },
     "isl:2000:A6": {
-      "text": "A nonempty set $ A$ of real numbers is called a $ B_3$-set if the conditions $ a_1, a_2, a_3, a_4, a_5, a_6 \\in A$ and $ a_1 \\plus{} a_2 \\plus{} a_3 \\equal{} a_4 \\plus{} a_5 \\plus{} a_6$ imply that the sequences $ (a_1, a_2, a_3)$ and $ (a_4, a_5, a_6)$ are identical up to a permutation. Let $A = \\{a_0 = 0 < a_1 < a_2 < \\cdots \\}$, $B = \\{b_0 = 0 < b_1 < b_2 < \\cdots \\}$ be infinite sequences of real numbers with $ D(A) \\equal{} D(B),$ where, for a set $ X$ of real numbers, $ D(X)$ denotes the difference set $ \\{|x\\minus{}y|\\mid x, y \\in X \\}.$ Prove that if $ A$ is a $ B_3$-set, then $ A \\equal{} B.$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25387&length=1",
-      "archiveRow": 25387,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/219753.json"
+      "text": "A nonempty set $A$ of real numbers is called a $B_3$-set if the conditions $a_1,a_2,a_3,a_4,a_5,a_6\\in A$ and $a_1+a_2+a_3=a_4+a_5+a_6$ imply that the sequences $(a_1,a_2,a_3)$ and $(a_4,a_5,a_6)$ are identical up to a permutation. Let\n\n\\[A=\\{a(0)=0<a(1)<a(2)<\\cdots\\},\\quad B=\\{b(0)=0<b(1)<b(2)<\\cdots\\}\\]\n\nbe infinite sequences of real numbers with $D(A)=D(B)$, where, for a set $X$ of real numbers, $D(X)$ denotes the difference set $\\{|x-y|\\mid x,y\\in X\\}$. Prove that if $A$ is a $B_3$-set, then $A=B$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "A6",
+      "sourceFormat": "pdf",
+      "sourcePage": 414,
+      "sourceSection": "A6",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:A7": {
-      "text": "For a polynomial $ P$ of degree 2000 with distinct real coefficients let $ M(P)$ be the set of all polynomials that can be produced from $ P$ by permutation of its coefficients. A polynomial $ P$ will be called $ n$-independent if $ P(n) \\equal{} 0$ and we can get from any $ Q \\in M(P)$ a polynomial $ Q_1$ such that $ Q_1(n) \\equal{} 0$ by interchanging at most one pair of coefficients of $ Q.$ Find all integers $ n$ for which $ n$-independent polynomials exist.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25388&length=1",
-      "archiveRow": 25388,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/219754.json"
+      "text": "For a polynomial $P$ of degree $2000$ with distinct real coefficients let $M(P)$ be the set of all polynomials that can be produced from $P$ by a permutation of its coefficients. A polynomial $P$ will be called $n$-independent if $P(n)=0$ and we can get from any $Q\\in M(P)$ a polynomial $Q_1$ such that $Q_1(n)=0$ by interchanging at most one pair of coefficients of $Q$. Find all those integers $n$ for which $n$-independent polynomials exist.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "A7",
+      "sourceFormat": "pdf",
+      "sourcePage": 417,
+      "sourceSection": "A7",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:C1": {
       "text": "A magician has one hundred cards numbered 1 to 100. He puts them into three boxes, a red one, a white one and a blue one, so that each box contains at least one card. A member of the audience draws two cards from two different boxes and announces the sum of numbers on those cards. Given this information, the magician locates the box from which no card has been drawn.\n\nHow many ways are there to put the cards in the three boxes so that the trick works?",
@@ -2464,18 +2488,39 @@
       "retrieved": "2026-10-23"
     },
     "isl:2000:C2": {
-      "text": "A staircase-brick with 3 steps of width 2 is made of 12 unit cubes. Determine all integers $ n$ for which it is possible to build a cube of side $ n$ using such bricks.\n\n![IMO_Shortlist_2000_C2.jpg](https://cdn.artofproblemsolving.com/attachments/f/9/ea63e42612e22c1544ff577f15f9db0792d93d.jpg)",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25382&length=1",
-      "archiveRow": 25382,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/219746.json"
+      "text": "A staircase-brick with $3$ steps of width $2$ is made of $12$ unit cubes. Determine all integers $n$ for which it is possible to build a cube of side $n$ using such bricks.\n\n![A three-step staircase brick](figures/isl-2000-C2.png)",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "C2",
+      "sourceFormat": "pdf",
+      "sourcePage": 394,
+      "sourceSection": "C2",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30",
+      "figures": [
+        {
+          "src": "figures/isl-2000-C2.png",
+          "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+          "sourcePage": 394,
+          "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+          "cropped": "2026-11-30"
+        }
+      ]
     },
     "isl:2000:C3": {
-      "text": "Let $ n \\geq 4$ be a fixed positive integer. Given a set $ S \\equal{} \\{P_1, P_2, \\ldots, P_n\\}$ of $ n$ points in the plane such that no three are collinear and no four concyclic, let $ a_t,$ $ 1 \\leq t \\leq n,$ be the number of circles $ P_iP_jP_k$ that contain $ P_t$ in their interior, and let\\[m(S)=a_1+a_2+\\cdots + a_n.\\]Prove that there exists a positive integer $ f(n),$ depending only on $ n,$ such that the points of $ S$ are the vertices of a convex polygon if and only if $ m(S) = f(n).$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25383&length=1",
-      "archiveRow": 25383,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/219747.json"
+      "text": "Let $n\\geq4$ be a fixed positive integer. Given a set $S=\\{P_1,P_2,\\ldots,P_n\\}$ of $n$ points in the plane such that no three are collinear and no four concyclic, let $a_t,\\ 1\\leq t\\leq n,$ be the number of circles $P_iP_jP_k$ that contain $P_t$ in their interior, and let\n\n\\[m(S)=a_1+a_2+\\cdots+a_n.\\]\n\nProve that there exists a positive integer $f(n)$, depending only on $n$, such that the points of $S$ are the vertices of a convex polygon if and only if $m(S)=f(n)$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "C3",
+      "sourceFormat": "pdf",
+      "sourcePage": 395,
+      "sourceSection": "C3",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:C4": {
       "text": "Let $ n$ and $ k$ be positive integers such that $ \\frac{1}{2} n < k \\leq \\frac{2}{3} n.$ Find the least number $ m$ for which it is possible to place $ m$ pawns on $ m$ squares of an $ n \\times n$ chessboard so that no column or row contains a block of $ k$ adjacent unoccupied squares.",
@@ -2487,18 +2532,30 @@
       "retrieved": "2026-10-23"
     },
     "isl:2000:C5": {
-      "text": "In the plane we have $n$ rectangles with parallel sides. The sides of distinct rectangles lie on distinct lines. The boundaries of the rectangles cut the plane into connected regions. A region is nice if it has at least one of the vertices of the $n$ rectangles on the boundary. Prove that the sum of the numbers of the vertices of all nice regions is less than $40n$. (There can be nonconvex regions as well as regions with more than one boundary curve.)",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25394&length=1",
-      "archiveRow": 25394,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/24349.json"
+      "text": "On the plane we have $n$ rectangles with parallel sides. The sides of distinct rectangles lie on distinct lines. The boundaries of the rectangles cut the plane into connected regions. A region is said to be nice if it has at least one of the vertices of the $n$ rectangles on its boundary. Prove that sum of the numbers of the vertices of all nice regions is less than $40n$. (There can be non-convex regions, as well as regions with more than one boundary curves.)",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "C5",
+      "sourceFormat": "pdf",
+      "sourcePage": 398,
+      "sourceSection": "C5",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:C6": {
-      "text": "Let $ p$ and $ q$ be relatively prime positive integers. A subset $ S$ of $ \\{0, 1, 2, \\ldots \\}$ is called ideal if $ 0 \\in S$ and for each element $ n \\in S,$ the integers $ n \\plus{} p$ and $ n \\plus{} q$ belong to $ S.$ Determine the number of ideal subsets of $ \\{0, 1, 2, \\ldots \\}.$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25384&length=1",
-      "archiveRow": 25384,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/219750.json"
+      "text": "Let $p$ and $q$ be relatively prime positive integers. A subset $S$ of $\\{0,1,2,\\ldots\\}$ is called ideal if $0\\in S$ and, for each element $n\\in S$, the integers $n+p$ and $n+q$ belong to $S$. Determine the number of ideal subsets of $\\{0,1,2,\\ldots\\}$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "C6",
+      "sourceFormat": "pdf",
+      "sourcePage": 401,
+      "sourceSection": "C6",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:G1": {
       "text": "Two circles meet at $X,Y$. Prove that four fixed points exist with this property: whenever a circle touches the given circles at $A,B$ and meets line $XY$ at $C,D$, each of $AC,AD,BC,BD$ passes through one of the four fixed points.",
@@ -2589,18 +2646,30 @@
       "sourceLabel": "2000 shortlist supplied-booklet reproduction in the previously verified 1992–2000 compilation; not a new organizer download"
     },
     "isl:2000:N1": {
-      "text": "Determine all positive integers $ n\\geq 2$ that satisfy the following condition: for all $ a$ and $ b$ relatively prime to $ n$ we have\\[a \\equiv b \\pmod n\\qquad\\text{if and only if}\\qquad ab\\equiv 1 \\pmod n.\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25380&length=1",
-      "archiveRow": 25380,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/15033.json"
+      "text": "Determine all positive integers $n\\geq2$ that satisfy the following condition: For all integers $a,b$ relatively prime to $n$,\n\n\\[a\\equiv b\\pmod n\\quad\\text{if and only if}\\quad ab\\equiv1\\pmod n.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "N1",
+      "sourceFormat": "pdf",
+      "sourcePage": 420,
+      "sourceSection": "N1",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:N2": {
       "text": "For a positive integer $n$, let $d(n)$ be the number of all positive divisors of $n$. Find all positive integers $n$ such that $d(n)^3=4n$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25398&length=1",
-      "archiveRow": 25398,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/822.json"
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "N2",
+      "sourceFormat": "pdf",
+      "sourcePage": 421,
+      "sourceSection": "N2",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:N3": {
       "text": "Does there exist a positive integer $ n$ such that $ n$ has exactly 2000 prime divisors and $ n$ divides $ 2^n + 1$?",
@@ -2612,25 +2681,43 @@
       "retrieved": "2026-10-23"
     },
     "isl:2000:N4": {
-      "text": "Find all triplets of positive integers $ (a,m,n)$ such that $ a^m \\plus{} 1 \\mid (a \\plus{} 1)^n$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25395&length=1",
-      "archiveRow": 25395,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/28215.json"
+      "text": "Determine all triples of positive integers $(a,m,n)$ such that $a^m+1$ divides $(a+1)^n$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "N4",
+      "sourceFormat": "pdf",
+      "sourcePage": 423,
+      "sourceSection": "N4",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:N5": {
-      "text": "Prove that there exist infinitely many positive integers $ n$ such that $ p \\equal{} nr,$ where $ p$ and $ r$ are respectively the semiperimeter and the inradius of a triangle with integer side lengths.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25389&length=1",
-      "archiveRow": 25389,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/219755.json"
+      "text": "Prove that there exist infinitely many positive integers $n$ such that $p=nr$, where $p$ and $r$ are respectively the semiperimeter and the inradius of a triangle with integer side lengths.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "N5",
+      "sourceFormat": "pdf",
+      "sourcePage": 425,
+      "sourceSection": "N5",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:N6": {
-      "text": "Show that the set of positive integers that cannot be represented as a sum of distinct perfect squares is finite.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25390&length=1",
-      "archiveRow": 25390,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2000 IMO Shortlist/219756.json"
+      "text": "Show that the set of positive integers which cannot be represented as a sum of distinct perfect squares is finite.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 2000,
+      "sourceProblem": "N6",
+      "sourceFormat": "pdf",
+      "sourcePage": 426,
+      "sourceSection": "N6",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2001:A1": {
       "text": "Let $T$ denote the set of all ordered triples $(p,q,r)$ of nonnegative integers. Find all functions $f:T\\to\\mathbb{R}$ such that \\[f(p,q,r)=\\begin{cases}0,&\\text{if }pqr=0,\\\\1+\\tfrac16\\bigl\\{f(p+1,q-1,r)+f(p-1,q+1,r)\\\\\\qquad+f(p-1,q,r+1)+f(p+1,q,r-1)\\\\\\qquad+f(p,q+1,r-1)+f(p,q-1,r+1)\\bigr\\},&\\text{otherwise.}\\end{cases}\\]",

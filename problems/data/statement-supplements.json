@@ -6535,6 +6535,84 @@
       "sourceLabel": "Official ELMO contest paper",
       "sourceSha256": "40fd06238df5eab79532d81ba7ef04057437407a715891a2c4050527d7caa618",
       "verified": "2026-11-30"
+    },
+    "elmo:2025:1": {
+      "text": "Let $\\mathbb Z_{>0}$ denote the set of positive integers. Find all functions $f:\\mathbb Z_{>0}\\to\\mathbb Z_{>0}$ such that for all positive integers $m$ and $n$,\n\n\\[f^m(n)+f(mn)=f(m)f(n).\\]\n\nNote: $f^m(n)=f(f(\\cdots f(n)\\cdots))$, that is, $f$ applied $m$ times to $n$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2025.pdf",
+      "sourceYear": 2025,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2025/1",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "64ea7c68a2415c09a732ace3a772b415dd3d2e74fa83c30ab6a89a7185472742",
+      "verified": "2026-11-30"
+    },
+    "elmo:2025:2": {
+      "text": "A contest has 2025 problems. Elmo initially knows that the answers are $1,2,\\ldots,2025$ in some order. Every minute, Elmo selects a problem that has not been answered correctly, inputs an answer to it, and is told whether the answer is correct or incorrect. Elmo wins the contest if and only if he answers all 2025 problems correctly in at most 2024 attempts each. Can Elmo guarantee that he wins the contest?",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2025.pdf",
+      "sourceYear": 2025,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2025/2",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "64ea7c68a2415c09a732ace3a772b415dd3d2e74fa83c30ab6a89a7185472742",
+      "verified": "2026-11-30"
+    },
+    "elmo:2025:3": {
+      "text": "Let $n$ be a positive integer and $p$ be a prime. In terms of $n$ and $p$, find the largest nonnegative integer $k$ for which there exists a polynomial $P(x)$ with integer coefficients satisfying the following conditions:\n\n• The $x^n$ coefficient of $P(x)$ is $1$.\n\n• $p^k$ divides $P(x)$ for all integers $x$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2025.pdf",
+      "sourceYear": 2025,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2025/3",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "64ea7c68a2415c09a732ace3a772b415dd3d2e74fa83c30ab6a89a7185472742",
+      "verified": "2026-11-30"
+    },
+    "elmo:2025:4": {
+      "text": "In convex quadrilateral $ABCD$ with $\\angle BAD=\\angle BCD<90^\\circ$, diagonal $AC$ intersects the circumcircle of $\\triangle BCD$ at a point $P\\ne C$. Let $Q$, $R$, $S$, and $T$ be the reflections of $P$ across $\\overline{AB}$, $\\overline{BC}$, $\\overline{CD}$, and $\\overline{DA}$, respectively. Prove that the circumcircle of $\\triangle AQT$ is tangent to line $RS$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2025.pdf",
+      "sourceYear": 2025,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2025/4",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "64ea7c68a2415c09a732ace3a772b415dd3d2e74fa83c30ab6a89a7185472742",
+      "verified": "2026-11-30"
+    },
+    "elmo:2025:5": {
+      "text": "Let $k$ be a positive integer. Define a sequence of positive integers $a_1,a_2,\\ldots$ by $a_1=1$ and\n\n\\[a_{n+1}=a_n+k^{a_n}\\]\n\nfor all positive integers $n$. Show that there exist infinitely many primes $p$ such that for any integer $r$, there exists an index $m$ such that $a_m\\equiv r\\pmod p$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2025.pdf",
+      "sourceYear": 2025,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2025/5",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "64ea7c68a2415c09a732ace3a772b415dd3d2e74fa83c30ab6a89a7185472742",
+      "verified": "2026-11-30"
+    },
+    "elmo:2025:6": {
+      "text": "Let $n\\geq2$ be an integer. An $n\\times n$ grid is filled with the numbers 1 through $n$ such that each row contains every number exactly once and any two adjacent rows differ by exactly two elements. Find all $n$ such that for any valid labeling of the grid, there exists a set of $n$ cells, each with a different number, such that no two are on the same row or column.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2025.pdf",
+      "sourceYear": 2025,
+      "sourceProblem": "6",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2025/6",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "64ea7c68a2415c09a732ace3a772b415dd3d2e74fa83c30ab6a89a7185472742",
+      "verified": "2026-11-30"
     }
   }
 }

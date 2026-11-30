@@ -3597,32 +3597,56 @@
       "archivePath": "Contest Collections/International Contests/IMO Shortlist/2004 IMO Shortlist/41068.json"
     },
     "isl:2005:A1": {
-      "text": "Find all pairs of integers $a,b$ for which there exists a polynomial $P(x) \\in \\mathbb{Z}[X]$ such that product $(x^2+ax+b)\\cdot P(x)$ is a polynomial of a form\\[ x^n+c_{n-1}x^{n-1}+\\cdots+c_1x+c_0 \\]where each of $c_0,c_1,\\ldots,c_{n-1}$ is equal to $1$ or $-1$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25499&length=1",
-      "archiveRow": 25499,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/82906.json"
+      "text": "Find all monic polynomials $p(x)$ with integer coefficients of degree two for which there exists a polynomial $q(x)$ with integer coefficients such that $p(x)q(x)$ is a polynomial having all coefficients $\\pm1$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "A1",
+      "sourceFormat": "pdf",
+      "sourcePage": 4,
+      "sourceSection": "A1",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:A2": {
-      "text": "We denote by $\\mathbb{R}^\\plus{}$ the set of all positive real numbers.\n\nFind all functions $f: \\mathbb R^ \\plus{} \\rightarrow\\mathbb R^ \\plus{}$ which have the property:\n\\[f(x)f(y)\\equal{}2f(x\\plus{}yf(x))\\]\nfor all positive real numbers $x$ and $y$.\n\nProposed by Nikolai Nikolov, Bulgaria",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25500&length=1",
-      "archiveRow": 25500,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/85071.json"
+      "text": "Let $\\mathbb{R}^+$ denote the set of positive real numbers. Determine all functions $f:\\mathbb{R}^+\\to\\mathbb{R}^+$ such that \\[f(x)f(y)=2f(x+yf(x))\\] for all positive real numbers $x$ and $y$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 4,
+      "sourceSection": "A2",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:A3": {
-      "text": "Four real numbers $ p$, $ q$, $ r$, $ s$ satisfy $ p+q+r+s = 9$ and $ p^{2}+q^{2}+r^{2}+s^{2}= 21$. Prove that there exists a permutation $ \\left(a,b,c,d\\right)$ of $ \\left(p,q,r,s\\right)$ such that $ ab-cd \\geq 2$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25488&length=1",
-      "archiveRow": 25488,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/100731.json"
+      "text": "Four real numbers $p,q,r,s$ satisfy \\[p+q+r+s=9\\qquad\\text{and}\\qquad p^2+q^2+r^2+s^2=21.\\] Prove that $ab-cd\\geq2$ holds for some permutation $(a,b,c,d)$ of $(p,q,r,s)$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 4,
+      "sourceSection": "A3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:A4": {
-      "text": "Find all functions $ f: \\mathbb{R}\\to\\mathbb{R}$ such that $ f(x+y)+f(x)f(y)=f(xy)+2xy+1$ for all real numbers $ x$ and $ y$.\n\nProposed by B.J. Venkatachala, India",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25496&length=1",
-      "archiveRow": 25496,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/78909.json"
+      "text": "Find all functions $f:\\mathbb{R}\\to\\mathbb{R}$ satisfying the equation \\[f(x+y)+f(x)f(y)=f(xy)+2xy+1\\] for all real $x$ and $y$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "A4",
+      "sourceFormat": "pdf",
+      "sourcePage": 4,
+      "sourceSection": "A4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:A5": {
       "text": "Let $x,y,z$ be three positive reals such that $xyz\\geq 1$. Prove that\n\n\\[ \\frac { x^5-x^2 }{x^5+y^2+z^2} + \\frac {y^5-y^2}{x^2+y^5+z^2} + \\frac {z^5-z^2}{x^2+y^2+z^5} \\geq 0 . \\]\n\nHojoo Lee, Korea",
@@ -3634,11 +3658,17 @@
       "retrieved": "2026-10-21T16:08:35.187Z"
     },
     "isl:2005:C1": {
-      "text": "A house has an even number of lamps distributed among its rooms in such a way that there are at least three lamps in every room. Each lamp shares a switch with exactly one other lamp, not necessarily from the same room. Each change in the switch shared by two lamps changes their states simultaneously. Prove that for every initial state of the lamps there exists a sequence of changes in some of the switches at the end of which each room contains lamps which are on as well as lamps which are off.\n\nProposed by Australia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25489&length=1",
-      "archiveRow": 25489,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/100733.json"
+      "text": "A house has an even number of lamps distributed among its rooms in such a way that there are at least three lamps in every room. Each lamp shares a switch with exactly one other lamp, not necessarily from the same room. Each change in the switch shared by two lamps changes their states simultaneously. Prove that for every initial state of the lamps there exists a sequence of changes in some of the switches at the end of which each room contains lamps which are on as well as lamps which are off.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "C1",
+      "sourceFormat": "pdf",
+      "sourcePage": 4,
+      "sourceSection": "C1",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:C2": {
       "text": "Let $k$ be a fixed positive integer. A company has a special method to sell sombreros. Each customer can convince two persons to buy a sombrero after he/she buys one; convincing someone already convinced does not count. Each of these new customers can convince two others and so on. If each one of the two customers convinced by someone makes at least $k$ persons buy sombreros (directly or indirectly), then that someone wins a free instructional video. Prove that if $n$ persons bought sombreros, then at most $n/(k+2)$ of them got videos.",
@@ -3653,11 +3683,17 @@
       "sourceLabel": "The IMO Compendium: 2005 shortlist reproduction; not a direct organizer booklet"
     },
     "isl:2005:C3": {
-      "text": "Consider a $m\\times n$ rectangular board consisting of $mn$ unit squares. Two of its unit squares are called adjacent if they have a common edge, and a path is a sequence of unit squares in which any two consecutive squares are adjacent. Two parths are called non-intersecting if they don't share any common squares.\n\nEach unit square of the rectangular board can be colored black or white. We speak of a coloring of the board if all its $mn$ unit squares are colored.\n\nLet $N$ be the number of colorings of the board such that there exists at least one black path from the left edge of the board to its right edge. Let $M$ be the number of colorings of the board for which there exist at least two non-intersecting black paths from the left edge of the board to its right edge.\n\nProve that $N^{2}\\geq M\\cdot 2^{mn}$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25491&length=1",
-      "archiveRow": 25491,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/126193.json"
+      "text": "In an $m\\times n$ rectangular board of $mn$ unit squares, adjacent squares are ones with a common edge, and a path is a sequence of squares in which any two consecutive squares are adjacent. Each square of the board can be colored black or white. Let $N$ denote the number of colorings of the board such that there exists at least one black path from the left edge of the board to its right edge, and let $M$ denote the number of colorings in which there exist at least two non-intersecting black paths from the left edge to the right edge. Prove that $N^2\\geq2^{mn}M$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "C3",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "C3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:C4": {
       "text": "Let $n\\geq 3$ be a given positive integer. We wish to label each side and each diagonal of a regular $n$-gon $P_1\\ldots P_n$ with a positive integer less than or equal to $r$ so that:\n\n(i) every integer between $1$ and $r$ occurs as a label;\n\n(ii) in each triangle $P_iP_jP_k$ two of the labels are equal and greater than the third.\n\nGiven these conditions:\n\n(a) Determine the largest positive integer $r$ for which this can be done.\n\n(b) For that value of $r$, how many such labellings are there?",
@@ -3672,11 +3708,17 @@
       "sourceLabel": "The IMO Compendium: 2005 shortlist reproduction; not a direct organizer booklet"
     },
     "isl:2005:C5": {
-      "text": "There are $ n$ markers, each with one side white and the other side black. In the beginning, these $ n$ markers are aligned in a row so that their white sides are all up. In each step, if possible, we choose a marker whose white side is up (but not one of the outermost markers), remove it, and reverse the closest marker to the left of it and also reverse the closest marker to the right of it. Prove that, by a finite sequence of such steps, one can achieve a state with only two markers remaining if and only if $ n \\minus{} 1$ is not divisible by $ 3$.\n\nProposed by Dusan Dukic, Serbia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25506&length=1",
-      "archiveRow": 25506,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/90046.json"
+      "text": "There are $n$ markers, each with one side white and the other side black, aligned in a row so that their white sides are up. In each step, if possible, we choose a marker with the white side up (but not one of outermost markers), remove it and reverse the closest marker to the left and the closest marker to the right of it. Prove that one can achieve the state with only two markers remaining if and only if $n-1$ is not divisible by $3$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "C5",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "C5",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:C6": {
       "text": "In a mathematical competition, in which $6$ problems were posed to the participants, every two of these problems were solved by more than $\\frac 25$ of the contestants. Moreover, no contestant solved all the $6$ problems. Show that there are at least $2$ contestants who solved exactly $5$ problems each.\n\nRadu Gologan and Dan Schwartz",
@@ -3688,18 +3730,30 @@
       "retrieved": "2026-10-21T16:08:37.285Z"
     },
     "isl:2005:C7": {
-      "text": "Suppose that $ a_1$, $ a_2$, $ \\ldots$, $ a_n$ are integers such that $ n\\mid a_1 \\plus{} a_2 \\plus{} \\ldots \\plus{} a_n$.\nProve that there exist two permutations $ \\left(b_1,b_2,\\ldots,b_n\\right)$ and $ \\left(c_1,c_2,\\ldots,c_n\\right)$ of $ \\left(1,2,\\ldots,n\\right)$ such that for each integer $ i$ with $ 1\\leq i\\leq n$, we have\n\\[ n\\mid a_i \\minus{} b_i \\minus{} c_i\n\\]\n\nProposed by Ricky Liu & Zuming Feng, USA",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25502&length=1",
-      "archiveRow": 25502,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/85076.json"
+      "text": "Let $n\\geq1$ be a given integer, and let $a_1,\\ldots,a_n$ be a sequence of integers such that $n$ divides the sum $a_1+\\cdots+a_n$. Show that there exist permutations $\\sigma$ and $\\tau$ of $1,2,\\ldots,n$ such that $\\sigma(i)+\\tau(i)\\equiv a_i\\pmod n$ for all $i=1,\\ldots,n$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "C7",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "C7",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:C8": {
-      "text": "Suppose we have a $n$-gon. Some $n-3$ diagonals are coloured black and some other $n-3$ diagonals are coloured red (a side is not a diagonal), so that no two diagonals of the same colour can intersect strictly inside the polygon, although they can share a vertex. Find the maximum number of intersection points between diagonals coloured differently strictly inside the polygon, in terms of $n$.\n\nProposed by Alexander Ivanov, Bulgaria",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25507&length=1",
-      "archiveRow": 25507,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/91100.json"
+      "text": "Let $M$ be a convex $n$-gon, $n\\geq4$. Some $n-3$ of its diagonals are colored green and some other $n-3$ diagonals are colored red, so that no two diagonals of the same color meet inside $M$. Find the maximum possible number of intersection points of green and red diagonals inside $M$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "C8",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "C8",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:G1": {
       "text": "Triangle $ABC$ satisfies $AB+BC=3AC$. Its incircle, centered at $I$, touches $AB,BC$ at $D,E$. Reflect $D,E$ in $I$ to obtain $K,L$, respectively. Prove that $A,C,K,L$ are concyclic.",
@@ -3797,39 +3851,69 @@
       "retrieved": "2026-10-21T16:08:39.889Z"
     },
     "isl:2005:N3": {
-      "text": "Let $ a$, $ b$, $ c$, $ d$, $ e$, $ f$ be positive integers and let $ S = a+b+c+d+e+f$.\nSuppose that the number $ S$ divides $ abc+def$ and $ ab+bc+ca-de-ef-df$. Prove that $ S$ is composite.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25505&length=1",
-      "archiveRow": 25505,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/90045.json"
+      "text": "Let $a,b,c,d,e$ and $f$ be positive integers. Suppose that the sum $S=a+b+c+d+e+f$ divides both $abc+def$ and $ab+bc+ca-de-ef-fd$. Prove that $S$ is composite.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "N3",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "N3",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:N4": {
-      "text": "Find all positive integers $ n$ such that there exists a unique integer $ a$ such that $ 0\\leq a < n!$ with the following property:\n\\[ n!\\mid a^n \\plus{} 1\n\\]\n\nProposed by Carlos Caicedo, Colombia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25501&length=1",
-      "archiveRow": 25501,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/85073.json"
+      "text": "Find all positive integers $n>1$ for which there exists a unique integer $a$ with $0<a\\leq n!$ such that $a^n+1$ is divisible by $n!$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "N4",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "N4",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:N5": {
-      "text": "Denote by $d(n)$ the number of divisors of the positive integer $n$. A positive integer $n$ is called highly divisible if $d(n) > d(m)$ for all positive integers $m < n$.\nTwo highly divisible integers $m$ and $n$ with $m < n$ are called consecutive if there exists no highly divisible integer $s$ satisfying $m < s < n$.\n\n(a) Show that there are only finitely many pairs of consecutive highly divisible\nintegers of the form $(a, b)$ with $a\\mid b$.\n\n(b) Show that for every prime number $p$ there exist infinitely many positive highly divisible integers $r$ such that $pr$ is also highly divisible.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25493&length=1",
-      "archiveRow": 25493,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/139506.json"
+      "text": "Denote by $d(n)$ the number of divisors of the positive integer $n$. A positive integer $n$ is called highly divisible if $d(n)>d(m)$ for all positive integers $m<n$. Two highly divisible integers $m$ and $n$ with $m<n$ are called consecutive if there exists no highly divisible integer $s$ satisfying $m<s<n$.\n\n(a) Show that there are only finitely many pairs of consecutive highly divisible integers of the form $(a,b)$ with $a\\mid b$.\n\n(b) Show that for every prime number $p$ there exist infinitely many positive highly divisible integers $r$ such that $pr$ is also highly divisible.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "N5",
+      "sourceFormat": "pdf",
+      "sourcePage": 7,
+      "sourceSection": "N5",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:N6": {
-      "text": "Let $a$, $b$ be positive integers such that $b^n+n$ is a multiple of $a^n+n$ for all positive integers $n$. Prove that $a=b$.\n\nProposed by Mohsen Jamali, Iran",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25498&length=1",
-      "archiveRow": 25498,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/81371.json"
+      "text": "Let $a$ and $b$ be positive integers such that $a^n+n$ divides $b^n+n$ for every positive integer $n$. Show that $a=b$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "N6",
+      "sourceFormat": "pdf",
+      "sourcePage": 7,
+      "sourceSection": "N6",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2005:N7": {
-      "text": "Let $P(x)=a_{n}x^{n}+a_{n-1}x^{n-1}+\\ldots+a_{0}$, where $a_{0},\\ldots,a_{n}$ are integers, $a_{n}>0$, $n\\geq 2$. Prove that there exists a positive integer $m$ such that $P(m!)$ is a composite number.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25494&length=1",
-      "archiveRow": 25494,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/139508.json"
+      "text": "Let $P(x)=a_nx^n+a_{n-1}x^{n-1}+\\cdots+a_0$, where $a_0,\\ldots,a_n$ are integers, $a_n>0$, $n\\geq2$. Prove that there exists a positive integer $m$ such that $P(m!)$ is a composite number.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "N7",
+      "sourceFormat": "pdf",
+      "sourcePage": 7,
+      "sourceSection": "N7",
+      "sourceLabel": "IMO Compendium shortlist reproduction",
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30"
     },
     "isl:2006:A1": {
       "text": "A sequence of real numbers $a_0,a_1,a_2,\\ldots$ is defined by the formula \\[a_{i+1}=\\lfloor a_i\\rfloor\\cdot\\langle a_i\\rangle\\qquad\\text{for }i\\geq0;\\] here $a_0$ is an arbitrary real number, $\\lfloor a_i\\rfloor$ denotes the greatest integer not exceeding $a_i$, and $\\langle a_i\\rangle=a_i-\\lfloor a_i\\rfloor$. Prove that $a_i=a_{i+2}$ for $i$ sufficiently large.",

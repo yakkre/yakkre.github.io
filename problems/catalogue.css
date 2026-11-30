@@ -42,6 +42,11 @@ input,select{display:block;width:100%;min-width:0;height:32px;padding:4px 8px;bo
 .tag-option .id{min-width:20px;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
 .tag-option .box{width:12px;flex:none}
 .help{font-size:12px;color:var(--muted);margin:6px 0 0}
+label.check{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px;color:var(--fg);font-size:13px;margin-bottom:10px}
+label.check input{display:inline-block;width:auto;height:auto;margin:0}
+label.check .help{margin:0;flex-basis:100%;padding-left:19px}
+/* Blind solving: proposer credits name the contest's authors, so they stay hidden with the source */
+body.source-hidden .statement-credit,body.source-hidden .statement-source-link{display:none}
 .tag-empty{padding:8px;margin:0;color:var(--muted);font-size:12px}
 .search-bar input{height:36px;font-size:15px}
 .results-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:8px 0 4px;flex-wrap:wrap}
@@ -296,10 +301,16 @@ tr.is-selected,tr.is-selected:hover{background:var(--todo-bg)}
 /* Focus mode: everything except the statement and notes is removed; those two are enlarged in place */
 .problem-focus{position:relative;margin-top:20px}
 .problem-focus .problem-statement{margin-top:0}
-.focus-toggle{position:absolute;top:-3px;right:0;z-index:1;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--fg);padding:3px 10px;font-size:13px;cursor:pointer}
+.problem-tools{position:absolute;top:-3px;right:0;z-index:1;display:flex;align-items:center;gap:8px}
+.source-toggle{display:inline-flex}
+.source-toggle button{border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--muted);padding:3px 10px;font-size:13px;cursor:pointer}
+.source-toggle button:hover{border-color:var(--accent);color:var(--accent)}
+.focus-toggle{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--fg);padding:3px 10px;font-size:13px;cursor:pointer}
 .focus-toggle:hover{border-color:var(--accent);color:var(--accent)}
 .focus-toggle::before{content:"";width:11px;height:11px;border:1.5px solid currentColor;border-radius:2px;box-sizing:border-box}
 .problem-focus:has(.focus-toggle:not([hidden])) .problem-statement h2{padding-right:110px}
+.problem-focus:has(.source-toggle:not([hidden])) .problem-statement h2{padding-right:220px}
+@media(max-width:600px){.problem-focus:has(.source-toggle:not([hidden])){padding-top:34px}.problem-focus:has(.source-toggle:not([hidden])) .problem-statement h2{padding-right:0}}
 .site-header,main>*,.layout>*,.results>*{transition:opacity .18s ease}
 body.focus-fade .site-header,body.focus-fade main>:not(.layout),body.focus-fade .layout>:not(.results),body.focus-fade .results>:not(.problem-focus){opacity:0}
 body.focus-mode .site-header,body.focus-mode main>:not(.layout),body.focus-mode .layout>:not(.results),body.focus-mode .results>:not(.problem-focus){display:none}
@@ -307,7 +318,7 @@ body.focus-mode main{max-width:900px;padding-top:clamp(20px,6vh,56px)}
 body.focus-mode .layout{display:block}
 body.focus-mode .problem-focus{margin-top:0;animation:focus-in .32s cubic-bezier(.2,.8,.2,1)}
 @keyframes focus-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-body.focus-mode .focus-toggle{top:0}
+body.focus-mode .problem-tools{top:0}
 body.focus-mode .focus-toggle::before{border-width:0;content:"✕";width:auto;height:auto;font-size:11px}
 body.focus-mode .problem-statement h2{font-size:22px;margin-bottom:18px}
 body.focus-mode .problem-statement .statement-text{font-size:18px;line-height:1.7}
@@ -572,7 +583,8 @@ body.viewing-problem.methods-hidden:not(.reveal-2) .c-other::before{content:none
 .practice-bar .coll-note{flex-basis:100%}
 .practice-bar button:disabled{opacity:.45}
 body.practicing .problem-focus:has(.focus-toggle:not([hidden])) .practice-bar{margin-right:90px}
-@media(max-width:600px){body.practicing .problem-focus:has(.focus-toggle:not([hidden])) .practice-bar{margin-right:0}body.practicing .problem-focus:has(.focus-toggle:not([hidden])){padding-top:34px}}
+body.practicing .problem-focus:has(.source-toggle:not([hidden])) .practice-bar{margin-right:200px}
+@media(max-width:600px){body.practicing .problem-focus:has(.focus-toggle:not([hidden])) .practice-bar,body.practicing .problem-focus:has(.source-toggle:not([hidden])) .practice-bar{margin-right:0}body.practicing .problem-focus:has(.focus-toggle:not([hidden])){padding-top:34px}}
 
 /* Printing a collection as a problem set */
 #print-view{position:absolute;left:-10000px;top:0;width:680px}

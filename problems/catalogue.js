@@ -1,5 +1,6 @@
 import {normalize, parseTagInput, selectProblems, validTagIds, problemName, withDifficulty, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261128-variety';
-import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261130-gap';
+import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261130-blind';
+import {readBlindFlag, sourceHiddenFor, toggleShown, displayName} from './blind-core.mjs?v=20261130-blind';
 import {withStatementOnlyProblems, collectionOptions} from './statement-catalogue.mjs?v=20261130-ahead';
 import {createGridPicker} from './grid-picker.mjs?v=20261130-ahead';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
@@ -114,7 +115,7 @@ function renderTags() {
 function renderActive() {
   const chips = [];
   const chip = (text, clear) => chips.push(button('chip', `${text} ×`, clear, `Remove: ${text}`));
-  if (filters.problem) { const p = data.problems.find(p => p.key === filters.problem); chip(`Entry: ${problemName(p)}`, () => update({problem:''})); }
+  if (filters.problem) { const p = data.problems.find(p => p.key === filters.problem); chip(`Entry: ${displayName(p, sourceHidden(p))}`, () => update({problem:''})); }
   if (filters.query) chip(`“${filters.query}”`, () => update({query:''}));
   if (filters.contest) chip(CONTESTS[filters.contest], () => update({contest:''}));
   if (filters.subject) chip(SUBJECTS[filters.subject], () => update({subject:''}));
@@ -140,13 +141,14 @@ function tagButton(id) {
 function problemRow(result) {
   const p = result.problem, tr = node('tr');
   const cell = className => { const td = node('td', className); tr.append(td); return td; };
-  const head = cell('c-problem'), link = node('a', null, problemName(p));
+  const hidden = sourceHidden(p), name = displayName(p, hidden);
+  const head = cell('c-problem'), link = node('a', null, name);
   link.href = entryUrl(p); link.title = 'View problem statement';
   const on = !!progress?.isDone(p.key);
   if (on) tr.classList.add('is-done');
   if (selecting) {
     const sel = selected.has(p.key), cb = node('input', 'select-box');
-    cb.type = 'checkbox'; cb.checked = sel; cb.setAttribute('aria-label', `Select ${problemName(p)}`);
+    cb.type = 'checkbox'; cb.checked = sel; cb.setAttribute('aria-label', `Select ${name}`);
     cb.addEventListener('change', () => toggleSelect(p.key));
     head.append(cb); tr.classList.add('selectable'); if (sel) tr.classList.add('is-selected');
     tr.addEventListener('click', e => { if (!e.target.closest('a, button, input, summary, details, label')) toggleSelect(p.key); });
@@ -156,8 +158,7 @@ function problemRow(result) {
   if (progress?.hasNote(p.key)) { const t = node('span', 'note-tag', 'Notes'); t.title = 'You have notes on this problem'; head.append(t); }
   const rv = progress?.revisitOn(p.key);
   if (rv) { const due = rv <= todayStr(), t = node('span', `revisit-tag${due ? ' due' : ''}`, due ? 'Revisit due' : `Revisit ${shortDate(rv)}`); t.title = `You planned to come back to this on ${shortDate(rv)}`; head.append(t); }
-  head.append(node('span', 'sub', `${CONTESTS[p.contest] || p.contestName}${p.section && !['Shortlist','Contest'].includes(p.section) ? ` ${p.section}` : ''}${p.subject ? ` · ${SUBJECTS[p.subject] || p.subject}` : ''}`));
-  if (p.difficulty) { const d = node('span', 'sub difficulty', `Difficulty ${p.difficulty}/5`); d.title = p.difficultyBasis || ''; head.append(d); }
+  if (!hidden) head.append(node('span', 'sub', `${CONTESTS[p.contest] || p.contestName}${p.section && !['Shortlist','Contest'].includes(p.section) ? ` ${p.section}` : ''}${p.subject ? ` · ${SUBJECTS[p.subject] || p.subject}` : ''}`));
   if (filters.tags.length) head.append(node('span', 'sub match', `${result.primary ? 'Primary match' : 'Additional match'} · ${result.hits}/${filters.tags.length}`));
   const primary = cell('c-method');
   if (p.geometry) {
@@ -183,8 +184,11 @@ function problemRow(result) {
   const refs = node('ul');
   for (const url of new Set(p.sourceUrls)) { const a = sourceLink(url, url); if (a) { const li = node('li'); li.append(a); refs.append(li); } }
   if (refs.children.length) research.append(refs);
-  detail.append(research); classification.append(detail); notes.append(classification);
+  // The research notes and source links name the contest, so blind solving leaves them out.
+  if (!hidden) { detail.append(research); classification.append(detail); }
+  notes.append(classification);
   const src = cell('c-src');
+  if (hidden) { src.append(node('span', 'sub', 'Hidden')); return tr; }
   for (const [label, url] of [['AoPS', p.aopsUrl], ['Official', p.officialUrl]]) { const a = url && sourceLink(label, url); if (a) src.append(a); }
   if (p.statementOnly && !p.aopsUrl && !p.officialUrl && p.sourceUrls[0]) {
     const a = sourceLink('Source', p.sourceUrls[0]); if (a) src.append(a);
@@ -203,6 +207,7 @@ function render() {
   if (!filters.problem || view !== 'list') practiceId = '';
   history.replaceState(null, '', searchUrl());
   if (reveal.key !== filters.problem) reveal = {key: filters.problem, level: 0};
+  if (shownKey !== filters.problem) shownKey = '';
   document.body.classList.toggle('methods-hidden', methodsHidden() || !!practiceId);
   applyReveal();
   $('random').hidden = view === 'collections'; $('random').textContent = filters.problem ? 'Another random' : 'Random problem';
@@ -220,7 +225,7 @@ function render() {
     // Filters and search narrow the open collection's problems ("Your progress" uses its own Done here marks).
     $('grid-view').hidden = true; $('problem-list').hidden = true; $('pagination').hidden = true;
     $('select-bar').hidden = true; $('select-toggle').hidden = true;
-    renderStatement($('problem-statement'), null); renderNotes(null); renderPractice(null); setProblemView(false);
+    renderStatement($('problem-statement'), null); renderSourceToggle(null); renderNotes(null); renderPractice(null); setProblemView(false);
     const f = {...filters, problem: '', done: ''};
     collMatch = filtersActive(f) ? new Set(selectProblems(data.problems, data.taxonomy, f).map(r => r.problem.key)) : null;
     $('result-count').textContent = 'Filters and search apply to the collection you open';
@@ -233,7 +238,7 @@ function render() {
   if (grid) {
     const active = filtersActive(filters);
     $('result-count').textContent = active ? `${total.toLocaleString()} problems match your filters` : 'Pick methods or filters to highlight problems';
-    renderStatement($('problem-statement'), null); renderNotes(null); renderPractice(null); setProblemView(false);
+    renderStatement($('problem-statement'), null); renderSourceToggle(null); renderNotes(null); renderPractice(null); setProblemView(false);
     renderGrid(active ? new Set(results.map(r => r.problem.key)) : null);
     lastResults = results; renderSelectBar();
     return;
@@ -264,7 +269,8 @@ function render() {
     pagination.append(prev, label, next);
   }
   const shown = filters.problem && results.find(r => r.problem.key === filters.problem)?.problem;
-  renderStatement($('problem-statement'), shown);
+  renderStatement($('problem-statement'), shown, {sourceHidden: sourceHidden(shown)});
+  renderSourceToggle(shown || null);
   renderNotes(shown);
   renderPractice(shown || null);
   setProblemView(!!shown);
@@ -489,14 +495,14 @@ function renderCollectMenu() {
   const items = [];
   if (menuActions) {
     const on = progress.isDone(p.key), row = node('div', 'menu-actions');
-    items.push(node('p', 'collect-title', problemName(p)));
+    items.push(node('p', 'collect-title', displayName(p, sourceHidden(p))));
     const mark = button(on ? 'is-on' : null, on ? '✓ Done' : 'Mark done', () => progress.toggle(p.key), on ? 'Click to mark as not done' : null);
     const open = button(null, 'Open problem', () => { closeCollectMenu(); openProblem(p); });
     row.append(mark, open); items.push(row);
     const text = progress.note(p.key);
     if (text) { const q = node('p', 'menu-note', noteExcerpt(text)); q.title = 'Your notes (open the problem to edit)'; items.push(q); }
     items.push(node('p', 'collect-sub', 'Add to collection'));
-  } else items.push(node('p', 'collect-title', `Add ${problemName(p)} to:`));
+  } else items.push(node('p', 'collect-title', `Add ${displayName(p, sourceHidden(p))} to:`));
   const list = progress.collections();
   if (!list.length) items.push(node('p', 'help', 'No collections yet. Make one below.'));
   for (const c of list) {
@@ -613,7 +619,7 @@ function collectionProblems(keys, byKey, own) {
     if (here) li.classList.add('is-done');
     const primary = p.geometry ? (p.geometry.synthetic?.primaryTag ?? p.geometry.analytic?.primaryTag) : p.primaryTag;
     const spent = timeSpent(k), rv = progress?.revisitOn(k);
-    const info = node('span', 'sub', `${SUBJECTS[p.subject] || p.subject}${primary && tags.get(primary) ? ` · ${shorten(tags.get(primary).label)}` : ''}${p.difficulty ? ` · difficulty ${p.difficulty}/5` : ''}${progress?.hasNote(k) ? ' · has notes' : ''}${spent >= 60 ? ` · ⏱ ${minutes(spent)}` : ''}${rv ? ` · revisit ${shortDate(rv)}` : ''}`);
+    const info = node('span', 'sub', `${SUBJECTS[p.subject] || p.subject}${primary && tags.get(primary) ? ` · ${shorten(tags.get(primary).label)}` : ''}${progress?.hasNote(k) ? ' · has notes' : ''}${spent >= 60 ? ` · ⏱ ${minutes(spent)}` : ''}${rv ? ` · revisit ${shortDate(rv)}` : ''}`);
     const name = node('div', 'coll-pname'); name.append(problemLink(p, null, problemName(p)));
     if (own && overall) { const t = node('span', 'done-tag overall', '✓ done overall'); t.title = 'Marked done in your overall progress'; name.append(t); }
     name.append(info);
@@ -1165,6 +1171,32 @@ function methodsControls(p) {
   if (!practiceId) box.append(button('link-button', 'Always show', () => setMethodsHidden(false), 'Stop hiding the method tags'));
   return box;
 }
+// Blind solving: the open problem's source (contest, year, number, subject) stays hidden until "Show source"
+// (remembered in this browser; switched in the filters or next to the statement). Not forced in practice mode.
+const BLIND_KEY = 'raindrops.blind';
+let shownKey = '';
+function blindOn() { try { return readBlindFlag(localStorage.getItem(BLIND_KEY)); } catch { return false; } }
+function setBlind(on) {
+  try { localStorage.setItem(BLIND_KEY, on ? '1' : '0'); } catch {}
+  shownKey = ''; $('blind').checked = blindOn(); render();
+}
+// Only the open problem is hidden: the list, grid and collections keep their names.
+const sourceHidden = p => !!p && view === 'list' && filters.problem === p.key && sourceHiddenFor({blind: blindOn(), shownKey, key: p.key});
+function renderSourceToggle(p) {
+  const box = $('source-toggle');
+  document.body.classList.toggle('source-hidden', sourceHidden(p));
+  box.hidden = !p;
+  if (!p) { box.replaceChildren(); return; }
+  if (!blindOn()) {
+    box.replaceChildren(button(null, 'Solve blind', () => setBlind(true), 'Hide where problems are from (contest, year, number) while you solve them; the number also tells the difficulty'));
+    return;
+  }
+  const hidden = sourceHidden(p);
+  const b = button(null, hidden ? 'Show source' : 'Hide source', () => { shownKey = toggleShown(shownKey, p.key); render(); },
+    hidden ? 'Show the contest, year and number of this problem' : 'Hide this problem’s source again');
+  b.setAttribute('aria-pressed', String(!hidden));
+  box.replaceChildren(b);
+}
 function setProblemView(on) {
   document.body.classList.toggle('viewing-problem', on);
   $('focus-toggle').hidden = !on;
@@ -1248,6 +1280,7 @@ async function start() {
     }
     if (matchMedia('(max-width: 860px)').matches) $('filters').open = false;
     syncControls(); renderCoverage();
+    $('blind').checked = blindOn(); $('blind').addEventListener('change', () => setBlind($('blind').checked));
     for (const [id,key] of FIELDS) $(id).addEventListener(id === 'search' ? 'input' : 'change', () => { filters[key] = $(id).value; filters.problem = ''; page = 1; render(); });
     $('tag-search').addEventListener('input', renderTags);
     $('tag-search').addEventListener('keydown', e => {
@@ -1280,7 +1313,7 @@ async function start() {
     });
     await setupProgress();
     try {
-      const {createNotebook} = await import('./notebook.mjs?v=20261130-gap');
+      const {createNotebook} = await import('./notebook.mjs?v=20261130-blind');
       const keys = new Set(data.problems.map(p => p.key)), byKey = new Map(data.problems.map(p => [p.key, p]));
       notebook = createNotebook({store: progress, has: k => keys.has(k), hrefFor: k => entryUrl(byKey.get(k)), open: k => openProblem(byKey.get(k))});
     } catch (error) { console.error('Notebook unavailable:', error); }

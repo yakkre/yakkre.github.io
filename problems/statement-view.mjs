@@ -1,6 +1,6 @@
-import {problemName} from './catalogue-core.mjs?v=20261127-practice';
+import {statementHeading} from './blind-core.mjs?v=20261130-blind';
 
-let statementsPromise, mathPromise, currentKey;
+let statementsPromise, mathPromise, currentKey, currentTitle;
 export function loadStatementSources() {
   if (!statementsPromise) statementsPromise = Promise.all(['statements.json','statement-supplements.json'].map(name =>
     fetch(`./data/${name}?v=20261127-figures`, {cache:'no-cache'}).then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
@@ -17,7 +17,7 @@ const element = (tag, text, className) => {
   return node;
 };
 function externalLink(label, url) {
-  const link = element('a', label);
+  const link = element('a', label, 'statement-source-link');
   try { if (new URL(url).protocol !== 'https:') return null; } catch { return null; }
   link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer';
   return link;
@@ -44,7 +44,7 @@ function appendStatementText(parent, text) {
   for (const match of text.matchAll(credits)) {
     parent.append(document.createTextNode(text.slice(position, match.index)));
     const credit = match[0].trim().replace(/^[*_]+|[*_]+$/g, '').trim();
-    parent.append(element('em', credit.endsWith('.') ? credit : `${credit}.`));
+    parent.append(element('em', credit.endsWith('.') ? credit : `${credit}.`, 'statement-credit'));
     position = match.index + match[0].length;
   }
   parent.append(document.createTextNode(text.slice(position)));
@@ -128,14 +128,16 @@ export async function typesetMath(el) {
   await window.MathJax.typesetPromise([el]);
   tightenDisplayMath(el);
 }
-export async function renderStatement(panel, problem) {
+// sourceHidden (blind solving) names the problem "Hidden problem"; toggling it only renames the heading.
+export async function renderStatement(panel, problem, {sourceHidden = false} = {}) {
   const key = problem?.key || '';
-  if (key === currentKey) return;
-  currentKey = key;
+  if (key === currentKey) { if (problem && currentTitle) currentTitle.textContent = statementHeading(problem, sourceHidden); return; }
+  currentKey = key; currentTitle = null;
   if (window.MathJax?.typesetClear) window.MathJax.typesetClear([panel]);
   panel.replaceChildren(); panel.hidden = !problem;
   if (!problem) return;
-  const title = element('h2', `${problemName(problem)} — Problem statement`);
+  const title = element('h2', statementHeading(problem, sourceHidden));
+  currentTitle = title;
   panel.append(title, element('p', 'Loading statement…', 'statement-source'));
   try {
     const data = await loadStatementSources();

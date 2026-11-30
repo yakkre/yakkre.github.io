@@ -7226,11 +7226,17 @@
       "retrieved": "2026-10-17T23:52:15.650Z"
     },
     "isl:2019:A3": {
-      "text": "Let $n \\geqslant 3$ be a positive integer and let $\\left(a_{1}, a_{2}, \\ldots, a_{n}\\right)$ be a strictly increasing sequence of $n$ positive real numbers with sum equal to 2. Let $X$ be a subset of $\\{1,2, \\ldots, n\\}$ such that the value of\n\\[\n\\left|1-\\sum_{i \\in X} a_{i}\\right|\n\\]\nis minimised. Prove that there exists a strictly increasing sequence of $n$ positive real numbers $\\left(b_{1}, b_{2}, \\ldots, b_{n}\\right)$ with sum equal to 2 such that\n\\[\n\\sum_{i \\in X} b_{i}=1.\n\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25592&length=1",
-      "archiveRow": 25592,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2019 IMO Shortlist/2279061.json"
+      "text": "Let $n\\geq 3$ be a positive integer and let $(a_1,a_2,\\ldots,a_n)$ be a strictly increasing sequence of $n$ positive real numbers with sum equal to $2$. Let $X$ be a subset of $\\{1,2,\\ldots,n\\}$ such that the value of \\[\\left|1-\\sum_{i\\in X}a_i\\right|\\] is minimised. Prove that there exists a strictly increasing sequence of $n$ positive real numbers $(b_1,b_2,\\ldots,b_n)$ with sum equal to $2$ such that \\[\\sum_{i\\in X}b_i=1.\\]",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2019/IMO2019SL.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "Algebra A3",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "f112cbaa7abf1a4139dbba9e29e8fa1e4d73258708ba558388ae144db222e725",
+      "verified": "2026-11-30"
     },
     "isl:2019:A4": {
       "text": "Let $n\\geqslant 2$ be a positive integer and $a_1,a_2, \\ldots ,a_n$ be real numbers such that\\[a_1+a_2+\\dots+a_n=0.\\]Define the set $A$ by\n\n\\[A=\\left\\{(i, j)\\,|\\,1 \\leqslant i<j \\leqslant n,\\left|a_{i}-a_{j}\\right| \\geqslant 1\\right\\}\\]Prove that, if $A$ is not empty, then\n\n\\[\\sum_{(i, j) \\in A} a_{i} a_{j}<0.\\]",
@@ -7251,11 +7257,17 @@
       "retrieved": "2026-10-18T01:56:45.910Z"
     },
     "isl:2019:A6": {
-      "text": "A polynomial $P(x, y, z)$ in three variables with real coefficients satisfies the identities $$ P(x, y, z)=P(x, y, xy-z)=P(x, zx-y, z)=P(yz-x, y, z). $$ Prove that there exists a polynomial $F(t)$ in one variable such that $$ P(x,y,z)=F(x^2+y^2+z^2-xyz). $$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25588&length=1",
-      "archiveRow": 25588,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2019 IMO Shortlist/2278982.json"
+      "text": "A polynomial $P(x,y,z)$ in three variables with real coefficients satisfies the identities \\[P(x,y,z)=P(x,y,xy-z)=P(x,zx-y,z)=P(yz-x,y,z).\\] Prove that there exists a polynomial $F(t)$ in one variable such that \\[P(x,y,z)=F(x^2+y^2+z^2-xyz).\\]",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2019/IMO2019SL.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "A6",
+      "sourceFormat": "pdf",
+      "sourcePage": 7,
+      "sourceSection": "Algebra A6",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "f112cbaa7abf1a4139dbba9e29e8fa1e4d73258708ba558388ae144db222e725",
+      "verified": "2026-11-30"
     },
     "isl:2019:A7": {
       "text": "Let $\\mathbb Z$ be the set of integers. We consider functions $f :\\mathbb Z\\to\\mathbb Z$ satisfying\n\n\\[f\\left(f(x+y)+y\\right)=f\\left(f(x)+y\\right)\\]for all integers $x$ and $y$. For such a function, we say that an integer $v$ is f-rare if the set\n\n\\[X_v=\\{x\\in\\mathbb Z:f(x)=v\\}\\]is finite and nonempty.\n\n(a) Prove that there exists such a function $f$ for which there is an $f$-rare integer.\n\n(b) Prove that no such function $f$ can have more than one $f$-rare integer.\n\nNetherlands",

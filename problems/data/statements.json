@@ -4559,18 +4559,30 @@
       "retrieved": "2026-10-19T17:24:10.568Z"
     },
     "isl:2009:A1": {
-      "text": "Find the largest possible integer $k$, such that the following statement is true:\nLet $2009$ arbitrary non-degenerated triangles be given. In every triangle the three sides are coloured, such that one is blue, one is red and one is white. Now, for every colour separately, let us sort the lengths of the sides. We obtain\n\\[ \\left. \\begin{array}{rcl}\n& b_1 \\leq b_2\\leq\\ldots\\leq b_{2009} & \\textrm{the lengths of the blue sides }\n& r_1 \\leq r_2\\leq\\ldots\\leq r_{2009} & \\textrm{the lengths of the red sides }\n\\textrm{and } & w_1 \\leq w_2\\leq\\ldots\\leq w_{2009} & \\textrm{the lengths of the white sides }\n\\end{array}\\right.\\]\nThen there exist $k$ indices $j$ such that we can form a non-degenerated triangle with side lengths $b_j$, $r_j$, $w_j$.\n\nProposed by Michal Rolinek, Czech Republic",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3569&length=1",
-      "archiveRow": 3569,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355778.json"
+      "text": "Find the largest possible integer $k$, such that the following statement is true:\n\nLet $2009$ arbitrary non-degenerated triangles be given. In every triangle the three sides are colored, such that one is blue, one is red and one is white. Now, for every color separately, let us sort the lengths of the sides. We obtain\n\n$b_1\\leq b_2\\leq\\cdots\\leq b_{2009}$ the lengths of the blue sides,\n\n$r_1\\leq r_2\\leq\\cdots\\leq r_{2009}$ the lengths of the red sides,\n\nand $w_1\\leq w_2\\leq\\cdots\\leq w_{2009}$ the lengths of the white sides.\n\nThen there exist $k$ indices $j$ such that we can form a non-degenerated triangle with side lengths $b_j,r_j,w_j$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "A1",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "A1",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:A2": {
-      "text": "Let $a$, $b$, $c$ be positive real numbers such that $\\dfrac{1}{a} + \\dfrac{1}{b} + \\dfrac{1}{c} = a+b+c$. Prove that:\n\\[\\frac{1}{(2a+b+c)^2}+\\frac{1}{(a+2b+c)^2}+\\frac{1}{(a+b+2c)^2}\\leq \\frac{3}{16}.\\]\nProposed by Juhan Aru, Estonia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3572&length=1",
-      "archiveRow": 3572,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355781.json"
+      "text": "Let $a,b,c$ be positive real numbers such that $\\frac1a+\\frac1b+\\frac1c=a+b+c$. Prove that \\[\\frac{1}{(2a+b+c)^2}+\\frac{1}{(2b+c+a)^2}+\\frac{1}{(2c+a+b)^2}\\leq\\frac3{16}.\\]",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "A2",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:A3": {
       "text": "Determine all functions $ f$ from the set of positive integers to the set of positive integers such that, for all positive integers $ a$ and $ b$, there exists a non-degenerate triangle with sides of lengths\n\n\\[ a, f(b) \\text{ and } f(b + f(a) - 1).\\]\n\n(A triangle is non-degenerate if its vertices are not collinear.)\n\nProposed by Bruno Le Floch, France",
@@ -4582,18 +4594,30 @@
       "retrieved": "2026-10-18T16:04:57.320Z"
     },
     "isl:2009:A4": {
-      "text": "Let $a$, $b$, $c$ be positive real numbers such that $ab+bc+ca\\leq 3abc$. Prove that\n\\[\\sqrt{\\frac{a^2+b^2}{a+b}}+\\sqrt{\\frac{b^2+c^2}{b+c}}+\\sqrt{\\frac{c^2+a^2}{c+a}}+3\\leq \\sqrt{2}\\left(\\sqrt{a+b}+\\sqrt{b+c}+\\sqrt{c+a}\\right)\\]\n\nProposed by Dzianis Pirshtuk, Belarus",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3573&length=1",
-      "archiveRow": 3573,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355782.json"
+      "text": "Let $a,b,c$ be positive real numbers such that $ab+bc+ca\\leq 3abc$. Prove that \\[\\sqrt{\\frac{a^2+b^2}{a+b}}+\\sqrt{\\frac{b^2+c^2}{b+c}}+\\sqrt{\\frac{c^2+a^2}{c+a}}+3\\leq\\sqrt2\\left(\\sqrt{a+b}+\\sqrt{b+c}+\\sqrt{c+a}\\right).\\]",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "A4",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "A4",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:A5": {
-      "text": "Let $f$ be any function that maps the set of real numbers into the set of real numbers. Prove that there exist real numbers $x$ and $y$ such that\\[f\\left(x-f(y)\\right)>yf(x)+x\\]\n\nProposed by Igor Voronovich, Belarus",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3570&length=1",
-      "archiveRow": 3570,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355779.json"
+      "text": "Let $f$ be any function that maps the set of real numbers into the set of real numbers. Prove that there exist real numbers $x$ and $y$ such that \\[f(x-f(y))>yf(x)+x.\\]",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "A5",
+      "sourceFormat": "pdf",
+      "sourcePage": 6,
+      "sourceSection": "A5",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:A6": {
       "text": "Suppose that $ s_1,s_2,s_3, \\ldots$ is a strictly increasing sequence of positive integers such that the sub-sequences\\[s_{s_1},\\, s_{s_2},\\, s_{s_3},\\, \\ldots\\qquad\\text{and}\\qquad s_{s_1+1},\\, s_{s_2+1},\\, s_{s_3+1},\\, \\ldots\\]are both arithmetic progressions. Prove that the sequence $ s_1, s_2, s_3, \\ldots$ is itself an arithmetic progression.\n\nProposed by Gabriel Carroll, USA",
@@ -4605,53 +4629,95 @@
       "retrieved": "2026-10-18T16:05:12.196Z"
     },
     "isl:2009:A7": {
-      "text": "Find all functions $f$ from the set of real numbers into the set of real numbers which satisfy for all $x$, $y$ the identity\\[ f\\left(xf(x+y)\\right) = f\\left(yf(x)\\right) +x^2\\]\n\nProposed by Japan",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3571&length=1",
-      "archiveRow": 3571,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355780.json"
+      "text": "Find all functions $f$ from the set of real numbers into the set of real numbers which satisfy for all real $x,y$ the identity \\[f(xf(x+y))=f(yf(x))+x^2.\\]",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "A7",
+      "sourceFormat": "pdf",
+      "sourcePage": 7,
+      "sourceSection": "A7",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:C1": {
-      "text": "Consider $2009$ cards, each having one gold side and one black side, lying on parallel on a long table. Initially all cards show their gold sides. Two player, standing by the same long side of the table, play a game with alternating moves. Each move consists of choosing a block of $50$ consecutive cards, the leftmost of which is showing gold, and turning them all over, so those which showed gold now show black and vice versa. The last player who can make a legal move wins.\n(a) Does the game necessarily end?\n(b) Does there exist a winning strategy for the starting player?\n\nProposed by Michael Albert, Richard Guy, New Zealand",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3574&length=1",
-      "archiveRow": 3574,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355783.json"
+      "text": "Consider $2009$ cards, each having one gold side and one black side, lying in parallel on a long table. Initially all cards show their gold sides. Two players, standing by the same long side of the table, play a game with alternating moves. Each move consists of choosing a block of $50$ consecutive cards, the leftmost of which is showing gold, and turning them all over, so that those which showed gold now show black and vice versa. The last player who can make a legal move wins.\n\n(a) Does the game necessarily end?\n\n(b) Does there exist a winning strategy for the starting player?",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "C1",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "C1",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:C2": {
-      "text": "For any integer $n\\geq 2$, let $N(n)$ be the maxima number of triples $(a_i, b_i, c_i)$, $i=1, \\ldots, N(n)$, consisting of nonnegative integers $a_i$, $b_i$ and $c_i$ such that the following two conditions are satisfied:\n\n• $a_i+b_i+c_i=n$ for all $i=1, \\ldots, N(n)$,\n• If $i\\neq j$ then $a_i\\neq a_j$, $b_i\\neq b_j$ and $c_i\\neq c_j$\n\nDetermine $N(n)$ for all $n\\geq 2$.\n\nProposed by Dan Schwarz, Romania",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3575&length=1",
-      "archiveRow": 3575,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355784.json"
+      "text": "For any integer $n\\geq 2$, let $N(n)$ be the maximal number of triples $(a_i,b_i,c_i)$, $i=1,\\ldots,N(n)$, consisting of nonnegative integers $a_i,b_i$ and $c_i$ such that the following two conditions are satisfied:\n\n(1) $a_i+b_i+c_i=n$ for all $i=1,\\ldots,N(n)$,\n\n(2) If $i\\neq j$, then $a_i\\neq a_j$, $b_i\\neq b_j$ and $c_i\\neq c_j$.\n\nDetermine $N(n)$ for all $n\\geq 2$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "C2",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "C2",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:C3": {
-      "text": "Let $n$ be a positive integer. Given a sequence $\\varepsilon_1$, $\\dots$, $\\varepsilon_{n - 1}$ with $\\varepsilon_i = 0$ or $\\varepsilon_i = 1$ for each $i = 1$, $\\dots$, $n - 1$, the sequences $a_0$, $\\dots$, $a_n$ and $b_0$, $\\dots$, $b_n$ are constructed by the following rules:\\[a_0 = b_0 = 1, \\quad a_1 = b_1 = 7,\\]\\[\\begin{array}{lll}\na_{i+1} =\n\\begin{cases}\n2a_{i-1} + 3a_i,\n3a_{i-1} + a_i,\n\\end{cases} &\n\\begin{array}{l}\n\\text{if } \\varepsilon_i = 0,\n\\text{if } \\varepsilon_i = 1, \\end{array}\n& \\text{for each } i = 1, \\dots, n - 1, [15pt]\nb_{i+1}=\n\\begin{cases}\n2b_{i-1} + 3b_i,\n3b_{i-1} + b_i,\n\\end{cases} &\n\\begin{array}{l}\n\\text{if } \\varepsilon_{n-i} = 0,\n\\text{if } \\varepsilon_{n-i} = 1, \\end{array}\n& \\text{for each } i = 1, \\dots, n - 1.\n\\end{array}\\]Prove that $a_n = b_n$.\n\nProposed by Ilya Bogdanov, Russia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3592&length=1",
-      "archiveRow": 3592,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355915.json"
+      "text": "Let $n$ be a positive integer. Given a sequence $\\varepsilon_1,\\ldots,\\varepsilon_{n-1}$ with $\\varepsilon_i=0$ or $\\varepsilon_i=1$ for each $i=1,\\ldots,n-1$, the sequences $a_0,\\ldots,a_n$ and $b_0,\\ldots,b_n$ are constructed by the following rules: \\[a_0=b_0=1,\\qquad a_1=b_1=7,\\] \\[a_{i+1}=\\begin{cases}2a_{i-1}+3a_i,&\\text{if }\\varepsilon_i=0,\\\\3a_{i-1}+4a_i,&\\text{if }\\varepsilon_i=1,\\end{cases}\\qquad\\text{for each }i=1,\\ldots,n-1,\\] \\[b_{i+1}=\\begin{cases}2b_{i-1}+3b_i,&\\text{if }\\varepsilon_{n-i}=0,\\\\3b_{i-1}+4b_i,&\\text{if }\\varepsilon_{n-i}=1,\\end{cases}\\qquad\\text{for each }i=1,\\ldots,n-1.\\] Prove that $a_n=b_n$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "C3",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "C3",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:C4": {
-      "text": "For an integer $m\\geq 1$, we consider partitions of a $2^m\\times 2^m$ chessboard into rectangles consisting of cells of chessboard, in which each of the $2^m$ cells along one diagonal forms a separate rectangle of side length $1$. Determine the smallest possible sum of rectangle perimeters in such a partition.\n\nProposed by Gerhard Woeginger, Netherlands",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3576&length=1",
-      "archiveRow": 3576,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355785.json"
+      "text": "For an integer $m\\geq 1$, we consider partitions of a $2^m\\times 2^m$ chessboard into rectangles consisting of cells of the chessboard, in which each of the $2^m$ cells along one diagonal forms a separate rectangle of side length $1$. Determine the smallest possible sum of rectangle perimeters in such a partition.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "C4",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "C4",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:C5": {
-      "text": "Five identical empty buckets of $2$-liter capacity stand at the vertices of a regular pentagon. Cinderella and her wicked Stepmother go through a sequence of rounds: At the beginning of every round, the Stepmother takes one liter of water from the nearby river and distributes it arbitrarily over the five buckets. Then Cinderella chooses a pair of neighbouring buckets, empties them to the river and puts them back. Then the next round begins. The Stepmother goal's is to make one of these buckets overflow. Cinderella's goal is to prevent this. Can the wicked Stepmother enforce a bucket overflow?\n\nProposed by Gerhard Woeginger, Netherlands",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3577&length=1",
-      "archiveRow": 3577,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355786.json"
+      "text": "Five identical empty buckets of $2$-liter capacity stand at the vertices of a regular pentagon. Cinderella and her wicked Stepmother go through a sequence of rounds: At the beginning of every round, the Stepmother takes one liter of water from the nearby river and distributes it arbitrarily over the five buckets. Then Cinderella chooses a pair of neighboring buckets, empties them into the river, and puts them back. Then the next round begins. The Stepmother's goal is to make one of these buckets overflow. Cinderella's goal is to prevent this. Can the wicked Stepmother enforce a bucket overflow?",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "C5",
+      "sourceFormat": "pdf",
+      "sourcePage": 9,
+      "sourceSection": "C5",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:C6": {
-      "text": "On a $999\\times 999$ board a limp rook can move in the following way: From any square it can move to any of its adjacent squares, i.e. a square having a common side with it, and every move must be a turn, i.e. the directions of any two consecutive moves must be perpendicular. A non-intersecting route of the limp rook consists of a sequence of pairwise different squares that the limp rook can visit in that order by an admissible sequence of moves. Such a non-intersecting route is called cyclic, if the limp rook can, after reaching the last square of the route, move directly to the first square of the route and start over.\nHow many squares does the longest possible cyclic, non-intersecting route of a limp rook visit?\n\nProposed by Nikolay Beluhov, Bulgaria",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3578&length=1",
-      "archiveRow": 3578,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355787.json"
+      "text": "On a $999\\times 999$ board a limp rook can move in the following way: From any square it can move to any of its adjacent squares, i.e. a square having a common side with it, and every move must be a turn, i.e. the directions of any two consecutive moves must be perpendicular. A non-intersecting route of the limp rook consists of a sequence of pairwise different squares that the limp rook can visit in that order by an admissible sequence of moves. Such a non-intersecting route is called cyclic, if the limp rook can, after reaching the last square of the route, move directly to the first square of the route and start over.\n\nHow many squares does the longest possible cyclic, non-intersecting route of a limp rook visit?",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "C6",
+      "sourceFormat": "pdf",
+      "sourcePage": 9,
+      "sourceSection": "C6",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:C7": {
       "text": "Let $ a_1, a_2, \\ldots , a_n$ be distinct positive integers and let $ M$ be a set of $ n - 1$ positive integers not containing $ s = a_1 + a_2 + \\ldots + a_n.$ A grasshopper is to jump along the real axis, starting at the point $ 0$ and making $ n$ jumps to the right with lengths $ a_1, a_2, \\ldots , a_n$ in some order. Prove that the order can be chosen in such a way that the grasshopper never lands on any point in $ M.$\n\nProposed by Dmitry Khramtsov, Russia",
@@ -4663,11 +4729,17 @@
       "retrieved": "2026-10-18T16:05:28.732Z"
     },
     "isl:2009:C8": {
-      "text": "For any integer $n\\geq 2$, we compute the integer $h(n)$ by applying the following procedure to its decimal representation. Let $r$ be the rightmost digit of $n$.\n\n• If $r=0$, then the decimal representation of $h(n)$ results from the decimal representation of $n$ by removing this rightmost digit $0$.\n• If $1\\leq r \\leq 9$ we split the decimal representation of $n$ into a maximal right part $R$ that solely consists of digits not less than $r$ and into a left part $L$ that either is empty or ends with a digit strictly smaller than $r$. Then the decimal representation of $h(n)$ consists of the decimal representation of $L$, followed by two copies of the decimal representation of $R-1$. For instance, for the number $17,151,345,543$, we will have $L=17,151$, $R=345,543$ and $h(n)=17,151,345,542,345,542$.\n\nProve that, starting with an arbitrary integer $n\\geq 2$, iterated application of $h$ produces the integer $1$ after finitely many steps.\n\nProposed by Gerhard Woeginger, Austria",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3579&length=1",
-      "archiveRow": 3579,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355789.json"
+      "text": "For any integer $n\\geq 2$, we compute the integer $h(n)$ by applying the following procedure to its decimal representation. Let $r$ be the rightmost digit of $n$.\n\n(1) If $r=0$, then the decimal representation of $h(n)$ results from the decimal representation of $n$ by removing this rightmost digit $0$.\n\n(2) If $1\\leq r\\leq 9$ we split the decimal representation of $n$ into a maximal right part $R$ that solely consists of digits not less than $r$ and into a left part $L$ that either is empty or ends with a digit strictly smaller than $r$. Then the decimal representation of $h(n)$ consists of the decimal representation of $L$, followed by two copies of the decimal representation of $R-1$. For instance, for the number $n=17{,}151{,}345{,}543$, we will have $L=17{,}151$, $R=345{,}543$ and $h(n)=17{,}151{,}345{,}542{,}345{,}542$.\n\nProve that, starting with an arbitrary integer $n\\geq 2$, iterated application of $h$ produces the integer $1$ after finitely many steps.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "C8",
+      "sourceFormat": "pdf",
+      "sourcePage": 9,
+      "sourceSection": "C8",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:G1": {
       "text": "In a triangle $ABC$ with $AB=AC$, the bisectors of angles $A$ and $B$ meet $BC$ and $AC$ at $D$ and $E$, respectively. Let $K$ be the incenter of triangle $ADC$. If $\\angle BEK=45^\\circ$, find all possible values of $\\angle BAC$.",
@@ -4759,46 +4831,82 @@
       "retrieved": "2026-10-18T16:05:57.444Z"
     },
     "isl:2009:N2": {
-      "text": "A positive integer $N$ is called balanced, if $N=1$ or if $N$ can be written as a product of an even number of not necessarily distinct primes. Given positive integers $a$ and $b$, consider the polynomial $P$ defined by $P(x)=(x+a)(x+b)$.\n(a) Prove that there exist distinct positive integers $a$ and $b$ such that all the number $P(1)$, $P(2)$, $\\ldots$, $P(50)$ are balanced.\n(b) Prove that if $P(n)$ is balanced for all positive integers $n$, then $a=b$.\n\nProposed by Jorge Tipe, Peru",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3586&length=1",
-      "archiveRow": 3586,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355796.json"
+      "text": "A positive integer $N$ is called balanced, if $N=1$ or if $N$ can be written as a product of an even number of not necessarily distinct primes. Given positive integers $a$ and $b$, consider the polynomial $P$ defined by $P(x)=(x+a)(x+b)$.\n\n(a) Prove that there exist distinct positive integers $a$ and $b$ such that all the numbers $P(1),P(2),\\ldots,P(50)$ are balanced.\n\n(b) Prove that if $P(n)$ is balanced for all positive integers $n$, then $a=b$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "N2",
+      "sourceFormat": "pdf",
+      "sourcePage": 12,
+      "sourceSection": "N2",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:N3": {
-      "text": "Let $f$ be a non-constant function from the set of positive integers into the set of positive integer, such that $a-b$ divides $f(a)-f(b)$ for all distinct positive integers $a$, $b$. Prove that there exist infinitely many primes $p$ such that $p$ divides $f(c)$ for some positive integer $c$.\n\nProposed by Juhan Aru, Estonia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3587&length=1",
-      "archiveRow": 3587,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355797.json"
+      "text": "Let $f$ be a non-constant function from the set of positive integers into the set of positive integers, such that $a-b$ divides $f(a)-f(b)$ for all distinct positive integers $a,b$. Prove that there exist infinitely many primes $p$ such that $p$ divides $f(c)$ for some positive integer $c$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "N3",
+      "sourceFormat": "pdf",
+      "sourcePage": 12,
+      "sourceSection": "N3",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:N4": {
-      "text": "Find all positive integers $n$ such that there exists a sequence of positive integers $a_1$, $a_2$, $\\ldots$, $a_n$ satisfying:\\[a_{k+1}=\\frac{a_k^2+1}{a_{k-1}+1}-1\\]for every $k$ with $2\\leq k\\leq n-1$.\n\nProposed by North Korea",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3588&length=1",
-      "archiveRow": 3588,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355798.json"
+      "text": "Find all positive integers $n$ such that there exists a sequence of positive integers $a_1,a_2,\\ldots,a_n$ satisfying \\[a_{k+1}=\\frac{a_k^2+1}{a_{k-1}+1}-1\\] for every $k$ with $2\\leq k\\leq n-1$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "N4",
+      "sourceFormat": "pdf",
+      "sourcePage": 12,
+      "sourceSection": "N4",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:N5": {
-      "text": "Let $P(x)$ be a non-constant polynomial with integer coefficients. Prove that there is no function $T$ from the set of integers into the set of integers such that the number of integers $x$ with $T^n(x)=x$ is equal to $P(n)$ for every $n\\geq 1$, where $T^n$ denotes the $n$-fold application of $T$.\n\nProposed by Jozsef Pelikan, Hungary",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3589&length=1",
-      "archiveRow": 3589,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355799.json"
+      "text": "Let $P(x)$ be a non-constant polynomial with integer coefficients. Prove that there is no function $T$ from the set of integers into the set of integers such that the number of integers $x$ with $T^n(x)=x$ is equal to $P(n)$ for every $n\\geq 1$, where $T^n$ denotes the $n$-fold application of $T$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "N5",
+      "sourceFormat": "pdf",
+      "sourcePage": 12,
+      "sourceSection": "N5",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:N6": {
-      "text": "Let $k$ be a positive integer. Show that if there exists a sequence $a_0,a_1,\\ldots$ of integers satisfying the condition\\[a_n=\\frac{a_{n-1}+n^k}{n}\\text{ for all } n\\geq 1,\\]then $k-2$ is divisible by $3$.\n\nProposed by Okan Tekman, Turkey",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3590&length=1",
-      "archiveRow": 3590,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355800.json"
+      "text": "Let $k$ be a positive integer. Show that if there exists a sequence $a_0,a_1,\\ldots$ of integers satisfying the condition \\[a_n=\\frac{a_{n-1}+n^k}{n}\\qquad\\text{for all }n\\geq 1,\\] then $k-2$ is divisible by $3$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "N6",
+      "sourceFormat": "pdf",
+      "sourcePage": 13,
+      "sourceSection": "N6",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2009:N7": {
-      "text": "Let $a$ and $b$ be distinct integers greater than $1$. Prove that there exists a positive integer $n$ such that $(a^n-1)(b^n-1)$ is not a perfect square.\n\nProposed by Mongolia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=3591&length=1",
-      "archiveRow": 3591,
-      "archivePath": "Contest Collections/AoPS Yearly Contest Collections/2009 Contests/2009 IMO Shortlist/355801.json"
+      "text": "Let $a$ and $b$ be distinct integers greater than $1$. Prove that there exists a positive integer $n$ such that $(a^n-1)(b^n-1)$ is not a perfect square.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "N7",
+      "sourceFormat": "pdf",
+      "sourcePage": 13,
+      "sourceSection": "N7",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726",
+      "verified": "2026-11-30"
     },
     "isl:2010:A1": {
       "text": "Find all function $f:\\mathbb{R}\\rightarrow\\mathbb{R}$ such that for all $x,y\\in\\mathbb{R}$ the following equality holds\\[\nf(\\left\\lfloor x\\right\\rfloor y)=f(x)\\left\\lfloor f(y)\\right\\rfloor \\]where $\\left\\lfloor a\\right\\rfloor $ is greatest integer not greater than $a.$\n\nProposed by Pierre Bornsztein, France",

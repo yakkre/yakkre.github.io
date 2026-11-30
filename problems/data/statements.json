@@ -1507,11 +1507,16 @@
       "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219650.json"
     },
     "isl:1996:A6": {
-      "text": "Let $ n$ be an even positive integer. Prove that there exists a positive inter $ k$ such that\n\n\\[ k \\equal{} f(x) \\cdot (x\\plus{}1)^n \\plus{} g(x) \\cdot (x^n \\plus{} 1)\\]\n\nfor some polynomials $ f(x), g(x)$ having integer coefficients. If $ k_0$ denotes the least such $ k,$ determine $ k_0$ as a function of $ n,$ i.e. show that $ k_0 \\equal{} 2^q$ where $ q$ is the odd integer determined by $ n \\equal{} q \\cdot 2^r, r \\in \\mathbb{N}.$\n\nNote: This is variant A6' of the three variants given for this problem.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25302&length=1",
-      "archiveRow": 25302,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1996 IMO Shortlist/219653.json"
+      "text": "Let $n$ be an even positive integer. Prove that there exists a positive integer $k$ such that\n$$k=f(x)(x+1)^n+g(x)(x^n+1)$$\nfor some polynomials $f(x),g(x)$ having integer coefficients. If $k_0$ denotes the least such $k$, determine $k_0$ as a function of $n$.",
+      "kind": "reference",
+      "sourceUrl": "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/imo-compendium.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "A6",
+      "sourcePage": 296,
+      "sourceSha256": "c69aa00c85ffc60d815081d1eb6ca65b8e27ed26700c0c8741a04e40755d42d1",
+      "verified": "2026-11-30",
+      "transcription": "Exact printed wording; replaces an AoPS-archive copy that stated the answer and a variant note.",
+      "sourceLabel": "The IMO Compendium: 1996 shortlist reproduction; not a direct organizer booklet"
     },
     "isl:1996:A7": {
       "text": "Let $ f$ be a function from the set of real numbers $ \\mathbb{R}$ into itself such for all $ x \\in \\mathbb{R},$ we have $ |f(x)| \\leq 1$ and\n\n\\[ f \\left( x \\plus{} \\frac{13}{42} \\right) \\plus{} f(x) \\equal{} f \\left( x \\plus{} \\frac{1}{6} \\right) \\plus{} f \\left( x \\plus{} \\frac{1}{7} \\right).\\]\n\nProve that $ f$ is a periodic function (that is, there exists a non-zero real number $ c$ such $ f(x\\plus{}c) \\equal{} f(x)$ for all $ x \\in \\mathbb{R}$).",
@@ -3130,11 +3135,16 @@
       "archivePath": "Contest Collections/International Contests/IMO Shortlist/2003 IMO Shortlist/17636.json"
     },
     "isl:2003:A6": {
-      "text": "Let $n$ be a positive integer and let $(x_1,\\ldots,x_n)$, $(y_1,\\ldots,y_n)$ be two sequences of positive real numbers. Suppose $(z_2,\\ldots,z_{2n})$ is a sequence of positive real numbers such that $z_{i+j}^2 \\geq x_iy_j$ for all $1\\le i,j \\leq n$.\n\nLet $M=\\max\\{z_2,\\ldots,z_{2n}\\}$. Prove that\\[\n\\left( \\frac{M+z_2+\\dots+z_{2n}}{2n} \\right)^2\n\\ge\n\\left( \\frac{x_1+\\dots+x_n}{n} \\right)\n\\left( \\frac{y_1+\\dots+y_n}{n} \\right). \\]\n\n<details><summary>comment</summary>Edited by Orl.</details>\n\nProposed by Reid Barton, USA",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25463&length=1",
-      "archiveRow": 25463,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2003 IMO Shortlist/6062.json"
+      "text": "Let $n$ be a positive integer and let $(x_1,\\ldots,x_n)$, $(y_1,\\ldots,y_n)$ be two sequences of positive real numbers. Suppose $(z_2,\\ldots,z_{2n})$ is a sequence of positive real numbers such that\n$$z_{i+j}^2\\geq x_iy_j\\qquad\\text{for all }1\\leq i,j\\leq n.$$\nLet $M=\\max\\{z_2,\\ldots,z_{2n}\\}$. Prove that\n$$\\left(\\frac{M+z_2+\\cdots+z_{2n}}{2n}\\right)^2\\geq\\left(\\frac{x_1+\\cdots+x_n}{n}\\right)\\left(\\frac{y_1+\\cdots+y_n}{n}\\right).$$",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl03.pdf",
+      "sourceYear": 2003,
+      "sourceSha256": "7f689297dc14343bcb5e0b6544ea6b965e169424e75a9684cf1952b64c6cabd2",
+      "verified": "2026-11-30",
+      "sourceLabel": "The IMO Compendium: 2003 shortlist reproduction; not a direct organizer booklet",
+      "sourceProblem": "A6",
+      "sourcePage": 7,
+      "transcription": "Exact printed wording; replaces an AoPS-archive copy that carried forum comments."
     },
     "isl:2003:C1": {
       "text": "Let $A$ be a $101$-element subset of the set $S=\\{1,2,\\ldots,1000000\\}$. Prove that there exist numbers $t_1$, $t_2, \\ldots, t_{100}$ in $S$ such that the sets\\[ A_j=\\{x+t_j\\mid x\\in A\\},\\qquad j=1,2,\\ldots,100 \\]are pairwise disjoint.",
@@ -3167,11 +3177,16 @@
       "archivePath": "Contest Collections/International Contests/IMO Shortlist/2003 IMO Shortlist/5758.json"
     },
     "isl:2003:C5": {
-      "text": "Every point with integer coordinates in the plane is the center of a disk with radius $1/1000$.\n\n(1) Prove that there exists an equilateral triangle whose vertices lie in different discs.\n\n(2) Prove that every equilateral triangle with vertices in different discs has side-length greater than $96$.\n\nRadu Gologan, Romania\n<details><summary>Remark</summary>The \"> 96\" in (b) can be strengthened to \"> 124\". By the way, part (a) of this problem is the place where I used [the well-known \"Dedekind\" theorem](http://mathlinks.ro/viewtopic.php?t=5537).</details>",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25460&length=1",
-      "archiveRow": 25460,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2003 IMO Shortlist/5788.json"
+      "text": "Every point with integer coordinates in the plane is the centre of a disc with radius $1/1000$.\n\n(1) Prove that there exists an equilateral triangle whose vertices lie in different discs.\n\n(2) Prove that every equilateral triangle with vertices in different discs has side-length greater than $96$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl03.pdf",
+      "sourceYear": 2003,
+      "sourceSha256": "7f689297dc14343bcb5e0b6544ea6b965e169424e75a9684cf1952b64c6cabd2",
+      "verified": "2026-11-30",
+      "sourceLabel": "The IMO Compendium: 2003 shortlist reproduction; not a direct organizer booklet",
+      "sourceProblem": "C5",
+      "sourcePage": 8,
+      "transcription": "Exact printed wording; replaces an AoPS-archive copy that carried forum comments."
     },
     "isl:2003:C6": {
       "text": "Let $f(k)$ be the number of integers $n$ satisfying the following conditions:\n\n(i) $0\\leq n < 10^k$ so $n$ has exactly $k$ digits (in decimal notation), with leading zeroes allowed;\n\n(ii) the digits of $n$ can be permuted in such a way that they yield an integer divisible by $11$.\n\nProve that $f(2m) = 10f(2m-1)$ for every positive integer $m$.\n\nProposed by Dirk Laurie, South Africa",
@@ -3304,11 +3319,16 @@
       "retrieved": "2026-10-22T17:29:07.058Z"
     },
     "isl:2003:N7": {
-      "text": "The sequence $a_0$, $a_1$, $a_2,$ $\\ldots$ is defined as follows:\\[a_0=2, \\qquad a_{k+1}=2a_k^2-1 \\quad\\text{for }k \\geq 0.\\]Prove that if an odd prime $p$ divides $a_n$, then $2^{n+3}$ divides $p^2-1$.\n\n<details><summary>comment</summary>Hi guys ,\n\nHere is a nice problem:\n\nLet be given a sequence $a_n$ such that $a_0=2$ and $a_{n+1}=2a_n^2-1$. Show that if $p$ is an odd prime such that $p|a_n$ then we have $p^2\\equiv 1\\pmod{2^{n+3}}$ Here are some futher question proposed by me :Prove or disprove that :\n1) $gcd(n,a_n)=1$ 2) for every odd prime number $p$ we have $a_m\\equiv \\pm 1\\pmod{p}$ where $m=\\frac{p^2-1}{2^k}$ where $k=1$ or $2$ Thanks kiu si u\n\nEdited by Orl.</details>",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25444&length=1",
-      "archiveRow": 25444,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2003 IMO Shortlist/15464.json"
+      "text": "The sequence $a_0$, $a_1$, $a_2$, $\\ldots$ is defined as follows:\n$$a_0=2,\\qquad a_{k+1}=2a_k^2-1\\quad\\text{for }k\\geq 0.$$\nProve that if an odd prime $p$ divides $a_n$, then $2^{n+3}$ divides $p^2-1$.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl03.pdf",
+      "sourceYear": 2003,
+      "sourceSha256": "7f689297dc14343bcb5e0b6544ea6b965e169424e75a9684cf1952b64c6cabd2",
+      "verified": "2026-11-30",
+      "sourceLabel": "The IMO Compendium: 2003 shortlist reproduction; not a direct organizer booklet",
+      "sourceProblem": "N7",
+      "sourcePage": 13,
+      "transcription": "Exact printed wording; replaces an AoPS-archive copy that carried forum comments."
     },
     "isl:2003:N8": {
       "text": "Let $p$ be a prime number and let $A$ be a set of positive integers that satisfies the following conditions:\n\n(i) the set of prime divisors of the elements in $A$ consists of $p-1$ elements;\n\n(ii) for any nonempty subset of $A$, the product of its elements is not a perfect $p$-th power.\n\nWhat is the largest possible number of elements in $A$?",
@@ -3621,11 +3641,16 @@
       "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/100733.json"
     },
     "isl:2005:C2": {
-      "text": "This ISL 2005 problem has not been used in any TST I know. A pity, since it is a nice problem, but in its shortlist formulation, it is absolutely incomprehensible. Here is a mathematical restatement of the problem:\n\nLet $k$ be a nonnegative integer.\n\nA forest consists of rooted (i. e. oriented) trees. Each vertex of the forest is either a leaf or has two successors. A vertex $v$ is called an extended successor of a vertex $u$ if there is a chain of vertices $u_{0}=u$, $u_{1}$, $u_{2}$, ..., $u_{t-1}$, $u_{t}=v$ with $t>0$ such that the vertex $u_{i+1}$ is a successor of the vertex $u_{i}$ for every integer $i$ with $0\\leq i\\leq t-1$. A vertex is called dynastic if it has two successors and each of these successors has at least $k$ extended successors.\n\nProve that if the forest has $n$ vertices, then there are at most $\\frac{n}{k+2}$ dynastic vertices.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25490&length=1",
-      "archiveRow": 25490,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/104152.json"
+      "text": "Let $k$ be a fixed positive integer. A company has a special method to sell sombreros. Each customer can convince two persons to buy a sombrero after he/she buys one; convincing someone already convinced does not count. Each of these new customers can convince two others and so on. If each one of the two customers convinced by someone makes at least $k$ persons buy sombreros (directly or indirectly), then that someone wins a free instructional video. Prove that if $n$ persons bought sombreros, then at most $n/(k+2)$ of them got videos.",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "C2",
+      "sourcePage": 4,
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30",
+      "transcription": "Exact printed wording; replaces an AoPS-archive copy that was a forum user's restatement with commentary.",
+      "sourceLabel": "The IMO Compendium: 2005 shortlist reproduction; not a direct organizer booklet"
     },
     "isl:2005:C3": {
       "text": "Consider a $m\\times n$ rectangular board consisting of $mn$ unit squares. Two of its unit squares are called adjacent if they have a common edge, and a path is a sequence of unit squares in which any two consecutive squares are adjacent. Two parths are called non-intersecting if they don't share any common squares.\n\nEach unit square of the rectangular board can be colored black or white. We speak of a coloring of the board if all its $mn$ unit squares are colored.\n\nLet $N$ be the number of colorings of the board such that there exists at least one black path from the left edge of the board to its right edge. Let $M$ be the number of colorings of the board for which there exist at least two non-intersecting black paths from the left edge of the board to its right edge.\n\nProve that $N^{2}\\geq M\\cdot 2^{mn}$.",
@@ -3635,11 +3660,16 @@
       "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/126193.json"
     },
     "isl:2005:C4": {
-      "text": "Let $n\\geq 3$ be a fixed integer. Each side and each diagonal of a regular $n$-gon is labelled with a number from the set $\\left\\{1;\\;2;\\;...;\\;r\\right\\}$ in a way such that the following two conditions are fulfilled:1. Each number from the set $\\left\\{1;\\;2;\\;...;\\;r\\right\\}$ occurs at least once as a label.2. In each triangle formed by three vertices of the $n$-gon, two of the sides are labelled with the same number, and this number is greater than the label of the third side.(a) Find the maximal $r$ for which such a labelling is possible.(b) Harder version (IMO Shortlist 2005): For this maximal value of $r$, how many such labellings are there?\n\n<details><summary>Easier version (5th German TST 2006) - contains answer to the harder version</summary>Easier version (5th German TST 2006): Show that, for this maximal value of $r$, there are exactly $\\frac{n!\\left(n-1\\right)!}{2^{n-1}}$ possible labellings.</details>\n\nProposed by Federico Ardila, Colombia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25492&length=1",
-      "archiveRow": 25492,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/126200.json"
+      "text": "Let $n\\geq 3$ be a given positive integer. We wish to label each side and each diagonal of a regular $n$-gon $P_1\\ldots P_n$ with a positive integer less than or equal to $r$ so that:\n\n(i) every integer between $1$ and $r$ occurs as a label;\n\n(ii) in each triangle $P_iP_jP_k$ two of the labels are equal and greater than the third.\n\nGiven these conditions:\n\n(a) Determine the largest positive integer $r$ for which this can be done.\n\n(b) For that value of $r$, how many such labellings are there?",
+      "kind": "reference",
+      "sourceUrl": "https://www.imomath.com/imocomp/sl05_0707.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "C4",
+      "sourcePage": 5,
+      "sourceSha256": "557594c74add1e9480fe8f4b4edbc66fba010554b2a4285e65f9028cbcc84442",
+      "verified": "2026-11-30",
+      "transcription": "Exact printed wording; replaces an AoPS-archive copy with run-together parts and a spoiler box giving the answer.",
+      "sourceLabel": "The IMO Compendium: 2005 shortlist reproduction; not a direct organizer booklet"
     },
     "isl:2005:C5": {
       "text": "There are $ n$ markers, each with one side white and the other side black. In the beginning, these $ n$ markers are aligned in a row so that their white sides are all up. In each step, if possible, we choose a marker whose white side is up (but not one of the outermost markers), remove it, and reverse the closest marker to the left of it and also reverse the closest marker to the right of it. Prove that, by a finite sequence of such steps, one can achieve a state with only two markers remaining if and only if $ n \\minus{} 1$ is not divisible by $ 3$.\n\nProposed by Dusan Dukic, Serbia",
@@ -4013,11 +4043,15 @@
       "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/155715.json"
     },
     "isl:2006:N3": {
-      "text": "We define a sequence $ \\left(a_{1},a_{2},a_{3},\\ldots \\right)$ by\n\\[ a_{n} \\equal{} \\frac {1}{n}\\left(\\left\\lfloor\\frac {n}{1}\\right\\rfloor \\plus{} \\left\\lfloor\\frac {n}{2}\\right\\rfloor \\plus{} \\cdots \\plus{} \\left\\lfloor\\frac {n}{n}\\right\\rfloor\\right),\n\\]where $\\lfloor x\\rfloor$ denotes the integer part of $x$.a) Prove that $a_{n+1}>a_n$ infinitely often.b) Prove that $a_{n+1}<a_n$ infinitely often.\n\nProposed by Johan Meyer, South Africa",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25509&length=1",
-      "archiveRow": 25509,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/130811.json"
+      "text": "The sequence $f(1),f(2),f(3),\\ldots$ is defined by\n$$f(n)=\\frac{1}{n}\\left(\\left\\lfloor\\frac{n}{1}\\right\\rfloor+\\left\\lfloor\\frac{n}{2}\\right\\rfloor+\\cdots+\\left\\lfloor\\frac{n}{n}\\right\\rfloor\\right),$$\nwhere $\\lfloor x\\rfloor$ denotes the integer part of $x$.\n\n(a) Prove that $f(n+1)>f(n)$ infinitely often.\n\n(b) Prove that $f(n+1)<f(n)$ infinitely often.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "N3",
+      "sourcePage": 58,
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30",
+      "transcription": "Exact printed wording; replaces an AoPS-archive copy that renamed f to a and ran the parts together."
     },
     "isl:2006:N4": {
       "text": "Let $P(x)$ be a polynomial of degree $n > 1$ with integer coefficients and let $k$ be a positive integer. Consider the polynomial $Q(x) = P(P(\\ldots P(P(x)) \\ldots ))$, where $P$ occurs $k$ times. Prove that there are at most $n$ integers $t$ such that $Q(t) = t$.",

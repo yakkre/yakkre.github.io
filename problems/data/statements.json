@@ -7780,25 +7780,43 @@
       "retrieved": "2026-10-17T22:46:56.044Z"
     },
     "isl:2021:A1": {
-      "text": "Let $n$ be a positive integer. Given is a subset $A$ of $\\{0,1,...,5^n\\}$ with $4n+2$ elements. Prove that there exist three elements $a<b<c$ from $A$ such that $c+2a>3b$.\n\nProposed by Dominik Burek and Tomasz Ciesla, Poland",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25617&length=1",
-      "archiveRow": 25617,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2021 IMO Shortlist/2882570.json"
+      "text": "Let $n$ be an integer, and let $A$ be a subset of $\\{0,1,2,3,\\ldots,5^n\\}$ consisting of $4n+2$ numbers. Prove that there exist $a,b,c\\in A$ such that $a<b<c$ and $c+2a>3b$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2021/IMO2021SL.pdf",
+      "sourceYear": 2021,
+      "sourceProblem": "A1",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "Algebra A1",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "c02d9f0d68fd38fb3b3136b19004d09fb8ee421a0f4da0c325e28b42a086ff45",
+      "verified": "2026-11-30"
     },
     "isl:2021:A2": {
-      "text": "Which positive integers $n$ make the equation\\[\\sum_{i=1}^n \\sum_{j=1}^n \\left\\lfloor \\frac{ij}{n+1} \\right\\rfloor=\\frac{n^2(n-1)}{4}\\]true?",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25616&length=1",
-      "archiveRow": 25616,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2021 IMO Shortlist/2882567.json"
+      "text": "For every integer $n\\geq 1$ consider the $n\\times n$ table with entry $\\left\\lfloor\\frac{ij}{n+1}\\right\\rfloor$ at the intersection of row $i$ and column $j$, for every $i=1,\\ldots,n$ and $j=1,\\ldots,n$. Determine all integers $n\\geq 1$ for which the sum of the $n^2$ entries in the table is equal to $\\frac14 n^2(n-1)$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2021/IMO2021SL.pdf",
+      "sourceYear": 2021,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "Algebra A2",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "c02d9f0d68fd38fb3b3136b19004d09fb8ee421a0f4da0c325e28b42a086ff45",
+      "verified": "2026-11-30"
     },
     "isl:2021:A3": {
-      "text": "For each integer $n\\ge 1,$ compute the smallest possible value of\\[\\sum_{k=1}^{n}\\left\\lfloor\\frac{a_k}{k}\\right\\rfloor\\]over all permutations $(a_1,\\dots,a_n)$ of $\\{1,\\dots,n\\}.$ Proposed by Shahjalal Shohag, Bangladesh",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25604&length=1",
-      "archiveRow": 25604,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2021 IMO Shortlist/2882539.json"
+      "text": "Given a positive integer $n$, find the smallest value of $\\left\\lfloor\\frac{a_1}{1}\\right\\rfloor+\\left\\lfloor\\frac{a_2}{2}\\right\\rfloor+\\cdots+\\left\\lfloor\\frac{a_n}{n}\\right\\rfloor$ over all permutations $(a_1,a_2,\\ldots,a_n)$ of $(1,2,\\ldots,n)$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2021/IMO2021SL.pdf",
+      "sourceYear": 2021,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 5,
+      "sourceSection": "Algebra A3",
+      "sourceLabel": "Official IMO Shortlist booklet; statement only collected",
+      "sourceSha256": "c02d9f0d68fd38fb3b3136b19004d09fb8ee421a0f4da0c325e28b42a086ff45",
+      "verified": "2026-11-30"
     },
     "isl:2021:A4": {
       "text": "Show that the inequality\\[\\sum_{i=1}^n \\sum_{j=1}^n \\sqrt{|x_i-x_j|}\\leqslant \\sum_{i=1}^n \\sum_{j=1}^n \\sqrt{|x_i+x_j|}\\]holds for all real numbers $x_1,\\ldots x_n.$",

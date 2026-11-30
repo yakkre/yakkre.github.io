@@ -94,12 +94,22 @@ export async function statementElement(key) {
   return body;
 }
 // Text is shown with white-space: pre-wrap, so the line break before and after a $$…$$ / \[…\] display would
-// add a blank line on top of the display's own margin. Drop one line break on each side of every display.
+// add a blank line on top of the display's own margin. Drop one line break on each side of every display, and the
+// indentation of an indented display line (left alone, spaces between two displays render as a blank line).
+// Displays with nothing between them (one $$…$$ per line) are stacked like the rows of an align, not a margin apart.
 export function tightenDisplayMath(el) {
-  for (const m of el.querySelectorAll('mjx-container[display="true"]')) {
+  const displays = [...el.querySelectorAll('mjx-container[display="true"]')];
+  for (const m of displays) {
     const prev = m.previousSibling, next = m.nextSibling;
-    if (prev?.nodeType === 3) prev.data = prev.data.replace(/[ \t]*\n$/, '');
-    if (next?.nodeType === 3) next.data = next.data.replace(/^[ \t]*\n/, '');
+    if (prev?.nodeType === 3) prev.data = prev.data.replace(/[ \t]*\n?[ \t]*$/, '');
+    if (next?.nodeType === 3) next.data = next.data.replace(/^[ \t]*\n?/, '');
+  }
+  for (const m of displays) {
+    let prev = m.previousSibling;
+    while (prev?.nodeType === 3 && !prev.data) prev = prev.previousSibling;
+    const stacked = prev?.matches?.('mjx-container[display="true"]') ?? false;
+    m.classList.toggle('display-stacked', stacked);
+    prev?.classList?.toggle('display-continues', stacked);
   }
 }
 // Typeset LaTeX inside an element (used for reader notes). Rejects if MathJax can't load.

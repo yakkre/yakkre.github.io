@@ -79,6 +79,8 @@ tbody tr:hover{background:var(--soft)}
 .statement-text img{display:block;max-width:100%;height:auto;margin:12px 0}
 .statement-text img.figure{margin:12px auto;border-radius:4px}
 .statement-text mjx-container[display=true]{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:4px 0}
+.statement-text mjx-container[display=true].display-continues{margin-bottom:0}
+.statement-text mjx-container[display=true].display-stacked{margin-top:0}
 .statement-source{font-size:12px;color:var(--muted);margin:10px 0}
 .research{font-size:12px;color:var(--muted);padding:4px 0}
 .research p{margin:0 0 4px;white-space:pre-wrap;overflow-wrap:anywhere}

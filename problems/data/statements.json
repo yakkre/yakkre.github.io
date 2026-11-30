@@ -2917,7 +2917,7 @@
       "retrieved": "2026-10-22T17:31:42.966Z"
     },
     "isl:2002:A5": {
-      "text": "Let $n$ be a positive integer that is not a perfect cube. Define real numbers $a,b,c$ by \\[a=\\sqrt[3]{n},\\qquad b=\\frac1{a-[a]},\\qquad c=\\frac1{b-[b]},\\] where $[x]$ denotes the integer part of $x$. Prove that there are infinitely many such integers $n$ with the property that there exist integers $r,s,t$, not all zero, such that $ra+sb+tc=0$.",
+      "text": "Let $n$ be a positive integer that is not a perfect cube. Define real numbers $a,b,c$ by \\[a=\\sqrt[3]{n},\\qquad b=\\frac1{a-\\left[ a\\right]},\\qquad c=\\frac1{b-\\left[ b\\right]},\\] where $\\left[ x\\right]$ denotes the integer part of $x$. Prove that there are infinitely many such integers $n$ with the property that there exist integers $r,s,t$, not all zero, such that $ra+sb+tc=0$.",
       "kind": "reference",
       "sourceUrl": "https://www.imomath.com/imocomp/sl02.pdf",
       "sourceYear": 2002,

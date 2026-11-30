@@ -3832,39 +3832,69 @@
       "archivePath": "Contest Collections/International Contests/IMO Shortlist/2005 IMO Shortlist/139508.json"
     },
     "isl:2006:A1": {
-      "text": "A sequence of real numbers $ a_{0},\\ a_{1},\\ a_{2},\\dots$ is defined by the formula\n\\[ a_{i \\plus{} 1} \\equal{} \\left\\lfloor a_{i}\\right\\rfloor\\cdot \\left\\langle a_{i}\\right\\rangle\\qquad\\text{for}\\quad i\\geq 0;\n\\]here $a_0$ is an arbitrary real number, $\\lfloor a_i\\rfloor$ denotes the greatest integer not exceeding $a_i$, and $\\left\\langle a_i\\right\\rangle=a_i-\\lfloor a_i\\rfloor$. Prove that $a_i=a_{i+2}$ for $i$ sufficiently large.\n\nProposed by Harmel Nestra, Estionia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25512&length=1",
-      "archiveRow": 25512,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/130814.json"
+      "text": "A sequence of real numbers $a_0,a_1,a_2,\\ldots$ is defined by the formula \\[a_{i+1}=\\lfloor a_i\\rfloor\\cdot\\langle a_i\\rangle\\qquad\\text{for }i\\geq0;\\] here $a_0$ is an arbitrary real number, $\\lfloor a_i\\rfloor$ denotes the greatest integer not exceeding $a_i$, and $\\langle a_i\\rangle=a_i-\\lfloor a_i\\rfloor$. Prove that $a_i=a_{i+2}$ for $i$ sufficiently large.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "A1",
+      "sourceFormat": "pdf",
+      "sourcePage": 8,
+      "sourceSection": "A1",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:A2": {
-      "text": "The sequence of real numbers $a_0,a_1,a_2,\\ldots$ is defined recursively by\\[a_0=-1,\\qquad\\sum_{k=0}^n\\dfrac{a_{n-k}}{k+1}=0\\quad\\text{for}\\quad n\\geq 1.\\]Show that $ a_{n} > 0$ for all $ n\\geq 1$.\n\nProposed by Mariusz Skalba, Poland",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25514&length=1",
-      "archiveRow": 25514,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/145078.json"
+      "text": "The sequence of real numbers $a_0,a_1,a_2,\\ldots$ is defined recursively by \\[a_0=-1,\\qquad\\sum_{k=0}^{n}\\frac{a_{n-k}}{k+1}=0\\quad\\text{for }n\\geq1.\\] Show that $a_n>0$ for $n\\geq1$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 10,
+      "sourceSection": "A2",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:A3": {
-      "text": "The sequence $c_{0}, c_{1}, . . . , c_{n}, . . .$ is defined by $c_{0}= 1, c_{1}= 0$, and $c_{n+2}= c_{n+1}+c_{n}$ for $n \\geq 0$. Consider the set $S$ of ordered pairs $(x, y)$ for which there is a finite set $J$ of positive integers such that $x=\\textstyle\\sum_{j \\in J}{c_{j}}$, $y=\\textstyle\\sum_{j \\in J}{c_{j-1}}$. Prove that there exist real numbers $\\alpha$, $\\beta$, and $M$ with the following property: An ordered pair of nonnegative integers $(x, y)$ satisfies the inequality\\[m < \\alpha x+\\beta y < M\\]if and only if $(x, y) \\in S$.\n\nRemark: A sum over the elements of the empty set is assumed to be $0$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25517&length=1",
-      "archiveRow": 25517,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/155689.json"
+      "text": "The sequence $c_0,c_1,\\ldots,c_n,\\ldots$ is defined by $c_0=1$, $c_1=0$ and $c_{n+2}=c_{n+1}+c_n$ for $n\\geq0$. Consider the set $S$ of ordered pairs $(x,y)$ for which there is a finite set $J$ of positive integers such that $x=\\sum_{j\\in J}c_j$, $y=\\sum_{j\\in J}c_{j-1}$. Prove that there exist real numbers $\\alpha,\\beta$ and $m,M$ with the following property: An ordered pair of nonnegative integers $(x,y)$ satisfies the inequality \\[m<\\alpha x+\\beta y<M\\] if and only if $(x,y)\\in S$.\n\nN. B. A sum over the elements of the empty set is assumed to be $0$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 11,
+      "sourceSection": "A3",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:A4": {
-      "text": "Prove the inequality:\n\\[\\sum_{i < j}{\\frac {a_{i}a_{j}}{a_{i} \\plus{} a_{j}}}\\leq \\frac {n}{2(a_{1} \\plus{} a_{2} \\plus{}\\cdots \\plus{} a_{n})}\\cdot \\sum_{i < j}{a_{i}a_{j}}\\]\nfor positive reals $ a_{1},a_{2},\\ldots,a_{n}$.\n\nProposed by Dusan Dukic, Serbia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25518&length=1",
-      "archiveRow": 25518,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/155691.json"
+      "text": "Prove the inequality \\[\\sum_{i<j}\\frac{a_i a_j}{a_i+a_j}\\leq\\frac{n}{2(a_1+a_2+\\cdots+a_n)}\\sum_{i<j}a_i a_j\\] for positive real numbers $a_1,a_2,\\ldots,a_n$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "A4",
+      "sourceFormat": "pdf",
+      "sourcePage": 14,
+      "sourceSection": "A4",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:A5": {
-      "text": "If $a,b,c$ are the sides of a triangle, prove that\n\\[\\frac{\\sqrt{b+c-a}}{\\sqrt{b}+\\sqrt{c}-\\sqrt{a}}+\\frac{\\sqrt{c+a-b}}{\\sqrt{c}+\\sqrt{a}-\\sqrt{b}}+\\frac{\\sqrt{a+b-c}}{\\sqrt{a}+\\sqrt{b}-\\sqrt{c}}\\leq 3 \\]\n\nProposed by Hojoo Lee, Korea",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25510&length=1",
-      "archiveRow": 25510,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/130812.json"
+      "text": "Let $a,b,c$ be the sides of a triangle. Prove that \\[\\frac{\\sqrt{b+c-a}}{\\sqrt b+\\sqrt c-\\sqrt a}+\\frac{\\sqrt{c+a-b}}{\\sqrt c+\\sqrt a-\\sqrt b}+\\frac{\\sqrt{a+b-c}}{\\sqrt a+\\sqrt b-\\sqrt c}\\leq3.\\]",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "A5",
+      "sourceFormat": "pdf",
+      "sourcePage": 16,
+      "sourceSection": "A5",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:A6": {
       "text": "Determine the least real number $M$ such that the inequality\\[|ab(a^{2}-b^{2})+bc(b^{2}-c^{2})+ca(c^{2}-a^{2})| \\leq M(a^{2}+b^{2}+c^{2})^{2}\\]holds for all real numbers $a$, $b$ and $c$.",
@@ -3876,11 +3906,17 @@
       "retrieved": "2026-10-20T16:07:25.769Z"
     },
     "isl:2006:C1": {
-      "text": "We have $ n \\geq 2$ lamps $ L_{1}, . . . ,L_{n}$ in a row, each of them being either on or off. Every second we simultaneously modify the state of each lamp as follows: if the lamp $ L_{i}$ and its neighbours (only one neighbour for $ i \\equal{} 1$ or $ i \\equal{} n$, two neighbours for other $ i$) are in the same state, then $ L_{i}$ is switched off; – otherwise, $ L_{i}$ is switched on.\nInitially all the lamps are off except the leftmost one which is on.\n\n$ (a)$ Prove that there are infinitely many integers $ n$ for which all the lamps will eventually be off.\n$ (b)$ Prove that there are infinitely many integers $ n$ for which the lamps will never be all off.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25519&length=1",
-      "archiveRow": 25519,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/155692.json"
+      "text": "We have $n\\geq2$ lamps $L_1,\\ldots,L_n$ in a row, each of them being either on or off. Every second we simultaneously modify the state of each lamp as follows:\n\n— if the lamp $L_i$ and its neighbours (only one neighbour for $i=1$ or $i=n$, two neighbours for other $i$) are in the same state, then $L_i$ is switched off;\n\n— otherwise, $L_i$ is switched on.\n\nInitially all the lamps are off except the leftmost one which is on.\n\n(a) Prove that there are infinitely many integers $n$ for which all the lamps will eventually be off.\n\n(b) Prove that there are infinitely many integers $n$ for which the lamps will never be all off.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "C1",
+      "sourceFormat": "pdf",
+      "sourcePage": 20,
+      "sourceSection": "C1",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:C2": {
       "text": "Let $P$ be a regular $2006$-gon. A diagonal is called good if its endpoints divide the boundary of $P$ into two parts, each composed of an odd number of sides of $P$. The sides of $P$ are also called good.\n\nSuppose $P$ has been dissected into triangles by $2003$ diagonals, no two of which have a common point in the interior of $P$. Find the maximum number of isosceles triangles having two good sides that could appear in such a configuration.",
@@ -3892,39 +3928,69 @@
       "retrieved": "2026-10-20T16:07:26.911Z"
     },
     "isl:2006:C3": {
-      "text": "Let $ S$ be a finite set of points in the plane such that no three of them are on a line. For each convex polygon $ P$ whose vertices are in $ S$, let $ a(P)$ be the number of vertices of $ P$, and let $ b(P)$ be the number of points of $ S$ which are outside $ P$. A line segment, a point, and the empty set are considered as convex polygons of $ 2$, $ 1$, and $ 0$ vertices respectively. Prove that for every real number $ x$\\[\\sum_{P}{x^{a(P)}(1 \\minus{} x)^{b(P)}} \\equal{} 1,\\]where the sum is taken over all convex polygons with vertices in $ S$.\n\nAlternative formulation:\n\nLet $ M$ be a finite point set in the plane and no three points are collinear. A subset $ A$ of $ M$ will be called round if its elements is the set of vertices of a convex $ A \\minus{}$ gon $ V(A).$ For each round subset let $ r(A)$ be the number of points from $ M$ which are exterior from the convex $ A \\minus{}$ gon $ V(A).$ Subsets with $ 0,1$ and 2 elements are always round, its corresponding polygons are the empty set, a point or a segment, respectively (for which all other points that are not vertices of the polygon are exterior). For each round subset $ A$ of $ M$ construct the polynomial\n\\[ P_A(x) \\equal{} x^{|A|}(1 \\minus{} x)^{r(A)}.\n\\]\nShow that the sum of polynomials for all round subsets is exactly the polynomial $ P(x) \\equal{} 1.$ Proposed by Federico Ardila, Colombia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25520&length=1",
-      "archiveRow": 25520,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/155694.json"
+      "text": "Let $S$ be a finite set of points in the plane such that no three of them are on a line. For each convex polygon $P$ whose vertices are in $S$, let $a(P)$ be the number of vertices of $P$, and let $b(P)$ be the number of points of $S$ which are outside $P$. Prove that for every real number $x$ \\[\\sum_P x^{a(P)}(1-x)^{b(P)}=1,\\] where the sum is taken over all convex polygons with vertices in $S$.\n\nNB. A line segment, a point and the empty set are considered as convex polygons of $2$, $1$ and $0$ vertices, respectively.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "C3",
+      "sourceFormat": "pdf",
+      "sourcePage": 24,
+      "sourceSection": "C3",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:C4": {
-      "text": "A cake has the form of an $ n$ x $ n$ square composed of $ n^{2}$ unit squares. Strawberries lie on some of the unit squares so that each row or column contains exactly one strawberry; call this arrangement $\\mathcal{A}$.\n\nLet $\\mathcal{B}$ be another such arrangement. Suppose that every grid rectangle with one vertex at the top left corner of the cake contains no fewer strawberries of arrangement $\\mathcal{B}$ than of arrangement $\\mathcal{A}$. Prove that arrangement $\\mathcal{B}$ can be obtained from $ \\mathcal{A}$ by performing a number of switches, defined as follows:\n\nA switch consists in selecting a grid rectangle with only two strawberries, situated at its top right corner and bottom left corner, and moving these two strawberries to the other two corners of that rectangle.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25521&length=1",
-      "archiveRow": 25521,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/155696.json"
+      "text": "A cake has the form of an $n\\times n$ square composed of $n^2$ unit squares. Strawberries lie on some of the unit squares so that each row or column contains exactly one strawberry; call this arrangement $\\mathcal{A}$.\n\nLet $\\mathcal{B}$ be another such arrangement. Suppose that every grid rectangle with one vertex at the top left corner of the cake contains no fewer strawberries of arrangement $\\mathcal{B}$ than of arrangement $\\mathcal{A}$. Prove that arrangement $\\mathcal{B}$ can be obtained from $\\mathcal{A}$ by performing a number of switches, defined as follows:\n\nA switch consists in selecting a grid rectangle with only two strawberries, situated at its top right corner and bottom left corner, and moving these two strawberries to the other two corners of that rectangle.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "C4",
+      "sourceFormat": "pdf",
+      "sourcePage": 26,
+      "sourceSection": "C4",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:C5": {
-      "text": "An $ (n, k) \\minus{}$ tournament is a contest with $ n$ players held in $ k$ rounds such that: $ (i)$ Each player plays in each round, and every two players meet at most once. $ (ii)$ If player $ A$ meets player $ B$ in round $ i$, player $ C$ meets player $ D$ in round $ i$, and player $ A$ meets player $ C$ in round $ j$, then player $ B$ meets player $ D$ in round $ j$.\n\nDetermine all pairs $ (n, k)$ for which there exists an $ (n, k) \\minus{}$ tournament.\n\nProposed by Carlos di Fiore, Argentina",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25522&length=1",
-      "archiveRow": 25522,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/155699.json"
+      "text": "An $(n,k)$-tournament is a contest with $n$ players held in $k$ rounds such that:\n\n(i) Each player plays in each round, and every two players meet at most once.\n\n(ii) If player $A$ meets player $B$ in round $i$, player $C$ meets player $D$ in round $i$, and player $A$ meets player $C$ in round $j$, then player $B$ meets player $D$ in round $j$.\n\nDetermine all pairs $(n,k)$ for which there exists an $(n,k)$-tournament.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "C5",
+      "sourceFormat": "pdf",
+      "sourcePage": 28,
+      "sourceSection": "C5",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:C6": {
-      "text": "A holey triangle is an upward equilateral triangle of side length $n$ with $n$ upward unit triangular holes cut out. A diamond is a $60^\\circ-120^\\circ$ unit rhombus.\nProve that a holey triangle $T$ can be tiled with diamonds if and only if the following condition holds: Every upward equilateral triangle of side length $k$ in $T$ contains at most $k$ holes, for $1\\leq k\\leq n$.\n\nProposed by Federico Ardila, Colombia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25523&length=1",
-      "archiveRow": 25523,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/155700.json"
+      "text": "A holey triangle is an upward equilateral triangle of side length $n$ with $n$ upward unit triangular holes cut out. A diamond is a $60^\\circ-120^\\circ$ unit rhombus. Prove that a holey triangle $T$ can be tiled with diamonds if and only if the following condition holds: Every upward equilateral triangle of side length $k$ in $T$ contains at most $k$ holes, for $1\\leq k\\leq n$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "C6",
+      "sourceFormat": "pdf",
+      "sourcePage": 30,
+      "sourceSection": "C6",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:C7": {
-      "text": "Consider a convex polyhedron without parallel edges and without an edge parallel to any face other than the two faces adjacent to it. Call a pair of points of the polyhedron antipodal if there exist two parallel planes passing through these points and such that the polyhedron is contained between these planes. Let $A$ be the number of antipodal pairs of vertices, and let $B$ be the number of antipodal pairs of midpoint edges. Determine the difference $A-B$ in terms of the numbers of vertices, edges, and faces.\n\nProposed by Kei Irei, Japan",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25524&length=1",
-      "archiveRow": 25524,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/155703.json"
+      "text": "Consider a convex polyhedron without parallel edges and without an edge parallel to any face other than the two faces adjacent to it.\n\nCall a pair of points of the polyhedron antipodal if there exist two parallel planes passing through these points and such that the polyhedron is contained between these planes.\n\nLet $A$ be the number of antipodal pairs of vertices, and let $B$ be the number of antipodal pairs of midpoints of edges. Determine the difference $A-B$ in terms of the numbers of vertices, edges and faces.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "C7",
+      "sourceFormat": "pdf",
+      "sourcePage": 32,
+      "sourceSection": "C7",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:G1": {
       "text": "Let $I$ be the incenter of triangle $ABC$. An interior point $P$ satisfies\n$$\\angle PBA+\\angle PCA=\\angle PBC+\\angle PCB.$$\nProve that $AP\\geq AI$, with equality exactly when $P=I$.",
@@ -4036,11 +4102,17 @@
       "retrieved": "2026-10-20T16:07:56.183Z"
     },
     "isl:2006:N2": {
-      "text": "For $ x \\in (0, 1)$ let $ y \\in (0, 1)$ be the number whose $ n$-th digit after the decimal point is the $ 2^{n}$-th digit after the decimal point of $ x$. Show that if $ x$ is rational then so is $ y$.\n\nProposed by J.P. Grossman, Canada",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25531&length=1",
-      "archiveRow": 25531,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/155715.json"
+      "text": "For $x\\in(0,1)$ let $y\\in(0,1)$ be the number whose $n$th digit after the decimal point is the $(2^n)$th digit after the decimal point of $x$. Show that if $x$ is rational then so is $y$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "N2",
+      "sourceFormat": "pdf",
+      "sourcePage": 57,
+      "sourceSection": "N2",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:N3": {
       "text": "The sequence $f(1),f(2),f(3),\\ldots$ is defined by\n$$f(n)=\\frac{1}{n}\\left(\\left\\lfloor\\frac{n}{1}\\right\\rfloor+\\left\\lfloor\\frac{n}{2}\\right\\rfloor+\\cdots+\\left\\lfloor\\frac{n}{n}\\right\\rfloor\\right),$$\nwhere $\\lfloor x\\rfloor$ denotes the integer part of $x$.\n\n(a) Prove that $f(n+1)>f(n)$ infinitely often.\n\n(b) Prove that $f(n+1)<f(n)$ infinitely often.",
@@ -4063,25 +4135,43 @@
       "retrieved": "2026-10-20T16:07:57.099Z"
     },
     "isl:2006:N5": {
-      "text": "Find all integer solutions of the equation\\[\\frac {x^{7} \\minus{} 1}{x \\minus{} 1} \\equal{} y^{5} \\minus{} 1.\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25513&length=1",
-      "archiveRow": 25513,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/138053.json"
+      "text": "Find all integer solutions of the equation \\[\\frac{x^7-1}{x-1}=y^5-1.\\]",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "N5",
+      "sourceFormat": "pdf",
+      "sourcePage": 60,
+      "sourceSection": "N5",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:N6": {
-      "text": "Let $ a > b > 1$ be relatively prime positive integers. Define the weight of an integer $ c$, denoted by $ w(c)$ to be the minimal possible value of $ |x| \\plus{} |y|$ taken over all pairs of integers $ x$ and $ y$ such that\\[ax \\plus{} by \\equal{} c.\\]An integer $ c$ is called a local champion if $ w(c) \\geq w(c \\pm a)$ and $ w(c) \\geq w(c \\pm b)$.\n\nFind all local champions and determine their number.\n\nProposed by Zoran Sunic, USA",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25532&length=1",
-      "archiveRow": 25532,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/155721.json"
+      "text": "Let $a>b>1$ be relatively prime positive integers. Define the weight of an integer $c$, denoted by $w(c)$, to be the minimal possible value of $|x|+|y|$ taken over all pairs of integers $x$ and $y$ such that \\[ax+by=c.\\]\n\nAn integer $c$ is called a local champion if $w(c)\\geq w(c\\pm a)$ and $w(c)\\geq w(c\\pm b)$.\n\nFind all local champions and determine their number.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "N6",
+      "sourceFormat": "pdf",
+      "sourcePage": 61,
+      "sourceSection": "N6",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2006:N7": {
-      "text": "For all positive integers $n$, show that there exists a positive integer $m$ such that $n$ divides $2^{m} + m$.\n\nProposed by Juhan Aru, Estonia",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25516&length=1",
-      "archiveRow": 25516,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/2006 IMO Shortlist/154177.json"
+      "text": "Prove that, for every positive integer $n$, there exists an integer $m$ such that $2^m+m$ is divisible by $n$.",
+      "kind": "official",
+      "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2006/IMO2006SL.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "N7",
+      "sourceFormat": "pdf",
+      "sourcePage": 64,
+      "sourceSection": "N7",
+      "sourceLabel": "Official IMO Shortlist booklet",
+      "sourceSha256": "df9f97f299b7ae8ad3cf0614a50804c3f4709c9c78215bd5bc1618e7a5e447fe",
+      "verified": "2026-11-30"
     },
     "isl:2007:A1": {
       "text": "Real numbers $ a_{1}$, $ a_{2}$, $ \\ldots$, $ a_{n}$ are given. For each $ i$, $ (1 \\leq i \\leq n )$, define\n\n\\[ d_{i} = \\max \\{ a_{j}\\mid 1 \\leq j \\leq i \\} - \\min \\{ a_{j}\\mid i \\leq j \\leq n \\}\n\\]\n\nand let $ d = \\max \\{d_{i}\\mid 1 \\leq i \\leq n \\}$.\n\n(a) Prove that, for any real numbers $ x_{1}\\leq x_{2}\\leq \\cdots \\leq x_{n}$,\n\n\\[ \\max \\{ |x_{i} - a_{i}| \\mid 1 \\leq i \\leq n \\}\\geq \\frac {d}{2}. \\quad \\quad (*)\n\\]\n\n(b) Show that there are real numbers $ x_{1}\\leq x_{2}\\leq \\cdots \\leq x_{n}$ such that the equality holds in (*).\n\nAuthor: Michael Albert, New Zealand",

@@ -2191,25 +2191,43 @@
       "retrieved": "2026-10-24"
     },
     "isl:1999:A2": {
-      "text": "The numbers from 1 to $n^2$ are randomly arranged in the cells of a $n \\times n$ square ( $n \\geq 2$). For any pair of numbers situated on the same row or on the same column the ratio of the greater number to the smaller number is calculated. Let us call the characteristic of the arrangement the smallest of these $n^2\\left(n-1\\right)$ fractions. What is the highest possible value of the characteristic ?",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25369&length=1",
-      "archiveRow": 25369,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19779.json"
+      "text": "The numbers from $1$ to $n^2$ are randomly arranged in the cells of a $n\\times n$ square ($n\\geq2$). For any pair of numbers situated on the same row or on the same column the ratio of the greater number to the smaller one is calculated.\n\nLet us call the characteristic of the arrangement the smallest of these $n^2(n-1)$ fractions. What is the highest possible value of the characteristic?",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "A2",
+      "sourceFormat": "pdf",
+      "sourcePage": 366,
+      "sourceSection": "A2",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:A3": {
-      "text": "A game is played by $n$ girls ( $n \\geq 2$), everybody having a ball. Each of the $\\binom{n}{2}$ pairs of players, is an arbitrary order, exchange the balls they have at the moment. The game is called nice nice if at the end nobody has her own ball and it is called tiresome if at the end everybody has her initial ball. Determine the values of $n$ for which there exists a nice game and those for which there exists a tiresome game.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25370&length=1",
-      "archiveRow": 25370,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19780.json"
+      "text": "A game is played by $n$ girls ($n\\geq2$), everybody having a ball. Each of the $\\binom n2$ pairs of players, in an arbitrary order, exchange the balls they have at that moment. The game is called nice if at the end nobody has her own ball and it is called tiresome if at the end everybody has her initial ball. Determine the values of $n$ for which there exists a nice game and those for which there exists a tiresome game.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourcePage": 368,
+      "sourceSection": "A3",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:A4": {
       "text": "Prove that the set of positive integers cannot be partitioned into three nonempty subsets such that, for any two integers $x,y$ taken from two different subsets, the number $x^2-xy+y^2$ belongs to the third subset.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25371&length=1",
-      "archiveRow": 25371,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19781.json"
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "A4",
+      "sourceFormat": "pdf",
+      "sourcePage": 370,
+      "sourceSection": "A4",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:A5": {
       "text": "Find all the functions $f: \\mathbb{R} \\to\\mathbb{R}$ such that\n\n\\[f(x-f(y))=f(f(y))+xf(y)+f(x)-1\\]for all $x,y \\in \\mathbb{R} $.",
@@ -2221,39 +2239,87 @@
       "retrieved": "2026-10-24"
     },
     "isl:1999:A6": {
-      "text": "For $n \\geq 3$ and $a_{1} \\leq a_{2} \\leq \\ldots \\leq a_{n}$ given real numbers we have the following instructions:\n\n• place out the numbers in some order in a ring;\n• delete one of the numbers from the ring;\n• if just two numbers are remaining in the ring: let $S$ be the sum of these two numbers. Otherwise, if there are more the two numbers in the ring, replace\n\nAfterwards start again with the step (2). Show that the largest sum $S$ which can result in this way is given by the formula\n\n\\[S_{max}= \\sum^n_{k=2} \\begin{pmatrix} n -2\n[\\frac{k}{2}] - 1\\end{pmatrix}a_{k}.\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25372&length=1",
-      "archiveRow": 25372,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19783.json"
+      "text": "For $n\\geq3$ and $a_1\\leq a_2\\leq\\cdots\\leq a_n$ given real numbers we have the following instructions:\n\n(1) place out the numbers in some order in a ring;\n\n(2) delete one of the numbers from the ring;\n\n(3) if just two numbers are remaining in the ring: let $S$ be the sum of these two numbers. Otherwise, if there are more then two numbers in the ring, replace\n\n![Replace each number in the ring with its sum with the next number](figures/isl-1999-A6.png)\n\nAfterwards start again with the step (2).\n\nShow that the largest sum $S$ which can result in this way is given by the formula\n\n\\[S_{\\max}=\\sum_{k=2}^n \\binom{n-2}{\\lfloor k/2\\rfloor-1}a_k.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "A6",
+      "sourceFormat": "pdf",
+      "sourcePage": 372,
+      "sourceSection": "A6",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30",
+      "figures": [
+        {
+          "src": "figures/isl-1999-A6.png",
+          "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+          "sourcePage": 372,
+          "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+          "cropped": "2026-11-30"
+        }
+      ]
     },
     "isl:1999:C1": {
-      "text": "Let $n \\geq 1$ be an integer. A path from $(0,0)$ to $(n,n)$ in the $xy$ plane is a chain of consecutive unit moves either to the right (move denoted by $E$) or upwards (move denoted by $N$), all the moves being made inside the half-plane $x \\geq y$. A step in a path is the occurence of two consecutive moves of the form $EN$. Show that the number of paths from $(0,0)$ to $(n,n)$ that contain exactly $s$ steps $(n \\geq s \\geq 1)$ is\n\n\\[\\frac{1}{s} \\binom{n-1}{s-1} \\binom{n}{s-1}.\\]",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25373&length=1",
-      "archiveRow": 25373,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19784.json"
+      "text": "Let $n\\geq1$ be an integer. A path from $(0,0)$ to $(n,n)$ in the $xy$ plane is a chain of consecutive unit moves either to the right (move denoted by $E$) or upwards (move denoted by $N$), all the moves being made inside the halfplane $x\\geq y$. A step in a path is the occurrence of two consecutive moves of the form $EN$.\n\nShow that the number of paths from $(0,0)$ to $(n,n)$ that contain exactly $s$ steps ($n\\geq s\\geq1$) is\n\n\\[\\frac1s\\binom{n-1}{s-1}\\binom n{s-1}.\\]",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "C1",
+      "sourceFormat": "pdf",
+      "sourcePage": 376,
+      "sourceSection": "C1",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:C2": {
-      "text": "If a $5 \\times n$ rectangle can be tiled using $n$ pieces like those shown in the diagram, prove that $n$ is even. Show that there are more than $2 \\cdot 3^{k-1}$ ways to file a fixed $5 \\times 2k$ rectangle $(k \\geq 3)$ with $2k$ pieces. (symmetric constructions are supposed to be different.)",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25374&length=1",
-      "archiveRow": 25374,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19785.json"
+      "text": "(a) If a $5\\times n$ rectangle can be tiled using $n$ pieces like those shown in the diagram, prove that $n$ is even.\n\n![The two mirror-image pentominoes](figures/isl-1999-C2.png)\n\n(b) Show that there are more than $2\\cdot3^{k-1}$ ways to tile a fixed $5\\times2k$ rectangle ($k\\geq3$) with $2k$ pieces. (Symmetric constructions are supposed to be different.)",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "C2",
+      "sourceFormat": "pdf",
+      "sourcePage": 378,
+      "sourceSection": "C2",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30",
+      "figures": [
+        {
+          "src": "figures/isl-1999-C2.png",
+          "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+          "sourcePage": 378,
+          "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+          "cropped": "2026-11-30"
+        }
+      ]
     },
     "isl:1999:C3": {
-      "text": "A biologist watches a chameleon. The chameleon catches flies and rests after each catch. The biologist notices that:\n\n1. the first fly is caught after a resting period of one minute;\n\n2. the resting period before catching the $2m^\\text{th}$ fly is the same as the resting period before catching the $m^\\text{th}$ fly and one minute shorter than the resting period before catching the $(2m+1)^\\text{th}$ fly;\n\n3. when the chameleon stops resting, he catches a fly instantly.\n\n(a) How many flies were caught by the chameleon before his first resting period of $9$ minutes in a row?\n\n(b) After how many minutes will the chameleon catch his $98^\\text{th}$ fly?\n\n(c) How many flies were caught by the chameleon after 1999 minutes have passed?",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25375&length=1",
-      "archiveRow": 25375,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19786.json"
+      "text": "A biologist watches a chameleon. The chameleon catches flies and rests after each catch. The biologist notices that:\n\n• the first fly is caught after a resting period of one minute;\n\n• the resting period before catching the $2m$th fly is the same as the resting period before catching the $m$th fly and one minute shorter than the resting period before catching the $(2m+1)$th fly;\n\n• when the chameleon stops resting, he catches a fly instantly.\n\n(a) How many flies were caught by the chameleon before his first resting period of 9 minutes in a row?\n\n(b) After how many minutes will the chameleon catch his $98$th fly?\n\n(c) How many flies were caught by the chameleon after 1999 minutes have passed?",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "C3",
+      "sourceFormat": "pdf",
+      "sourcePage": 380,
+      "sourceSection": "C3",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:C4": {
-      "text": "Let $A$ be a set of $N$ residues $\\pmod{N^{2}}$. Prove that there exists a set $B$ of of $N$ residues $\\pmod{N^{2}}$ such that $A + B = \\{a+b|a \\in A, b \\in B\\}$ contains at least half of all the residues $\\pmod{N^{2}}$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25376&length=1",
-      "archiveRow": 25376,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19787.json"
+      "text": "Let $A$ be a set of $N$ residues $\\pmod{N^2}$. Prove that there exists a set $B$ of $N$ residues $\\pmod{N^2}$ such that the set $A+B=\\{a+b\\mid a\\in A,b\\in B\\}$ contains at least half of all the residues $\\pmod{N^2}$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "C4",
+      "sourceFormat": "pdf",
+      "sourcePage": 382,
+      "sourceSection": "C4",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:C5": {
       "text": "Let $n$ be an even positive integer. We say that two different cells of a $n \\times n$ board are neighboring if they have a common side. Find the minimal number of cells on the $n \\times n$ board that must be marked so that any cell (marked or not marked) has a marked neighboring cell.",
@@ -2265,18 +2331,30 @@
       "retrieved": "2026-10-25"
     },
     "isl:1999:C6": {
-      "text": "Suppose that every integer has been given one of the colours red, blue, green or yellow. Let $x$ and $y$ be odd integers so that $|x| \\neq |y|$. Show that there are two integers of the same colour whose difference has one of the following values: $x,y,x+y$ or $x-y$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25377&length=1",
-      "archiveRow": 25377,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19789.json"
+      "text": "Suppose that every integer has been given one of the colours red, blue, green or yellow. Let $x$ and $y$ be odd integers so that $|x|\\ne|y|$. Show that there are two integers of the same colour whose difference has one of the following values: $x,y,x+y$ or $x-y$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "C6",
+      "sourceFormat": "pdf",
+      "sourcePage": 386,
+      "sourceSection": "C6",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:C7": {
-      "text": "Let $p >3$ be a prime number. For each nonempty subset $T$ of $\\{0,1,2,3, \\ldots , p-1\\}$, let $E(T)$ be the set of all $(p-1)$-tuples $(x_1, \\ldots ,x_{p-1} )$, where each $x_i \\in T$ and $x_1+2x_2+ \\ldots + (p-1)x_{p-1}$ is divisible by $p$ and let $|E(T)|$ denote the number of elements in $E(T)$. Prove that\n\n\\[|E(\\{0,1,3\\})| \\geq |E(\\{0,1,2\\})|\\]\n\nwith equality if and only if $p = 5$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25378&length=1",
-      "archiveRow": 25378,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19790.json"
+      "text": "Let $p>3$ be a prime number. For each nonempty subset $T$ of $\\{0,1,2,3,\\ldots,p-1\\}$, let $E(T)$ be the set of all $(p-1)$-tuples $(x_1,\\ldots,x_{p-1})$ where each $x_i\\in T$ and $x_1+2x_2+\\cdots+(p-1)x_{p-1}$ is divisible by $p$ and let $|E(T)|$ denote the number of elements in $E(T)$.\n\nProve that\n\n\\[|E(\\{0,1,3\\})|\\geq|E(\\{0,1,2\\})|\\]\n\nwith equality if and only if $p=5$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "C7",
+      "sourceFormat": "pdf",
+      "sourcePage": 387,
+      "sourceSection": "C7",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:G1": {
       "text": "For an interior point $M$ of triangle $ABC$, prove that\n$$\\min\\{MA,MB,MC\\}+MA+MB+MC<AB+AC+BC.$$",
@@ -2367,39 +2445,69 @@
       "retrieved": "2026-10-25"
     },
     "isl:1999:N2": {
-      "text": "Prove that every positive rational number can be represented in the form $\\dfrac{a^{3}+b^{3}}{c^{3}+d^{3}}$ where a,b,c,d are positive integers.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25358&length=1",
-      "archiveRow": 25358,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19763.json"
+      "text": "Prove that every positive rational number can be represented in the form\n\n\\[\\frac{a^3+b^3}{c^3+d^3},\\]\n\nwhere $a,b,c,d$ are positive integers.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "N2",
+      "sourceFormat": "pdf",
+      "sourcePage": 343,
+      "sourceSection": "N2",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:N3": {
-      "text": "Prove that there exists two strictly increasing sequences $(a_{n})$ and $(b_{n})$ such that $a_{n}(a_{n}+1)$ divides $b^{2}_{n}+1$ for every natural n.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25359&length=1",
-      "archiveRow": 25359,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19764.json"
+      "text": "Prove that there exists two strictly increasing sequences $(a_n)$ and $(b_n)$ such that $a_n(a_n+1)$ divides $b_n^2+1$ for every natural $n$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "N3",
+      "sourceFormat": "pdf",
+      "sourcePage": 344,
+      "sourceSection": "N3",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:N4": {
-      "text": "Denote by S the set of all primes such the decimal representation of $\\frac{1}{p}$ has the fundamental period divisible by 3. For every $p \\in S$ such that $\\frac{1}{p}$ has the fundamental period $3r$ one may write\n\n\\[\\frac{1}{p}=0,a_{1}a_{2}\\ldots a_{3r}a_{1}a_{2} \\ldots a_{3r} \\ldots , \\]\n\nwhere $r=r(p)$; for every $p \\in S$ and every integer $k \\geq 1$ define $f(k,p)$ by\\[ f(k,p)= a_{k}+a_{k+r(p)}+a_{k+2.r(p)}\\]\n\na) Prove that $S$ is infinite.\nb) Find the highest value of $f(k,p)$ for $k \\geq 1$ and $p \\in S$",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25361&length=1",
-      "archiveRow": 25361,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19766.json"
+      "text": "Denote by $S$ the set of all primes $p$ such that the decimal representation of $1/p$ has the fundamental period divisible by $3$.\n\nFor every $p\\in S$ such that $1/p$ has the fundamental period $3r$ one may write\n\n\\[\\frac1p=0{,}a_1a_2\\ldots a_{3r}a_1a_2\\ldots a_{3r}\\ldots,\\]\n\nwhere $r=r(p)$; for every $p\\in S$ and every integer $k\\geq1$ define $f(k,p)$ by\n\n\\[f(k,p)=a_k+a_{k+r(p)}+a_{k+2r(p)}.\\]\n\n(a) Prove that $S$ is infinite.\n\n(b) Find the highest value of $f(k,p)$ for $k\\geq1$ and $p\\in S$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "N4",
+      "sourceFormat": "pdf",
+      "sourcePage": 345,
+      "sourceSection": "N4",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:N5": {
-      "text": "Let $n,k$ be positive integers such that n is not divisible by 3 and $k \\geq n$. Prove that there exists a positive integer $m$ which is divisible by $n$ and the sum of its digits in decimal representation is $k$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25360&length=1",
-      "archiveRow": 25360,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19765.json"
+      "text": "Let $n,k$ be positive integers such that $n$ is not divisible by $3$ and $k\\geq n$. Prove that there exists a positive integer $m$ which is divisible by $n$ and the sum of its digits in decimal representation is $k$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "N5",
+      "sourceFormat": "pdf",
+      "sourcePage": 346,
+      "sourceSection": "N5",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:1999:N6": {
-      "text": "Prove that for every real number $M$ there exists an infinite arithmetic progression such that:\n\n• each term is a positive integer and the common difference is not divisible by 10\n• the sum of the digits of each term (in decimal representation) exceeds $M$.",
-      "kind": "archive",
-      "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=AI-MO%2Faops&config=default&split=train&offset=25362&length=1",
-      "archiveRow": 25362,
-      "archivePath": "Contest Collections/International Contests/IMO Shortlist/1999 IMO Shortlist/19768.json"
+      "text": "Prove that for every real number $M$ there exists an infinite arithmetic progression such that:\n\n– each term is a positive integer and the common difference is not divisible by 10;\n\n– the sum of the digits of each term (in decimal representation) exceeds $M$.",
+      "kind": "reference",
+      "sourceUrl": "https://drive.google.com/file/d/0B2qYu535vGeQMFNKNlJoREM2YUU/view",
+      "sourceYear": 1999,
+      "sourceProblem": "N6",
+      "sourceFormat": "pdf",
+      "sourcePage": 347,
+      "sourceSection": "N6",
+      "sourceLabel": "IMO Shortlist booklet reproduction, compiled by Orlando Döhring",
+      "sourceSha256": "9af9c504cc568a1eb1d49363f09edc7d1ab7a4260db8ca088fd07291871c52dd",
+      "verified": "2026-11-30"
     },
     "isl:2000:A1": {
       "text": "Let $ a, b, c$ be positive real numbers so that $ abc = 1$. Prove that\n\n\\[ \\left( a - 1 + \\frac 1b \\right) \\left( b - 1 + \\frac 1c \\right) \\left( c - 1 + \\frac 1a \\right) \\leq 1.\n\\]",

@@ -10,7 +10,7 @@
   <meta name="description" content="Olympiad problems classified by solution method, including synthetic and analytic geometry routes, with source links.">
   <title>Problems by method · raindrops</title>
   <link rel="stylesheet" href="./catalogue.css?v=20261130-blind">
-  <script type="module" src="./catalogue.js?v=20261130-blind"></script>
+  <script type="module" src="./catalogue.js?v=20261130-random"></script>
 </head>
 <body>
   <a class="skip" href="#results">Skip to results</a>
@@ -74,7 +74,7 @@
             <label>To<select id="to-year"><option value="">Any</option></select></label>
           </div>
           <label>Difficulty<select id="difficulty"><option value="">Any</option><option value="1">1 – easiest</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5 – hardest</option><option value="none">Not estimated</option></select></label>
-          <label class="check"><input type="checkbox" id="blind"> Solve blind <span class="help">hide where a problem is from until you ask</span></label>
+          <label class="check"><input type="checkbox" id="blind"> Hide source of random problems <span class="help">Random won’t show where the problem is from until you press Show source</span></label>
           <label>Your progress<select id="done"><option value="">All</option><option value="no">Not done yet</option><option value="yes">Marked done</option><option value="due">Due to revisit</option></select></label>
           <fieldset class="methods">
             <legend>Methods <span id="selection-count"></span></legend>
@@ -164,7 +164,7 @@
       <li>Click a problem’s name to see its statement, its methods, and the sources (<span class="ui">AoPS</span>, <span class="ui">Official</span>).</li>
       <li><strong>No spoilers:</strong> <span class="ui">Hide</span> hides the method tags (for every problem, until you turn it off). Then <span class="ui">Hint: primary method</span> and <span class="ui">Hint: other methods</span> reveal them step by step.</li>
       <li><span class="ui">Classification</span> explains how the methods are used; <span class="ui">Research notes &amp; caveats</span> lists the posts that were read.</li>
-      <li><strong>Solve blind:</strong> <span class="ui">Solve blind</span> (next to the statement, or in the filters) hides where the problem you open is from: contest, year, number, subject and proposer. The number also tells how hard it is. <span class="ui">Show source</span> brings it back for that problem. The address bar still shows the problem’s key.</li>
+      <li><strong>Hide the source:</strong> with <span class="ui">Hide source of random problems</span> ticked in the filters, a problem opened by <span class="ui">Random problem</span> doesn’t show its contest, year, number, subject or proposer (the number also tells how hard it is). <span class="ui">Show source</span>, next to the statement, reveals it once you’re done. Problems opened from the list show everything.</li>
       <li><span class="ui">Focus</span> shows only the statement and your notes, in larger text (Esc to leave).</li>
       <li><strong>Revisit:</strong> under “Your notes”, pick <span class="ui">in a week</span> (or another date) to come back to a problem. When it’s due, a note at the top of the page tells you.</li>
     </ul>

@@ -62,8 +62,11 @@ function positionEstimate(p, dayLength) {
 // problems: catalogue rows; mohs: difficulty.json ({ratings: {key: {mohs}}}). Returns new rows; ISL rows are unchanged.
 export function withDifficulty(problems, mohs) {
   const ratings = mohs?.ratings || {};
-  const perYear = new Map();
-  for (const p of problems) { const k = `${p.contest}:${p.year}`; perYear.set(k, (perYear.get(k) || 0) + 1); }
+  const perYear = new Map(); // problems on the contest paper itself (RMM shortlist rows don't count)
+  for (const p of problems) {
+    if (p.contest === 'rmm' && p.section === 'Shortlist') continue;
+    const k = `${p.contest}:${p.year}`; perYear.set(k, (perYear.get(k) || 0) + 1);
+  }
   return problems.map(p => {
     if (p.difficulty != null || p.contest === 'isl') return p;
     const r = ratings[p.key];

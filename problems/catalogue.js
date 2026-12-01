@@ -1,6 +1,6 @@
-import {normalize, parseTagInput, selectProblems, validTagIds, problemName, withDifficulty, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261128-variety';
-import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261130-blind';
-import {readBlindFlag, sourceHiddenFor, toggleShown, displayName} from './blind-core.mjs?v=20261130-blind';
+import {normalize, parseTagInput, selectProblems, validTagIds, problemName, withDifficulty, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261130-slcount';
+import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261130-random';
+import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261130-random';
 import {withStatementOnlyProblems, collectionOptions} from './statement-catalogue.mjs?v=20261130-ahead';
 import {createGridPicker} from './grid-picker.mjs?v=20261130-ahead';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
@@ -51,6 +51,9 @@ const emptyFilters = () => ({query:'', contest:'', subject:'', from:'', to:'', e
 
 function readFilters() {
   const q = new URLSearchParams(location.search);
+  // ?r= is a random problem whose source is hidden (its key scrambled); ?problem= wins if both are there.
+  const known = key => data.problems.some(p => p.key === key), r = q.get('problem') ? '' : unscrambleKey(q.get('r'));
+  randomKey = known(r) ? r : '';
   return {query:q.get('q')||'', contest:Object.keys(CONTESTS).includes(q.get('contest'))?q.get('contest'):'',
     subject:Object.hasOwn(SUBJECTS,q.get('subject'))?q.get('subject'):'',
     evidence:['live','archive','pending'].includes(q.get('evidence'))?q.get('evidence'):'',
@@ -58,11 +61,13 @@ function readFilters() {
     done:Object.hasOwn(DONE,q.get('done'))?q.get('done'):'',
     from:q.get('from')||'', to:q.get('to')||'', mode:q.get('mode')==='OR'?'OR':'AND',
     tags:validTagIds((q.get('tags')||'').split(','), data.taxonomy),
-    problem:data.problems.some(p=>p.key===q.get('problem'))?q.get('problem'):''};
+    problem:known(q.get('problem'))?q.get('problem'):randomKey};
 }
 function searchUrl(override={}) {
   const f = {...filters, ...override}, q = new URLSearchParams();
-  for (const [key,val] of Object.entries({q:f.query, contest:f.contest, subject:f.subject, evidence:f.evidence, difficulty:f.difficulty, done:f.done, from:f.from, to:f.to, problem:f.problem})) if (val) q.set(key, val);
+  const scramble = !('problem' in override) && (override.view ?? view) === 'list' && keyHidden(f.problem);
+  for (const [key,val] of Object.entries({q:f.query, contest:f.contest, subject:f.subject, evidence:f.evidence, difficulty:f.difficulty, done:f.done, from:f.from, to:f.to, problem:scramble ? '' : f.problem})) if (val) q.set(key, val);
+  if (scramble) q.set('r', scrambleKey(f.problem));
   if (f.tags.length) q.set('tags', f.tags.join(','));
   const v = override.view ?? view;
   if (v !== 'list') q.set('view', v);
@@ -205,9 +210,10 @@ function resultsTable(rows) {
 
 function render() {
   if (!filters.problem || view !== 'list') practiceId = '';
+  if (randomKey !== filters.problem) randomKey = '';
+  if (shownKey !== filters.problem) shownKey = '';
   history.replaceState(null, '', searchUrl());
   if (reveal.key !== filters.problem) reveal = {key: filters.problem, level: 0};
-  if (shownKey !== filters.problem) shownKey = '';
   document.body.classList.toggle('methods-hidden', methodsHidden() || !!practiceId);
   applyReveal();
   $('random').hidden = view === 'collections'; $('random').textContent = filters.problem ? 'Another random' : 'Random problem';
@@ -1083,7 +1089,7 @@ function randomProblem() {
   if (!list.length) list = pool;
   if (!list.length) { const b = $('random'), t = b.textContent; b.textContent = 'No problems match'; setTimeout(() => { b.textContent = t; }, 1800); return; }
   const key = list[Math.floor(Math.random() * list.length)];
-  filters = {...filters, problem: key}; view = 'list'; practiceId = ''; page = 1; syncControls();
+  filters = {...filters, problem: key}; view = 'list'; practiceId = ''; page = 1; randomKey = key; shownKey = ''; syncControls();
   history.pushState(null, '', searchUrl()); render();
   $('results').scrollIntoView({block: 'start'});
 }
@@ -1171,26 +1177,23 @@ function methodsControls(p) {
   if (!practiceId) box.append(button('link-button', 'Always show', () => setMethodsHidden(false), 'Stop hiding the method tags'));
   return box;
 }
-// Blind solving: the open problem's source (contest, year, number, subject) stays hidden until "Show source"
-// (remembered in this browser; switched in the filters or next to the statement). Not forced in practice mode.
+// Hiding random problems' sources: with the setting on (a checkbox in the filters, remembered in this browser), a problem
+// opened by Random hides its contest, year, number, subject and proposer until "Show source". Problems opened any other
+// way show everything. randomKey: the open problem, if Random opened it; shownKey: the problem whose source was shown.
 const BLIND_KEY = 'raindrops.blind';
-let shownKey = '';
+let shownKey = '', randomKey = '';
 function blindOn() { try { return readBlindFlag(localStorage.getItem(BLIND_KEY)); } catch { return false; } }
 function setBlind(on) {
   try { localStorage.setItem(BLIND_KEY, on ? '1' : '0'); } catch {}
   shownKey = ''; $('blind').checked = blindOn(); render();
 }
-// Only the open problem is hidden: the list, grid and collections keep their names.
-const sourceHidden = p => !!p && view === 'list' && filters.problem === p.key && sourceHiddenFor({blind: blindOn(), shownKey, key: p.key});
+const keyHidden = key => !!key && view === 'list' && filters.problem === key && sourceHiddenFor({blind: blindOn(), randomKey, shownKey, key});
+const sourceHidden = p => !!p && keyHidden(p.key);
 function renderSourceToggle(p) {
   const box = $('source-toggle');
   document.body.classList.toggle('source-hidden', sourceHidden(p));
-  box.hidden = !p;
-  if (!p) { box.replaceChildren(); return; }
-  if (!blindOn()) {
-    box.replaceChildren(button(null, 'Solve blind', () => setBlind(true), 'Hide where problems are from (contest, year, number) while you solve them; the number also tells the difficulty'));
-    return;
-  }
+  box.hidden = !(p && blindOn() && randomKey === p.key);
+  if (box.hidden) { box.replaceChildren(); return; }
   const hidden = sourceHidden(p);
   const b = button(null, hidden ? 'Show source' : 'Hide source', () => { shownKey = toggleShown(shownKey, p.key); render(); },
     hidden ? 'Show the contest, year and number of this problem' : 'Hide this problem’s source again');
@@ -1313,7 +1316,7 @@ async function start() {
     });
     await setupProgress();
     try {
-      const {createNotebook} = await import('./notebook.mjs?v=20261130-blind');
+      const {createNotebook} = await import('./notebook.mjs?v=20261130-random');
       const keys = new Set(data.problems.map(p => p.key)), byKey = new Map(data.problems.map(p => [p.key, p]));
       notebook = createNotebook({store: progress, has: k => keys.has(k), hrefFor: k => entryUrl(byKey.get(k)), open: k => openProblem(byKey.get(k))});
     } catch (error) { console.error('Notebook unavailable:', error); }

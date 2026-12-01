@@ -18348,7 +18348,165 @@
       "transcription": "Reworded statement with normalized mathematical notation.",
       "sourcePage": 2,
       "sourceCaveat": "Both versions share the original G4 label in the source. The domain for D differs."
+    },
+    "rmm:2017:SL A1": {
+      "text": "A set $A$ has an associative operation $*$ that admits right cancellation: $a*c=b*c$ implies $a=b$. There is an $e\\in A$ with $a*e=a$ for every $a$. For distinct $a,b$ outside $\\{e\\}$, assume $a^3*b=b^3*a^2$, where $x^k=x*x^{k-1}$ for $k\\ge2$ and $x^1=x$. What is the largest possible cardinality of $A$?\n\nProposed by Bojan Basic, Serbia.",
+      "kind": "reference",
+      "sourceUrl": "https://artofproblemsolving.com/downloads/printable_post_collections/902314",
+      "sourceYear": 2017,
+      "sourceProblem": "SL A1",
+      "sourceLabel": "AoPS community shortlist PDF; organizer original unverified (attributed reproduction)",
+      "verified": "2026-11-15",
+      "transcription": "Reworded statement with normalized mathematical notation.",
+      "sourcePage": 1
+    },
+    "rmm:2017:SL C1": {
+      "text": "An odd number of cities lie in the plane and the distances between unordered pairs of cities are all different. Each city has direct two-way flights to exactly two other cities, namely its two farthest cities. Prove that the flight network connects every pair of cities.",
+      "kind": "reference",
+      "sourceUrl": "https://artofproblemsolving.com/downloads/printable_post_collections/902314",
+      "sourceYear": 2017,
+      "sourceProblem": "SL C1",
+      "sourceLabel": "AoPS community shortlist PDF; organizer original unverified (attributed reproduction)",
+      "verified": "2026-11-15",
+      "transcription": "Reworded statement with normalized mathematical notation.",
+      "sourcePage": 1
+    },
+    "rmm:2017:SL G1": {
+      "text": "Let $ABCD$ be a trapezium with $AD\\parallel BC$. Choose $E,F$ on sides $AB,CD$, respectively. The circumcircles of $AEF,CEF$ meet $AD,BC$ again at $A_1,C_1$, respectively. Prove that $A_1C_1$, $BD$ and $EF$ pass through a common point.",
+      "kind": "reference",
+      "sourceUrl": "https://artofproblemsolving.com/downloads/printable_post_collections/902314",
+      "sourceYear": 2017,
+      "sourceProblem": "SL G1",
+      "sourceLabel": "AoPS community shortlist PDF; organizer original unverified (attributed reproduction)",
+      "verified": "2026-11-15",
+      "transcription": "Reworded statement with normalized mathematical notation.",
+      "sourcePage": 1
+    },
+    "rmm:2017:SL G2": {
+      "text": "In triangle $ABC$, let $\\omega_B$ touch the sides $BC,BA$ from inside the angle at $B$ and touch the circumcircle internally at $P$. Define $\\omega_C$ using sides $CB,CA$, and let $Q$ be its point of contact with the circumcircle. Show that the incentre belongs to segment $PQ$ exactly when $AB+AC=3BC$.\n\nProposed by Luis Eduardo Garcia Hernandez, Mexico.",
+      "kind": "reference",
+      "sourceUrl": "https://artofproblemsolving.com/downloads/printable_post_collections/902314",
+      "sourceYear": 2017,
+      "sourceProblem": "SL G2",
+      "sourceLabel": "AoPS community shortlist PDF; organizer original unverified (attributed reproduction)",
+      "verified": "2026-11-15",
+      "transcription": "Reworded statement with normalized mathematical notation.",
+      "sourcePage": 2
+    },
+    "rmm:2017:SL G3": {
+      "text": "Fix a convex quadrilateral $ABCD$. Take distinct interior points $P,Q$ satisfying $\\angle APB=\\angle CPD=\\angle AQB=\\angle CQD$. Prove that the lines $PQ$ arising this way pass through a fixed point or are all parallel.",
+      "kind": "reference",
+      "sourceUrl": "https://artofproblemsolving.com/downloads/printable_post_collections/902314",
+      "sourceYear": 2017,
+      "sourceProblem": "SL G3",
+      "sourceLabel": "AoPS community shortlist PDF; organizer original unverified (attributed reproduction)",
+      "verified": "2026-11-15",
+      "transcription": "Reworded statement with normalized mathematical notation.",
+      "sourcePage": 2
+    },
+    "rmm:2017:SL N1": {
+      "text": "Write $S(k)$ for the sum of the decimal digits of the positive integer $k$. Show that some positive integer $k$ whose decimal expansion contains no 9 satisfies $S(2^{24^{2017}}k)=S(k)$.",
+      "kind": "reference",
+      "sourceUrl": "https://artofproblemsolving.com/downloads/printable_post_collections/902314",
+      "sourceYear": 2017,
+      "sourceProblem": "SL N1",
+      "sourceLabel": "AoPS community shortlist PDF; organizer original unverified (attributed reproduction)",
+      "verified": "2026-11-15",
+      "transcription": "Reworded statement with normalized mathematical notation.",
+      "sourcePage": 2
+    },
+    "rmm:2017:SL N2": {
+      "text": "Let $x$, $y$ and $k$ be three positive integers. Prove that there exist a positive integer $N$ and a set of $k+1$ positive integers $\\{b_0,b_1,b_2,\\ldots,b_k\\}$, such that, for every $i=0,1,\\ldots,k$, the $b_i$-ary expansion of $N$ is a 3-digit palindrome, and the $b_0$-ary expansion is exactly $\\overline{xyx}$.\n\nProposed by Bojan Basic, Serbia.",
+      "kind": "reference",
+      "sourceUrl": "https://artofproblemsolving.com/downloads/printable_post_collections/902314",
+      "sourceYear": 2017,
+      "sourceProblem": "SL N2",
+      "sourceLabel": "AoPS community shortlist PDF; organizer original unverified (attributed reproduction)",
+      "verified": "2026-11-18",
+      "transcription": "Faithful AoPS wording; only TeX/layout and proposer-credit capitalization/punctuation normalized.",
+      "sourcePage": 2,
+      "sourceSha256": "9b68224740988acc2f04cfa77686a7a7061f32f0594ce8b26c93fe608a2d12ba"
+    },
+    "rmm:2016:SL A1": {
+      "text": "Determine all functions $f$ from the set of non-negative integers to itself such that $f(a+b)=f(a)+f(b)+f(c)+f(d)$ whenever $a,b,c,d$ are non-negative integers satisfying $2ab=c^2+d^2$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1868868p12670605",
+      "post": 1,
+      "author": "parmenides51",
+      "retrieved": "2026-11-17",
+      "verified": "2026-11-17",
+      "sourceYear": 2016,
+      "sourceProblem": "SL A1",
+      "sourceLabel": "Live AoPS original statement; label verified in the contest collection"
+    },
+    "rmm:2016:SL C1": {
+      "text": "We start with any finite list of distinct positive integers. We may replace any pair $n, n + 1$ (not necessarily adjacent in the list) by the single integer $n-2$ , now allowing negatives and repeats in the list. We may also replace any pair $n, n + 4$ by $n - 1$ . We may repeat these operations as many times as we wish. Either determine the most negative integer which can appear in a list, or prove that there is no such minimum.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1868873p12670678",
+      "post": 1,
+      "author": "parmenides51",
+      "retrieved": "2026-11-17",
+      "verified": "2026-11-17",
+      "sourceYear": 2016,
+      "sourceProblem": "SL C1",
+      "sourceLabel": "Live AoPS original statement; label verified in the contest collection",
+      "archiveRow": 27652,
+      "archivePath": "Contest Collections/International Contests/Romanian Masters of Mathematics Collection/2016 Romanian Master of Mathematics Shortlist/1868873.json",
+      "archiveSourceUrl": "https://datasets-server.huggingface.co/rows?dataset=project-numina%2Faops&config=default&split=train&offset=27652&length=1"
+    },
+    "rmm:2016:SL C2": {
+      "text": "A frog trainer places one frog at each vertex of an equilateral triangle $ABC$ of unit sidelength. The trainer can make one frog jump over another along the line joining the two, so that the total length of the jump is an even multiple of the distance between the two frogs just before the jump. Let $M$ and $N$ be two points on the rays $AB$ and $AC$ , respectively, emanating from $A$ , such that $AM = AN = \\ell$ , where $\\ell$ is a positive integer. After a finite number of jumps, the three frogs all lie in the triangle $AMN$ (inside or on the boundary), and no more jumps are performed.\nDetermine the number of fifinal positions the three frogs may reach in the triangle $AMN$ . (During the process, the frogs may leave the triangle $AMN$ , only their final positions are to be in that triangle.)",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1868877p12670717",
+      "post": 1,
+      "author": "parmenides51",
+      "retrieved": "2026-11-17",
+      "verified": "2026-11-17",
+      "sourceYear": 2016,
+      "sourceProblem": "SL C2",
+      "sourceLabel": "Live AoPS original statement; label verified in the contest collection",
+      "archiveRow": 27653,
+      "archivePath": "Contest Collections/International Contests/Romanian Masters of Mathematics Collection/2016 Romanian Master of Mathematics Shortlist/1868877.json",
+      "archiveSourceUrl": "https://datasets-server.huggingface.co/rows?dataset=project-numina%2Faops&config=default&split=train&offset=27653&length=1"
+    },
+    "rmm:2016:SL G1": {
+      "text": "Circles $\\omega_1,\\omega_2$ with centres $O_1,O_2$ meet at $A,B$. A line through $B$ cuts $\\omega_1$ again at $C$ and $\\omega_2$ again at $D$. The tangents at $C,D$ to the respective circles intersect at $E$. The circle through $A,O_1,O_2$ meets line $AE$ again at $F$. Prove that $EF$ equals the diameter of that circle.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1868857p12670495",
+      "sourceYear": 2016,
+      "sourceProblem": "SL G1",
+      "sourceLabel": "Live AoPS original statement; label verified in the contest collection",
+      "verified": "2026-11-17",
+      "transcription": "Reworded statement with normalized mathematical notation.",
+      "sourcePage": 1,
+      "sourceCaveat": "The AoPS-linked geometry index identifies this as RMM SL G1. The matching primary statement is Romania TST 2016, Test 1, Problem 1, published by the Romanian Mathematical Society.",
+      "priorSource": {
+        "sourceUrl": "https://ssmr.ro/files/onm2016/subiecte/ONM_2016_seniori.pdf",
+        "sourceLabel": "Romanian Mathematical Society paper with the matching statement (attributed reproduction)",
+        "verified": "2026-11-15",
+        "sourcePage": 1,
+        "kind": "reference",
+        "sourceCaveat": "The AoPS-linked geometry index identifies this as RMM SL G1. The matching primary statement is Romania TST 2016, Test 1, Problem 1, published by the Romanian Mathematical Society."
+      },
+      "post": 1,
+      "author": "parmenides51",
+      "retrieved": "2026-11-17"
+    },
+    "rmm:2016:SL N2": {
+      "text": "Given a prime $p$, prove that the sum $\\sum_{k=1}^{\\lfloor q/p\\rfloor} k^{p-1}$ is not divisible by $q$ for all but finitely many primes $q$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1251136p6445449",
+      "post": 1,
+      "author": "ThE-dArK-lOrD",
+      "retrieved": "2026-11-17",
+      "verified": "2026-11-17",
+      "sourceYear": 2016,
+      "sourceProblem": "SL N2",
+      "sourceLabel": "Live AoPS original statement; label verified in the contest collection"
     }
   },
-  "pendingKeys": []
+  "pendingKeys": [
+    "rmm:2016:SL A2",
+    "rmm:2016:SL N1"
+  ]
 }

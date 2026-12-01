@@ -7315,6 +7315,71 @@
       "sourceLabel": "Official ELMO contest paper",
       "sourceSha256": "71a9d861ff7b35f7079e60986cfcd33cdf921c723300936db431d425fcb09801",
       "verified": "2026-12-01"
+    },
+    "elmo:2015:1": {
+      "text": "Define the sequence $a_1=2$ and $a_n=2^{a_{n-1}}+2$ for all integers $n\\geq2$. Prove that $a_{n-1}$ divides $a_n$ for all integers $n\\geq2$.",
+      "kind": "official",
+      "sourceUrl": "https://services.artofproblemsolving.com/download.php?id=YXR0YWNobWVudHMvOS8xLzI3YzJkYTk4NzQzNTEzYjAxM2M4NWI0OTBmNWQ3OTRhZGU1MTJjLnBkZg==&rn=RUxNT18yMDE1X0ZpbmFsLnBkZg==",
+      "sourceYear": 2015,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2015/1",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "308fd88ef0e26a22bc5b491956ff7ae06077abf5043e4e850ce1418f4fd74830",
+      "verified": "2026-12-01"
+    },
+    "elmo:2015:2": {
+      "text": "Let $m,n,$ and $x$ be positive integers. Prove that\n\n\\[\\sum_{i=1}^{n}\\min\\left(\\left\\lfloor\\frac{x}{i}\\right\\rfloor,m\\right)=\\sum_{i=1}^{m}\\min\\left(\\left\\lfloor\\frac{x}{i}\\right\\rfloor,n\\right).\\]",
+      "kind": "official",
+      "sourceUrl": "https://services.artofproblemsolving.com/download.php?id=YXR0YWNobWVudHMvOS8xLzI3YzJkYTk4NzQzNTEzYjAxM2M4NWI0OTBmNWQ3OTRhZGU1MTJjLnBkZg==&rn=RUxNT18yMDE1X0ZpbmFsLnBkZg==",
+      "sourceYear": 2015,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2015/2",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "308fd88ef0e26a22bc5b491956ff7ae06077abf5043e4e850ce1418f4fd74830",
+      "verified": "2026-12-01"
+    },
+    "elmo:2015:3": {
+      "text": "Let $\\omega$ be a circle and $C$ a point outside it; distinct points $A$ and $B$ are selected on $\\omega$ so that $\\overline{CA}$ and $\\overline{CB}$ are tangent to $\\omega$. Let $X$ be the reflection of $A$ across the point $B$, and denote by $\\gamma$ the circumcircle of triangle $BXC$. Suppose $\\gamma$ and $\\omega$ meet at $D\\ne B$ and line $CD$ intersects $\\omega$ at $E\\ne D$. Prove that line $EX$ is tangent to the circle $\\gamma$.",
+      "kind": "official",
+      "sourceUrl": "https://services.artofproblemsolving.com/download.php?id=YXR0YWNobWVudHMvOS8xLzI3YzJkYTk4NzQzNTEzYjAxM2M4NWI0OTBmNWQ3OTRhZGU1MTJjLnBkZg==&rn=RUxNT18yMDE1X0ZpbmFsLnBkZg==",
+      "sourceYear": 2015,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2015/3",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "308fd88ef0e26a22bc5b491956ff7ae06077abf5043e4e850ce1418f4fd74830",
+      "verified": "2026-12-01"
+    },
+    "elmo:2015:4": {
+      "text": "Let $a>1$ be a positive integer. Prove that for some nonnegative integer $n$, the number $2^{2^n}+a$ is not prime.",
+      "kind": "official",
+      "sourceUrl": "https://services.artofproblemsolving.com/download.php?id=YXR0YWNobWVudHMvOS8xLzI3YzJkYTk4NzQzNTEzYjAxM2M4NWI0OTBmNWQ3OTRhZGU1MTJjLnBkZg==&rn=RUxNT18yMDE1X0ZpbmFsLnBkZg==",
+      "sourceYear": 2015,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2015/4",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "308fd88ef0e26a22bc5b491956ff7ae06077abf5043e4e850ce1418f4fd74830",
+      "verified": "2026-12-01"
+    },
+    "elmo:2015:5": {
+      "text": "Let $m,n,k>1$ be positive integers. For a set $S$ of positive integers, define $S(i,j)$ for $i<j$ to be the number of elements in $S$ strictly between $i$ and $j$. We say two sets $(X,Y)$ are a fat pair if\n\n\\[X(i,j)\\equiv Y(i,j)\\pmod n\\]\n\nfor every $i,j\\in X\\cap Y$. (In particular, if $|X\\cap Y|<2$ then $(X,Y)$ is fat.)\n\nIf there are $m$ distinct sets of $k$ positive integers such that no two form a fat pair, show that $m<n^{k-1}$.",
+      "kind": "official",
+      "sourceUrl": "https://services.artofproblemsolving.com/download.php?id=YXR0YWNobWVudHMvOS8xLzI3YzJkYTk4NzQzNTEzYjAxM2M4NWI0OTBmNWQ3OTRhZGU1MTJjLnBkZg==&rn=RUxNT18yMDE1X0ZpbmFsLnBkZg==",
+      "sourceYear": 2015,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2015/5",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "308fd88ef0e26a22bc5b491956ff7ae06077abf5043e4e850ce1418f4fd74830",
+      "verified": "2026-12-01"
     }
   }
 }

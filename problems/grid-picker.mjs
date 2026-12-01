@@ -1,4 +1,4 @@
-import {matchingCollections} from './statement-catalogue.mjs?v=20261130-ahead';
+import {matchingCollections} from './statement-catalogue.mjs?v=20261201-queue';
 
 export function createGridPicker(host, options, onSelect) {
   const search = host.querySelector('input'), list = host.querySelector('[data-grid-options]');

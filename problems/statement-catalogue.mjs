@@ -3,7 +3,8 @@
 // Contest keys, including the ones queued for classification (user, 2026-11-30): Codex adds their statements to
 // statement-supplements.json ahead of the worker. ISL is fully classified, so its supplements never show on their own.
 export const CONTEST_NAMES = {usatst:'USA TST', rmm:'RMM', usatstst:'USA TSTST', usamo:'USAMO', elmo:'ELMO',
-  chinatst:'China TST', egmo:'EGMO', apmo:'APMO', balkansl:'Balkan MO Shortlist', balticway:'Baltic Way'};
+  chinatst:'China TST', egmo:'EGMO', apmo:'APMO', balkansl:'Balkan MO Shortlist', balticway:'Baltic Way',
+  usemo:'USEMO', allrussia:'All-Russian MO', irantst:'Iran TST', memo:'MEMO', cmo:'Canadian MO'};
 export function withStatementOnlyProblems(problems, statements, contests = Object.keys(CONTEST_NAMES)) {
   const keys = new Set(problems.map(p => p.key));
   const added = [];

@@ -1,8 +1,8 @@
 import {normalize, parseTagInput, selectProblems, validTagIds, problemName, withDifficulty, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261130-slcount';
 import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261130-random';
 import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261130-random';
-import {withStatementOnlyProblems, collectionOptions} from './statement-catalogue.mjs?v=20261130-ahead';
-import {createGridPicker} from './grid-picker.mjs?v=20261130-ahead';
+import {withStatementOnlyProblems, collectionOptions} from './statement-catalogue.mjs?v=20261201-queue';
+import {createGridPicker} from './grid-picker.mjs?v=20261201-queue';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
 
 const START_HREF = location.href; // before render() rewrites the URL: a sign-in link's code is in it

@@ -7159,6 +7159,84 @@
       "sourceLabel": "Official ELMO contest paper",
       "sourceSha256": "b097f9cf15b2df7de4e87e63714721cf23aac199b157a6c8158e0ef260f2170d",
       "verified": "2026-12-01"
+    },
+    "elmo:2017:1": {
+      "text": "Let $a_1,a_2,\\ldots,a_n$ be positive integers with product $P$, where $n$ is an odd positive integer. Prove that\n\n\\[\\gcd(a_1^n+P,a_2^n+P,\\ldots,a_n^n+P)\\leq2\\gcd(a_1,\\ldots,a_n)^n.\\]",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2017.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2017/1",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "1235b3b260433e9fa2b9d4a8cb79fdf89269c1da2e704eac640f76e29747931a",
+      "verified": "2026-12-01"
+    },
+    "elmo:2017:2": {
+      "text": "Let $ABC$ be a triangle with orthocenter $H$, and let $M$ be the midpoint of $\\overline{BC}$. Suppose that $P$ and $Q$ are distinct points on the circle with diameter $\\overline{AH}$, different from $A$, such that $M$ lies on line $PQ$. Prove that the orthocenter of $\\triangle APQ$ lies on the circumcircle of $\\triangle ABC$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2017.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2017/2",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "1235b3b260433e9fa2b9d4a8cb79fdf89269c1da2e704eac640f76e29747931a",
+      "verified": "2026-12-01"
+    },
+    "elmo:2017:3": {
+      "text": "nicκy is drawing kappas in the cells of a square grid. However, he does not want to draw kappas in three consecutive cells (horizontally, vertically, or diagonally). Find all real numbers $d>0$ such that for every positive integer $n$, nicκy can label at least $dn^2$ cells of an $n\\times n$ square.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2017.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2017/3",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "1235b3b260433e9fa2b9d4a8cb79fdf89269c1da2e704eac640f76e29747931a",
+      "verified": "2026-12-01"
+    },
+    "elmo:2017:4": {
+      "text": "An integer $n>2$ is called tasty if for every ordered pair of positive integers $(a,b)$ with $a+b=n$, at least one of $\\frac ab$ and $\\frac ba$ is a terminating decimal. Do there exist infinitely many tasty integers?",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2017.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2017/4",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "1235b3b260433e9fa2b9d4a8cb79fdf89269c1da2e704eac640f76e29747931a",
+      "verified": "2026-12-01"
+    },
+    "elmo:2017:5": {
+      "text": "The edges of $K_{2017}$ are each labelled with $1$, $2$, or $3$ such that any triangle has sum of labels at least $5$. Determine the minimum possible average of all $\\binom{2017}{2}$ labels.\n\n(Here $K_{2017}$ is defined as the complete graph on 2017 vertices, with an edge between every pair of vertices.)",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2017.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2017/5",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "1235b3b260433e9fa2b9d4a8cb79fdf89269c1da2e704eac640f76e29747931a",
+      "verified": "2026-12-01"
+    },
+    "elmo:2017:6": {
+      "text": "Find all functions $f:\\mathbb R\\to\\mathbb R$ such that for all real numbers $a,b,$ and $c$:\n\n(i) If $a+b+c\\geq0$ then $f(a^3)+f(b^3)+f(c^3)\\geq3f(abc)$.\n\n(ii) If $a+b+c\\leq0$ then $f(a^3)+f(b^3)+f(c^3)\\leq3f(abc)$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2017.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "6",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2017/6",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "1235b3b260433e9fa2b9d4a8cb79fdf89269c1da2e704eac640f76e29747931a",
+      "verified": "2026-12-01"
     }
   }
 }

@@ -18291,12 +18291,64 @@
       "verified": "2026-11-15",
       "transcription": "Reworded statement with normalized mathematical notation.",
       "sourcePage": 17
+    },
+    "rmm:2020:SL A2": {
+      "text": "Let $n>1$ be a positive integer and $\\mathcal S$ be the set of $n^{\\text{th}}$ roots of unity. Suppose $P$ is an $n$-variable polynomial with complex coefficients such that for all $a_1,\\ldots,a_n\\in\\mathcal S$, $P(a_1,\\ldots,a_n)=0$ if and only if $a_1,\\ldots,a_n$ are all different. What is the smallest possible degree of $P$?\n\nProposed by Adam Ardeishar and Michael Ren.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2694136p23396136",
+      "post": 1,
+      "author": "ABCDE",
+      "retrieved": "2026-11-17",
+      "verified": "2026-11-17",
+      "sourceYear": 2020,
+      "sourceProblem": "SL A2",
+      "sourceLabel": "Live AoPS original statement; label verified in the contest collection",
+      "archiveRow": 27685,
+      "archivePath": "Contest Collections/International Contests/Romanian Masters of Mathematics Collection/2020 Romanian Master of Mathematics Shortlist/2694136.json",
+      "archiveSourceUrl": "https://datasets-server.huggingface.co/rows?dataset=project-numina%2Faops&config=default&split=train&offset=27685&length=1"
+    },
+    "rmm:2020:SL C2": {
+      "text": "Let $n{}$ be a positive integer, and let $\\mathcal{C}$ be a collection of subsets of $\\{1,2,\\ldots,2^n\\}$ satisfying both of the following conditions:\n\n(1) Every $(2^n-1)$-element subset of $\\{1,2,\\ldots,2^n\\}$ is a member of $\\mathcal{C}$, and\n\n(2) Every non-empty member $C$ of $\\mathcal{C}$ contains an element $c$ such that $C\\setminus\\{c\\}$ is again a member of $\\mathcal{C}$.\n\nDetermine the smallest size $\\mathcal{C}$ may have.\n\nProposed by Serbia, Pavle Martinovic ́.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2937043p26283430",
+      "post": 1,
+      "author": "oVlad",
+      "retrieved": "2026-11-17",
+      "verified": "2026-11-17",
+      "sourceYear": 2020,
+      "sourceProblem": "SL C2",
+      "sourceLabel": "Live AoPS original statement; label verified in the contest collection",
+      "archiveRow": 27689,
+      "archivePath": "Contest Collections/International Contests/Romanian Masters of Mathematics Collection/2020 Romanian Master of Mathematics Shortlist/2937043.json",
+      "archiveSourceUrl": "https://datasets-server.huggingface.co/rows?dataset=project-numina%2Faops&config=default&split=train&offset=27689&length=1"
+    },
+    "rmm:2020:SL N1": {
+      "text": "Determine all pairs of positive integers $(m, n)$ for which there exists a bijective function \\[f : \\mathbb{Z}_m \\times \\mathbb{Z}_n \\to \\mathbb{Z}_m \\times \\mathbb{Z}_n\\]\n\nsuch that the vectors $f(\\mathbf{v}) + \\mathbf{v}$, as $\\mathbf{v}$ runs through all of $\\mathbb{Z}_m \\times \\mathbb{Z}_n$, are pairwise distinct.\n\n(For any integers $a$ and $b$, the vectors $[a, b], [a + m, b]$ and $[a, b + n]$ are treated as equal.)\n\nProposed by Poland, Wojciech Nadara.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2937061p26283571",
+      "post": 1,
+      "author": "oVlad",
+      "retrieved": "2026-11-17",
+      "verified": "2026-11-17",
+      "sourceYear": 2020,
+      "sourceProblem": "SL N1",
+      "sourceLabel": "Live AoPS original statement; label verified in the contest collection",
+      "archiveRow": 27694,
+      "archivePath": "Contest Collections/International Contests/Romanian Masters of Mathematics Collection/2020 Romanian Master of Mathematics Shortlist/2937061.json",
+      "archiveSourceUrl": "https://datasets-server.huggingface.co/rows?dataset=project-numina%2Faops&config=default&split=train&offset=27694&length=1"
+    },
+    "rmm:2019:SL G4": {
+      "text": "Let $\\Omega$ be the circumcircle of acute triangle $ABC$. The source gives two choices defining $D$:\n\nVersion I. Take the midpoint of the minor arc $AB$ on $\\Omega$.\n\nVersion II. Take $D$ on the interior bisector of $\\angle ACB$ with $C,D$ on opposite sides of line $AB$.\n\nIn either version, the circle $\\omega$ centred at $D$ touches $AB$ at $E$ (on segment $AB$ in version II). The tangents to $\\omega$ from $C$ intersect segment $AB$ at $K,L$, with $K$ on $AL$. Let $\\Omega_1$ touch segments $AL,CL$ and touch $\\Omega$ at $M$. Let $\\Omega_2$ touch segments $BK,CK$ and touch $\\Omega$ at $N$. Put $P=LM\\cap KN$. Prove $\\angle KCE=\\angle LCP$.\n\nProposed by Poland.",
+      "kind": "reference",
+      "sourceUrl": "https://artofproblemsolving.com/downloads/printable_post_collections/1205070",
+      "sourceYear": 2019,
+      "sourceProblem": "SL G4",
+      "sourceLabel": "AoPS community shortlist PDF; organizer original unverified (attributed reproduction)",
+      "verified": "2026-11-15",
+      "transcription": "Reworded statement with normalized mathematical notation.",
+      "sourcePage": 2,
+      "sourceCaveat": "Both versions share the original G4 label in the source. The domain for D differs."
     }
   },
-  "pendingKeys": [
-    "rmm:2020:SL A2",
-    "rmm:2020:SL C2",
-    "rmm:2020:SL N1",
-    "rmm:2019:SL G4"
-  ]
+  "pendingKeys": []
 }

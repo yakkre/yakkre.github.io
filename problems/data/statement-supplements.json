@@ -7081,6 +7081,84 @@
       "sourceLabel": "Official ELMO contest paper",
       "sourceSha256": "f947e7549d49d3f68686847ef41d749b131e9251927b5183a78fb5894895a713",
       "verified": "2026-12-01"
+    },
+    "elmo:2018:1": {
+      "text": "Let $n$ be a positive integer. There are $2018n+1$ cities in the Kingdom of Sellke Arabia. King Mark wants to build two-way roads that connect certain pairs of cities such that for each city $C$ and integer $1\\leq i\\leq2018$, there are exactly $n$ cities that are a distance $i$ away from $C$. (The distance between two cities is the least number of roads on any path between the two cities.)\n\nFor which $n$ is it possible for Mark to achieve this?",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2018.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2018/1",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b097f9cf15b2df7de4e87e63714721cf23aac199b157a6c8158e0ef260f2170d",
+      "verified": "2026-12-01"
+    },
+    "elmo:2018:2": {
+      "text": "Consider infinite sequences $a_1,a_2,\\ldots$ of positive integers satisfying $a_1=1$ and\n\n\\[a_n\\mid a_k+a_{k+1}+\\cdots+a_{k+n-1}\\]\n\nfor all positive integers $k$ and $n$. For a given positive integer $m$, find the maximum possible value of $a_{2m}$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2018.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2018/2",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b097f9cf15b2df7de4e87e63714721cf23aac199b157a6c8158e0ef260f2170d",
+      "verified": "2026-12-01"
+    },
+    "elmo:2018:3": {
+      "text": "Let $A$ be a point in the plane, and $\\ell$ a line not passing through $A$. Evan does not have a straightedge, but instead has a special compass which has the ability to draw a circle through three distinct noncollinear points. (The center of the circle is not marked in this process.) Additionally, Evan can mark the intersections between two objects drawn, and can mark an arbitrary point on a given object or on the plane.\n\n(i) Can Evan construct the reflection of $A$ over $\\ell$?\n\n(ii) Can Evan construct the foot of the altitude from $A$ to $\\ell$?\n\nTo construct a point, Evan must have an algorithm which marks the point in finitely many steps.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2018.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2018/3",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b097f9cf15b2df7de4e87e63714721cf23aac199b157a6c8158e0ef260f2170d",
+      "verified": "2026-12-01"
+    },
+    "elmo:2018:4": {
+      "text": "Let $ABC$ be a scalene triangle with orthocenter $H$ and circumcenter $O$. Let $P$ be the midpoint of $AH$ and let $T$ be on line $BC$ with $\\angle TAO=90^\\circ$. Let $X$ be the foot of the altitude from $O$ onto line $PT$. Prove that the midpoint of $PX$ lies on the nine-point circle of $\\triangle ABC$.\n\nThe nine-point circle of $\\triangle ABC$ is the unique circle passing through the following nine points: the midpoint of the sides, the feet of the altitudes, and the midpoints of $AH$, $BH$, and $CH$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2018.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2018/4",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b097f9cf15b2df7de4e87e63714721cf23aac199b157a6c8158e0ef260f2170d",
+      "verified": "2026-12-01"
+    },
+    "elmo:2018:5": {
+      "text": "Let $a_1,a_2,\\ldots,a_m$ be a finite sequence of positive integers. Prove that there exist nonnegative integers $b,c,$ and $N$ such that\n\n\\[\\left\\lfloor\\sum_{i=1}^m\\sqrt{n+a_i}\\right\\rfloor=\\left\\lfloor\\sqrt{bn+c}\\right\\rfloor\\]\n\nholds for all integers $n>N$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2018.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2018/5",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b097f9cf15b2df7de4e87e63714721cf23aac199b157a6c8158e0ef260f2170d",
+      "verified": "2026-12-01"
+    },
+    "elmo:2018:6": {
+      "text": "A windmill is a closed line segment of unit length with a distinguished endpoint, the pivot. Let $S$ be a finite set of $n$ points such that the distance between any two points of $S$ is greater than $c$. A configuration of $n$ windmills is admissible if no two windmills intersect and each point of $S$ is used exactly once as a pivot.\n\nAn admissible configuration of windmills is initially given to Geoff in the plane. In one operation Geoff can rotate any windmill around its pivot, either clockwise or counterclockwise and by any amount, as long as no two windmills intersect during the process. Show that Geoff can reach any other admissible configuration in finitely many operations, where\n\n(i) $c=\\sqrt3$,\n\n(ii) $c=\\sqrt2$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2018.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "6",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2018/6",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b097f9cf15b2df7de4e87e63714721cf23aac199b157a6c8158e0ef260f2170d",
+      "verified": "2026-12-01"
     }
   }
 }

@@ -18803,10 +18803,33 @@
       "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
       "sourceSha256": "2059385766030c750e31f89916a6c8249e77693e0ef5d4dabb04e62dcd4ec46e",
       "verified": "2026-11-30"
+    },
+    "rmm:2016:SL A2": {
+      "text": "Let $p > 3$ be a prime number, and let $F_p$ denote the (finite) set of residue classes modulo $p$.\n\nLet $S_d$ denote the set of $2$-variable polynomials $P(x, y)$ with coefficients in $F_p$, total degree $\\le d$, and satisfying $P(x, y) = P(y,-x-y)$. Show that\n$$|S_d| = p^{\\lceil (d+1)(d+2)/6 \\rceil}.$$\n\nThe total degree of a $2$-variable polynomial $P(x, y)$ is the largest value of $i + j$ among monomials $x^iy^j$ appearing in $P$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1868896p12670896",
+      "post": 1,
+      "author": "parmenides51",
+      "retrieved": "2026-12-01",
+      "verified": "2026-12-01",
+      "sourceYear": 2016,
+      "sourceProblem": "SL A2",
+      "sourceLabel": "Live AoPS original statement; label verified in the contest collection",
+      "postDate": "2019-07-04"
+    },
+    "rmm:2016:SL N1": {
+      "text": "Determine all integers $n \\ge 3$ whose decimal expansion has less than $20$ digits, such that every quadratic non-residue modulo $n$ is a primitive root modulo $n$.\n\nAn integer $a$ is a quadratic non-residue modulo $n$, if there is no integer $b$ such that $a - b^2$ is divisible by $n$. An integer $a$ is a primitive root modulo $n$, if for every integer $b$ relatively prime to $n$ there is a positive integer $k$ such that $a^k - b$ is divisible by $n$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1868860p12670517",
+      "post": 1,
+      "author": "parmenides51",
+      "retrieved": "2026-12-01",
+      "verified": "2026-12-01",
+      "sourceYear": 2016,
+      "sourceProblem": "SL N1",
+      "sourceLabel": "Live AoPS original statement; label verified in the contest collection",
+      "postDate": "2019-07-04"
     }
   },
-  "pendingKeys": [
-    "rmm:2016:SL A2",
-    "rmm:2016:SL N1"
-  ]
+  "pendingKeys": []
 }

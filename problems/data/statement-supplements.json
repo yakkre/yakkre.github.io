@@ -7536,6 +7536,84 @@
       "sourceLabel": "Official ELMO contest paper",
       "sourceSha256": "324fe94081748d3ffa820683ffd9d44d1c37e64fd57ee95d3624f8e763df204d",
       "verified": "2026-12-01"
+    },
+    "elmo:2012:1": {
+      "text": "In acute triangle $ABC$, let $D,E,F$ denote the feet of the altitudes from $A,B,C$, respectively, and let $\\omega$ be the circumcircle of $\\triangle AEF$. Let $\\omega_1$ and $\\omega_2$ be the circles through $D$ tangent to $\\omega$ at $E$ and $F$, respectively. Show that $\\omega_1$ and $\\omega_2$ meet at a point $P$ on $BC$ other than $D$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2012.pdf",
+      "sourceYear": 2012,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2012/1",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b5ba03a52e2df3a112b438e9c0617eda60ea001b87701e2b805f14593a50ad81",
+      "verified": "2026-12-01"
+    },
+    "elmo:2012:2": {
+      "text": "Find all ordered pairs of positive integers $(m,n)$ for which there exists a set $C=\\{c_1,\\ldots,c_k\\}$ ($k\\geq1$) of colors and an assignment of colors to each of the $mn$ unit squares of a $m\\times n$ grid such that for every color $c_i\\in C$ and unit square $S$ of color $c_i$, exactly two direct (non-diagonal) neighbors of $S$ have color $c_i$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2012.pdf",
+      "sourceYear": 2012,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2012/2",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b5ba03a52e2df3a112b438e9c0617eda60ea001b87701e2b805f14593a50ad81",
+      "verified": "2026-12-01"
+    },
+    "elmo:2012:3": {
+      "text": "Let $f,g$ be polynomials with complex coefficients such that $\\gcd(\\deg f,\\deg g)=1$. Suppose that there exist polynomials $P(x,y)$ and $Q(x,y)$ with complex coefficients such that $f(x)+g(y)=P(x,y)Q(x,y)$. Show that one of $P$ and $Q$ must be constant.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2012.pdf",
+      "sourceYear": 2012,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourcePage": 1,
+      "sourceSection": "ELMO 2012/3",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b5ba03a52e2df3a112b438e9c0617eda60ea001b87701e2b805f14593a50ad81",
+      "verified": "2026-12-01"
+    },
+    "elmo:2012:4": {
+      "text": "Let $a_0,b_0$ be positive integers, and define $a_{i+1}=a_i+\\lfloor\\sqrt{b_i}\\rfloor$ and $b_{i+1}=b_i+\\lfloor\\sqrt{a_i}\\rfloor$ for all $i\\geq0$. Show that there exists a positive integer $n$ such that $a_n=b_n$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2012.pdf",
+      "sourceYear": 2012,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2012/4",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b5ba03a52e2df3a112b438e9c0617eda60ea001b87701e2b805f14593a50ad81",
+      "verified": "2026-12-01"
+    },
+    "elmo:2012:5": {
+      "text": "Let $ABC$ be an acute triangle with $AB<AC$, and let $D$ and $E$ be points on side $BC$ such that $BD=CE$ and $D$ lies between $B$ and $E$. Suppose there exists a point $P$ inside $ABC$ such that $PD\\parallel AE$ and $\\angle PAB=\\angle EAC$. Prove that $\\angle PBA=\\angle PCA$.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2012.pdf",
+      "sourceYear": 2012,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2012/5",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b5ba03a52e2df3a112b438e9c0617eda60ea001b87701e2b805f14593a50ad81",
+      "verified": "2026-12-01"
+    },
+    "elmo:2012:6": {
+      "text": "A diabolical combination lock has $n$ dials (each with $c$ possible states), where $n,c>1$. The dials are initially set to states $d_1,d_2,\\ldots,d_n$, where $0\\leq d_i\\leq c-1$ for each $1\\leq i\\leq n$. Unfortunately, the actual states of the dials (the $d_i$’s) are concealed, and the initial settings of the dials are also unknown. On a given turn, one may advance each dial by an integer amount $c_i$ ($0\\leq c_i\\leq c-1$), so that every dial is now in a state $d_i^{\\prime}\\equiv d_i+c_i\\pmod c$ with $0\\leq d_i^{\\prime}\\leq c-1$. After each turn, the lock opens if and only if all of the dials are set to the zero state; otherwise, the lock selects a random integer $k$ and cyclically shifts the $d_i$’s by $k$ (so that for every $i$, $d_i$ is replaced by $d_{i-k}$, where indices are taken modulo $n$).\n\nShow that the lock can always be opened, regardless of the choices of the initial configuration and the choices of $k$ (which may vary from turn to turn), if and only if $n$ and $c$ are powers of the same prime.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2012.pdf",
+      "sourceYear": 2012,
+      "sourceProblem": "6",
+      "sourceFormat": "pdf",
+      "sourcePage": 2,
+      "sourceSection": "ELMO 2012/6",
+      "sourceLabel": "Official ELMO contest paper",
+      "sourceSha256": "b5ba03a52e2df3a112b438e9c0617eda60ea001b87701e2b805f14593a50ad81",
+      "verified": "2026-12-01"
     }
   }
 }

@@ -1,4 +1,4 @@
-import {statementHeading} from './blind-core.mjs?v=20261130-random';
+import {statementHeading} from './blind-core.mjs?v=20261201-elmo';
 
 let statementsPromise, mathPromise, currentKey, currentTitle;
 export function loadStatementSources() {

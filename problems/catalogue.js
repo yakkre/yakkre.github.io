@@ -1,6 +1,6 @@
-import {normalize, parseTagInput, selectProblems, validTagIds, problemName, withDifficulty, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261201-elmo';
-import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261201-elmo';
-import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261201-elmo';
+import {normalize, parseTagInput, selectProblems, validTagIds, problemName, withDifficulty, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261202-chinatst';
+import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261202-chinatst';
+import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261202-chinatst';
 import {withStatementOnlyProblems, collectionOptions} from './statement-catalogue.mjs?v=20261201-queue';
 import {createGridPicker} from './grid-picker.mjs?v=20261201-queue';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
@@ -10,7 +10,7 @@ const $ = id => document.getElementById(id);
 const PAGE_SIZE = 50;
 const SUBJECTS = {A:'Algebra', C:'Combinatorics', N:'Number theory', G:'Geometry'};
 const STATUS = {live:'Live forum checked', archive:'Archived forum checked', pending:'Forum check pending'};
-const CONTESTS = {isl:'IMO Shortlist', rmm:'RMM', usatst:'USA TST', usatstst:'USA TSTST', usamo:'USAMO', elmo:'ELMO'};
+const CONTESTS = {isl:'IMO Shortlist', rmm:'RMM', usatst:'USA TST', usatstst:'USA TSTST', usamo:'USAMO', elmo:'ELMO', chinatst:'China TST'};
 const FIELDS = [['search','query'],['contest','contest'],['subject','subject'],['evidence','evidence'],['difficulty','difficulty'],['done','done'],['from-year','from'],['to-year','to']];
 const DONE = {yes:'Marked done', no:'Not done yet', due:'Due to revisit'};
 let data, tags, filters, page = 1, progress = null, view = 'list', currentColl = '', sharedId = '', sharedCache = null;
@@ -183,6 +183,12 @@ function problemRow(result) {
       if (route.status && route.status !== 'Reviewed') classification.append(node('p','sub',route.status));
     }
   } else classification.append(node('p', null, p.explanation));
+  // The full step-by-step route (scripts/walkthroughs.py), folded away so the short method line stays readable.
+  if (p.walkthrough) {
+    const route = node('details', 'walkthrough');
+    route.append(node('summary', null, 'Show the full route'), node('p', null, p.walkthrough));
+    classification.append(route);
+  }
   const detail = node('details'), research = node('div', 'research');
   detail.append(node('summary', null, 'Research notes & caveats'));
   research.append(node('p', null, `${p.evidence}${p.confidence ? ` · Confidence: ${p.confidence}` : ''}`), node('p', null, p.notes));
@@ -1239,7 +1245,7 @@ function setupProblemView() {
 
 async function setupProgress() {
   try {
-    const {createProgress} = await import('./progress.mjs?v=20261201-elmo');
+    const {createProgress} = await import('./progress.mjs?v=20261202-chinatst');
     progress = createProgress({startHref: START_HREF, validKeys: new Set(data.problems.map(p => p.key)), onChange: () => { renderProgress(); render(); notebook?.refresh(); }});
     $('signin-form').addEventListener('submit', async e => {
       e.preventDefault(); const b = e.submitter || e.target.querySelector('button'); b.disabled = true;
@@ -1316,7 +1322,7 @@ async function start() {
     });
     await setupProgress();
     try {
-      const {createNotebook} = await import('./notebook.mjs?v=20261201-elmo');
+      const {createNotebook} = await import('./notebook.mjs?v=20261202-chinatst');
       const keys = new Set(data.problems.map(p => p.key)), byKey = new Map(data.problems.map(p => [p.key, p]));
       notebook = createNotebook({store: progress, has: k => keys.has(k), hrefFor: k => entryUrl(byKey.get(k)), open: k => openProblem(byKey.get(k))});
     } catch (error) { console.error('Notebook unavailable:', error); }

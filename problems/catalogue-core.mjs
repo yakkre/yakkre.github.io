@@ -10,6 +10,7 @@ export function problemName(problem) {
     : problem.contest === 'usatstst' ? 'USA TSTST'
     : problem.contest === 'usamo' ? 'USAMO'
     : problem.contest === 'elmo' ? 'ELMO'
+    : problem.contest === 'chinatst' ? 'China TST'
     : problem.contestName || problem.contest;
   const displayId = rmmShortlist ? String(problem.id).replace(/^SL\s+/i, '') : problem.id;
   return `${problem.year} ${collection} ${displayId}`;
@@ -80,10 +81,15 @@ export function withDifficulty(problems, mohs) {
 }
 
 // ---- "Add by name": turn text like "2019 ISL C6, USAMO 2021/3, TSTST 2019 P4" into catalogue keys.
-const CONTEST_WORDS = [[/\b(?:usa\s*)?tstst\b/, 'usatstst'], [/\busa\s*tst\b|\busatst\b|\btst\b/, 'usatst'], [/\busamo\b/, 'usamo'], [/\belmo\b/, 'elmo'],
+const CONTEST_WORDS = [[/\bchina\s*tst\b|\bctst\b/, 'chinatst'], [/\b(?:usa\s*)?tstst\b/, 'usatstst'], [/\busa\s*tst\b|\busatst\b|\btst\b/, 'usatst'], [/\busamo\b/, 'usamo'], [/\belmo\b/, 'elmo'],
   [/\brmm\b/, 'rmm'], [/\bisl\b|\bimo\s*sl\b|\bshortlist\b|\bimo\s*shortlist\b/, 'isl']];
 export function parseProblemList(text, problems) {
   const index = new Map(problems.map(p => [`${p.contest}|${p.year}|${normalize(p.id).replace(/\s+/g, '')}`, p.key]));
+  // China TST ids are 'T1 P5': also accept the bare problem number (unique in a year) and 'T1 5' (the 'p' is stripped below).
+  for (const p of problems) {
+    const m = p.contest === 'chinatst' && String(p.id).match(/^T(\d+) P(\d+)$/);
+    if (m) for (const id of [m[2], `t${m[1]}${m[2]}`]) index.set(`chinatst|${p.year}|${id}`, p.key);
+  }
   const keys = [], missing = [];
   for (const raw of String(text ?? '').split(/[,;\n]+/)) {
     const item = raw.trim(); if (!item) continue;

@@ -36,10 +36,17 @@ export function collectionOptions(problems, names = {}) {
   const options = new Map();
   for (const p of problems) {
     if (!options.has(p.contest)) options.set(p.contest, {id:p.contest,
-      label:names[p.contest] || p.contestName || p.contest, count:0});
-    options.get(p.contest).count++;
+      label:names[p.contest] || p.contestName || p.contest, count:0, classified:0});
+    const o = options.get(p.contest);
+    options.set(p.contest, {...o, count:o.count + 1, classified:o.classified + (p.statementOnly ? 0 : 1)});
   }
   return [...options.values()];
+}
+
+// Whole-catalogue counts for the one-line summary at the top of the page.
+export function catalogueTotals(options) {
+  return {problems:options.reduce((n, o) => n + o.count, 0), contests:options.length,
+    classified:options.reduce((n, o) => n + o.classified, 0)};
 }
 
 export function matchingCollections(options, query) {

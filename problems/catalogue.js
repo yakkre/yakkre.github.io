@@ -1,8 +1,8 @@
 import {normalize, parseTagInput, selectProblems, validTagIds, problemName, withDifficulty, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261202-chinatst';
 import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261202-chinatst';
 import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261202-chinatst';
-import {withStatementOnlyProblems, collectionOptions} from './statement-catalogue.mjs?v=20261201-queue';
-import {createGridPicker} from './grid-picker.mjs?v=20261201-queue';
+import {withStatementOnlyProblems, collectionOptions, catalogueTotals} from './statement-catalogue.mjs?v=20261207-summary';
+import {createGridPicker} from './grid-picker.mjs?v=20261207-summary';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
 
 const START_HREF = location.href; // before render() rewrites the URL: a sign-in link's code is in it
@@ -295,11 +295,29 @@ async function copyUrl(url, b) {
   catch { b.textContent = 'Copy from address bar'; }
   setTimeout(() => b.textContent = text, 2000);
 }
-function renderCoverage() {
-  const c = $('coverage-content'); c.append(node('p', null, data.scope));
+function contestTable(options) {
+  const table = node('table', 'contest-table'), head = node('tr'), body = node('tbody');
+  for (const h of ['Contest', 'Problems', 'Classified']) head.append(node('th', null, h));
+  for (const o of options) {
+    const tr = node('tr'), name = node('td'), b = node('button', 'link-button', o.label);
+    b.type = 'button'; b.dataset.contest = o.id; b.title = `Show only ${o.label}`; name.append(b);
+    tr.append(name, node('td', 'num', o.count.toLocaleString('en')),
+      node('td', 'num', o.classified === o.count ? 'all' : o.classified ? o.classified.toLocaleString('en') : '—'));
+    body.append(tr);
+  }
+  const thead = node('thead'); thead.append(head); table.append(thead, body);
+  table.addEventListener('click', e => {
+    const b = e.target.closest('[data-contest]'); if (!b) return;
+    $('coverage-dialog').close(); view = view === 'grid' ? 'grid' : 'list'; update({contest:b.dataset.contest, problem:''});
+  });
+  return table;
+}
+function openCoverage() { const d = $('coverage-dialog'); if (!d.open) d.showModal(); d.scrollTop = 0; }
+function renderCoverage(options) {
+  // The per-contest counts come first: the summary line's "N contests" opens this dialog.
+  const c = $('coverage-content'); c.append(node('h3', null, 'Contests'), contestTable(options), node('p', null, data.scope));
   const waiting = data.problems.filter(p => p.statementOnly).length;
-  if (waiting) c.append(node('p', null, `${waiting} additional verified statements are available without method tags. Classification and proof review are still pending for these entries.`));
-  for (const s of data.snapshots || []) if (s.count != null) c.append(node('p', null, `${CONTESTS[s.contest] || s.contest}: ${s.count} entries`));
+  if (waiting) c.append(node('p', null, `${waiting.toLocaleString('en')} additional verified statements are available without method tags. Classification and proof review are still pending for these entries.`));
   for (const x of data.coverage) c.append(node('h3', null, x.title), node('p', null, x.text));
   c.append(node('h3', null, 'Difficulty estimates'), node('p', null, 'Every difficulty shown is an estimate. ISL: the problem’s position in its subject list that year, adjusted by era. USAMO, USA TSTST 2014–2020 and USA TST 2014–2021: Evan Chen’s MOHS ratings (web.evanchen.cc), mapped 0–10M → 1, 15–20M → 2, 25–30M → 3, 35–40M → 4, 45M+ → 5. Other USAMO, TST, TSTST and RMM papers: the problem’s place in its day (first, second or third problem → 2, 3, 4). These are rough guides, not judgements of the solutions.'));
   c.append(node('h3', null, 'Forum checks'), node('p', null, 'Each classified problem was checked against its forum thread: live (the current AoPS thread), archived (a saved copy) or still pending. A check records that the review was done, not that every forum proof is correct. The “Forum check” filter is under “More filters”.'));
@@ -1114,7 +1132,7 @@ function openGuide(section) {
 function guideAction(action) {
   $('guide-dialog').close();
   if (action === 'random') randomProblem();
-  else if (action === 'coverage') $('coverage-dialog').showModal();
+  else if (action === 'coverage') openCoverage();
   else if (action === 'grid' || action === 'collections') {
     view = action; currentColl = ''; sharedId = ''; practiceId = ''; filters.problem = '';
     if (action === 'collections') { selecting = false; selected.clear(); }
@@ -1264,7 +1282,6 @@ async function start() {
   try {
     const response = await fetch('./data/catalogue.json', {cache:'no-cache'}); if (!response.ok) throw new Error(`HTTP ${response.status}`);
     data = await response.json();
-    const classifiedCount = data.problems.length;
     try {
       const sources = await loadStatementSources();
       data.problems = withStatementOnlyProblems(data.problems, sources.statements);
@@ -1278,9 +1295,12 @@ async function start() {
     const contestSelect = $('contest');
     contestSelect.replaceChildren(new Option('All',''), ...options.map(o => new Option(o.label,o.id)));
     tags = new Map(data.taxonomy.map(t => [t.id, t])); filters = readFilters();
+    const totals = catalogueTotals(options);
     $('tag-total').textContent = data.taxonomy.length;
-    $('total-stat').textContent = `${data.problems.length.toLocaleString()} problems (${options.map(o => `${o.label} ${o.count}`).join(', ')})${data.problems.length > classifiedCount ? ` · ${(data.problems.length-classifiedCount).toLocaleString()} awaiting classification` : ''}`;
-    $('updated').textContent = 'snapshot ' + new Intl.DateTimeFormat('en', {dateStyle:'medium', timeZone:'UTC'}).format(new Date(data.updated));
+    $('total-stat').textContent = `${totals.problems.toLocaleString('en')} problems`;
+    $('contests-open').textContent = `${totals.contests} contest${totals.contests === 1 ? '' : 's'}`;
+    $('classified-stat').textContent = totals.classified === totals.problems ? 'all classified' : `${totals.classified.toLocaleString('en')} classified`;
+    $('updated').textContent = 'updated ' + new Intl.DateTimeFormat('en', {dateStyle:'medium', timeZone:'UTC'}).format(new Date(data.updated));
     const years = [...new Set(data.problems.map(p => p.year))].sort((a,b) => b - a);
     for (const id of ['from-year','to-year']) for (const year of years) { const o = node('option', null, year); o.value = year; $(id).append(o); }
     // Keep a valid boundary year from the URL even if the snapshot has no entries in that year.
@@ -1288,7 +1308,7 @@ async function start() {
       if (/^\d{4}$/.test(filters[key])) { const o = node('option', null, filters[key]); o.value = filters[key]; $(id).append(o); } else filters[key] = '';
     }
     if (matchMedia('(max-width: 860px)').matches) $('filters').open = false;
-    syncControls(); renderCoverage();
+    syncControls(); renderCoverage(options);
     $('blind').checked = blindOn(); $('blind').addEventListener('change', () => setBlind($('blind').checked));
     for (const [id,key] of FIELDS) $(id).addEventListener(id === 'search' ? 'input' : 'change', () => { filters[key] = $(id).value; filters.problem = ''; page = 1; render(); });
     $('tag-search').addEventListener('input', renderTags);
@@ -1304,7 +1324,8 @@ async function start() {
     $('random').addEventListener('click', randomProblem);
     setupTimer();
     $('copy-link').addEventListener('click', e => copyUrl(location.href, e.currentTarget));
-    $('coverage-open').addEventListener('click', () => $('coverage-dialog').showModal());
+    $('coverage-open').addEventListener('click', () => openCoverage());
+    $('contests-open').addEventListener('click', () => openCoverage());
     $('coverage-close').addEventListener('click', () => $('coverage-dialog').close());
     setupGuide();
     readView();

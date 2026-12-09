@@ -9,8 +9,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Olympiad problems classified by solution method, including synthetic and analytic geometry routes, with source links.">
   <title>Problems by method · raindrops</title>
-  <link rel="stylesheet" href="./catalogue.css?v=20261207-summary">
-  <script type="module" src="./catalogue.js?v=20261207-summary"></script>
+  <link rel="stylesheet" href="./catalogue.css?v=20261209-names">
+  <script type="module" src="./catalogue.js?v=20261209-iran"></script>
 </head>
 <body>
   <a class="skip" href="#results">Skip to results</a>
@@ -66,15 +66,24 @@
         <button id="filters-collapse" class="filters-collapse" type="button" aria-expanded="true" aria-controls="filters" title="Hide the filters"><span aria-hidden="true">«</span><span class="sr-only">Hide filters</span></button>
         <button id="filters-rail" class="filters-rail-label" type="button" tabindex="-1" aria-hidden="true">Filters</button>
         <div class="filters-body">
+          <div class="field">
+            <span id="contest-label">Contests</span>
+            <details id="contest-picker" class="multi-select">
+              <summary aria-describedby="contest-label"><span id="contest-summary">All</span></summary>
+              <fieldset class="multi-panel" aria-labelledby="contest-label">
+                <div id="contest-options" class="multi-options"></div>
+                <p class="multi-foot"><span class="help">Tick one or more</span><button type="button" id="contest-clear" class="link-button" hidden>Clear</button></p>
+              </fieldset>
+            </details>
+          </div>
           <div class="row2">
-            <label>Collection<select id="contest"><option value="">All</option><option value="isl">IMO Shortlist</option><option value="rmm">RMM</option><option value="usatst">USA TST</option><option value="usatstst">USA TSTST</option><option value="usamo">USAMO</option><option value="elmo">ELMO</option><option value="chinatst">China TST</option></select></label>
             <label>Subject<select id="subject"><option value="">All</option><option value="A">Algebra</option><option value="C">Combinatorics</option><option value="N">Number theory</option><option value="G">Geometry</option></select></label>
+            <label>Difficulty<select id="difficulty"><option value="">Any</option><option value="1">1 – easiest</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5 – hardest</option><option value="none">Not estimated</option></select></label>
           </div>
           <div class="row2">
             <label>From<select id="from-year"><option value="">Any</option></select></label>
             <label>To<select id="to-year"><option value="">Any</option></select></label>
           </div>
-          <label>Difficulty<select id="difficulty"><option value="">Any</option><option value="1">1 – easiest</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5 – hardest</option><option value="none">Not estimated</option></select></label>
           <label class="check"><input type="checkbox" id="blind"> Hide source of random problems <span class="help">Random won’t show where the problem is from until you press Show source</span></label>
           <label>Your progress<select id="done"><option value="">All</option><option value="no">Not done yet</option><option value="yes">Marked done</option><option value="due">Due to revisit</option></select></label>
           <fieldset class="methods">
@@ -154,8 +163,8 @@
     <h3 id="g-find">Finding problems</h3>
     <ul>
       <li><strong>Methods:</strong> every problem is tagged by the methods its solutions use. Pick tags in the <span class="ui">Methods</span> list in the filters (type a name or a number to find one). <span class="ui">All selected (AND)</span> needs every tag; <span class="ui">Any selected (OR)</span> needs one. Clicking a tag on any problem also filters by it.</li>
-      <li><strong>Search:</strong> problem names (“2019 C6”, “USAMO 2021”), method names or words from the classification.</li>
-      <li><strong>Filters:</strong> contest, subject, years, difficulty (a rough 1–5 estimate; see Coverage &amp; caveats) and your progress (not done, done, or due to revisit).</li>
+      <li><strong>Search:</strong> problem names (“2019 C6”, “USAMO 2021”, “IMO 2005 P1”), method names or words from the classification. Shortlist problems that were set at the IMO carry an <span class="ui">IMO</span> tag.</li>
+      <li><strong>Filters:</strong> one or more contests, subject, years, difficulty (a rough 1–5 estimate; see Coverage &amp; caveats) and your progress (not done, done, or due to revisit).</li>
       <li><span class="ui">Random problem</span> opens a problem that matches your filters, preferring ones you haven’t done. <span class="ui">Copy search link</span> saves the current search as a link.</li>
     </ul>
     <p class="guide-try"><button type="button" data-guide="random">Try a random problem</button></p>

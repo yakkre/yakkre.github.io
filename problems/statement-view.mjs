@@ -1,4 +1,4 @@
-import {statementHeading} from './blind-core.mjs?v=20261202-chinatst';
+import {statementHeading} from './blind-core.mjs?v=20261209-iran';
 
 let statementsPromise, mathPromise, currentKey, currentTitle;
 export function loadStatementSources() {

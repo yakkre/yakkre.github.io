@@ -2,7 +2,7 @@
 // Random doesn't show where it's from (contest, year, number, subject) until "Show source" is pressed. The number
 // also tells how hard a problem is, so hiding the source hides the difficulty too. Problems opened any other way
 // (list, grid, collections) show everything: their name was already on screen.
-import {problemName} from './catalogue-core.mjs?v=20261202-chinatst';
+import {problemName} from './catalogue-core.mjs?v=20261209-iran';
 
 export const HIDDEN_NAME = 'Hidden problem';
 export const readBlindFlag = value => value === '1';

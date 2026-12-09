@@ -1,6 +1,6 @@
-import {normalize, parseTagInput, selectProblems, validTagIds, problemName, withDifficulty, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261202-chinatst';
-import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261202-chinatst';
-import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261202-chinatst';
+import {normalize, parseTagInput, selectProblems, validTagIds, validContests, problemName, withDifficulty, withImo, imoLabel, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261209-iran';
+import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261209-iran';
+import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261209-iran';
 import {withStatementOnlyProblems, collectionOptions, catalogueTotals} from './statement-catalogue.mjs?v=20261207-summary';
 import {createGridPicker} from './grid-picker.mjs?v=20261207-summary';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
@@ -11,7 +11,7 @@ const PAGE_SIZE = 50;
 const SUBJECTS = {A:'Algebra', C:'Combinatorics', N:'Number theory', G:'Geometry'};
 const STATUS = {live:'Live forum checked', archive:'Archived forum checked', pending:'Forum check pending'};
 const CONTESTS = {isl:'IMO Shortlist', rmm:'RMM', usatst:'USA TST', usatstst:'USA TSTST', usamo:'USAMO', elmo:'ELMO', chinatst:'China TST'};
-const FIELDS = [['search','query'],['contest','contest'],['subject','subject'],['evidence','evidence'],['difficulty','difficulty'],['done','done'],['from-year','from'],['to-year','to']];
+const FIELDS = [['search','query'],['subject','subject'],['evidence','evidence'],['difficulty','difficulty'],['done','done'],['from-year','from'],['to-year','to']];
 const DONE = {yes:'Marked done', no:'Not done yet', due:'Due to revisit'};
 let data, tags, filters, page = 1, progress = null, view = 'list', currentColl = '', sharedId = '', sharedCache = null;
 let selecting = false, selectNote = '', lastResults = [];
@@ -47,14 +47,14 @@ function sourceLink(label, url) {
   return a;
 }
 const shorten = label => label.replace(/^[ACNG]: /, '');
-const emptyFilters = () => ({query:'', contest:'', subject:'', from:'', to:'', evidence:'', difficulty:'', done:'', tags:[], mode:'AND', problem:''});
+const emptyFilters = () => ({query:'', contest:[], subject:'', from:'', to:'', evidence:'', difficulty:'', done:'', tags:[], mode:'AND', problem:''});
 
 function readFilters() {
   const q = new URLSearchParams(location.search);
   // ?r= is a random problem whose source is hidden (its key scrambled); ?problem= wins if both are there.
   const known = key => data.problems.some(p => p.key === key), r = q.get('problem') ? '' : unscrambleKey(q.get('r'));
   randomKey = known(r) ? r : '';
-  return {query:q.get('q')||'', contest:Object.keys(CONTESTS).includes(q.get('contest'))?q.get('contest'):'',
+  return {query:q.get('q')||'', contest:validContests(q.get('contest'), Object.keys(CONTESTS)),
     subject:Object.hasOwn(SUBJECTS,q.get('subject'))?q.get('subject'):'',
     evidence:['live','archive','pending'].includes(q.get('evidence'))?q.get('evidence'):'',
     difficulty:['1','2','3','4','5','none'].includes(q.get('difficulty'))?q.get('difficulty'):'',
@@ -66,12 +66,12 @@ function readFilters() {
 function searchUrl(override={}) {
   const f = {...filters, ...override}, q = new URLSearchParams();
   const scramble = !('problem' in override) && (override.view ?? view) === 'list' && keyHidden(f.problem);
-  for (const [key,val] of Object.entries({q:f.query, contest:f.contest, subject:f.subject, evidence:f.evidence, difficulty:f.difficulty, done:f.done, from:f.from, to:f.to, problem:scramble ? '' : f.problem})) if (val) q.set(key, val);
+  for (const [key,val] of Object.entries({q:f.query, contest:f.contest.join(','), subject:f.subject, evidence:f.evidence, difficulty:f.difficulty, done:f.done, from:f.from, to:f.to, problem:scramble ? '' : f.problem})) if (val) q.set(key, val);
   if (scramble) q.set('r', scrambleKey(f.problem));
   if (f.tags.length) q.set('tags', f.tags.join(','));
   const v = override.view ?? view;
   if (v !== 'list') q.set('view', v);
-  if (v === 'grid') q.set('grid', filters.contest || gridContest);
+  if (v === 'grid') q.set('grid', gridFor());
   if (v === 'collections' && (override.c ?? currentColl)) q.set('c', override.c ?? currentColl);
   if (v === 'collections' && (override.shared ?? sharedId)) q.set('shared', override.shared ?? sharedId);
   if (f.mode === 'OR') q.set('mode', 'OR');
@@ -79,12 +79,35 @@ function searchUrl(override={}) {
   return location.pathname + (q.size ? '?' + q : '');
 }
 const entryUrl = p => searchUrl({...emptyFilters(), problem:p.key, view:'list'});
-const filtersActive = f => !!(f.query || f.contest || f.subject || f.from || f.to || f.evidence || f.difficulty || f.done || f.tags.length);
+const filtersActive = f => !!(f.query || f.contest.length || f.subject || f.from || f.to || f.evidence || f.difficulty || f.done || f.tags.length);
 
 function syncControls() {
   if (filters.evidence) $('more-filters').open = true;
   for (const [id,key] of FIELDS) $(id).value = filters[key];
+  syncContests();
   document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === filters.mode)));
+}
+// Contest filter: a checklist that opens under its summary ("All", one name, or "3 contests").
+function contestChecks(options, ticked) {
+  return options.map(o => {
+    const cb = node('input'); cb.type = 'checkbox'; cb.value = o.id; cb.checked = ticked.includes(o.id);
+    const l = node('label', 'check'); l.append(cb, ` ${o.label}`); return l;
+  });
+}
+function setupContests(options) {
+  $('contest-options').replaceChildren(...contestChecks(options, []));
+  $('contest-options').addEventListener('change', () => {
+    const ticked = [...$('contest-options').querySelectorAll('input:checked')].map(cb => cb.value);
+    update({contest:ticked, problem:''});
+  });
+  $('contest-clear').addEventListener('click', () => update({contest:[], problem:''}));
+}
+function syncContests() {
+  const ids = filters.contest;
+  for (const cb of $('contest-options').querySelectorAll('input')) cb.checked = ids.includes(cb.value);
+  $('contest-summary').textContent = !ids.length ? 'All' : ids.length === 1 ? CONTESTS[ids[0]] : `${ids.length} contests`;
+  $('contest-picker').title = ids.map(id => CONTESTS[id]).join(', ');
+  $('contest-clear').hidden = !ids.length;
 }
 function update(changes) { Object.assign(filters, changes); page = 1; syncControls(); render(); }
 function toggleTag(id) {
@@ -122,7 +145,7 @@ function renderActive() {
   const chip = (text, clear) => chips.push(button('chip', `${text} ×`, clear, `Remove: ${text}`));
   if (filters.problem) { const p = data.problems.find(p => p.key === filters.problem); chip(`Entry: ${displayName(p, sourceHidden(p))}`, () => update({problem:''})); }
   if (filters.query) chip(`“${filters.query}”`, () => update({query:''}));
-  if (filters.contest) chip(CONTESTS[filters.contest], () => update({contest:''}));
+  for (const id of filters.contest) chip(CONTESTS[id], () => update({contest:filters.contest.filter(x => x !== id)}));
   if (filters.subject) chip(SUBJECTS[filters.subject], () => update({subject:''}));
   if (filters.from || filters.to) chip(`Years ${filters.from || '…'}–${filters.to || '…'}`, () => update({from:'', to:''}));
   if (filters.evidence) chip(STATUS[filters.evidence], () => update({evidence:''}));
@@ -164,6 +187,7 @@ function problemRow(result) {
   const rv = progress?.revisitOn(p.key);
   if (rv) { const due = rv <= todayStr(), t = node('span', `revisit-tag${due ? ' due' : ''}`, due ? 'Revisit due' : `Revisit ${shortDate(rv)}`); t.title = `You planned to come back to this on ${shortDate(rv)}`; head.append(t); }
   if (!hidden) head.append(node('span', 'sub', `${CONTESTS[p.contest] || p.contestName}${p.section && !['Shortlist','Contest'].includes(p.section) ? ` ${p.section}` : ''}${p.subject ? ` · ${SUBJECTS[p.subject] || p.subject}` : ''}`));
+  if (!hidden && p.imo) { const t = node('span', 'imo-tag', imoLabel(p)); t.title = `Set at the IMO as ${imoLabel(p).replace(/^IMO (\d+) P(\d)$/, 'Problem $2 of IMO $1')}`; head.append(t); }
   if (filters.tags.length) head.append(node('span', 'sub match', `${result.primary ? 'Primary match' : 'Additional match'} · ${result.hits}/${filters.tags.length}`));
   const primary = cell('c-method');
   if (p.geometry) {
@@ -308,7 +332,7 @@ function contestTable(options) {
   const thead = node('thead'); thead.append(head); table.append(thead, body);
   table.addEventListener('click', e => {
     const b = e.target.closest('[data-contest]'); if (!b) return;
-    $('coverage-dialog').close(); view = view === 'grid' ? 'grid' : 'list'; update({contest:b.dataset.contest, problem:''});
+    $('coverage-dialog').close(); view = view === 'grid' ? 'grid' : 'list'; update({contest:[b.dataset.contest], problem:''});
   });
   return table;
 }
@@ -344,10 +368,12 @@ function setMenu(open) {
 }
 // Grid of every available problem in one collection: a row per year, green when done, blue when not.
 let gridContest = 'isl';
+// The grid shows one contest: the one picked in the grid, unless the contest filter leaves it out.
+const gridFor = () => filters.contest.length && !filters.contest.includes(gridContest) ? filters.contest[0] : gridContest;
 const idOrder = id => { const m = String(id).match(/^(\D*)(\d+)/); return m ? [m[1], Number(m[2])] : [String(id), 0]; };
 // matches: keys selected by the current filters (highlighted), or null when no filter is active.
 function renderGrid(matches) {
-  if (filters.contest) gridContest = filters.contest;
+  gridContest = gridFor();
   const isDone = key => !!progress?.isDone(key);
   gridPicker?.setSelected(gridContest);
   const probs = data.problems.filter(p => p.contest === gridContest);
@@ -617,7 +643,7 @@ function setupNotes() {
 // A collection's keys are problem keys plus section dividers ("§<id>|<title>", see progress.mjs).
 const isSection = k => typeof k === 'string' && k.startsWith('§');
 const sectionTitle = k => k.slice(k.indexOf('|') + 1);
-let randomDraft = {count: 20, topics: ['A', 'C', 'G', 'N'], min: 1, max: 5, skipDone: true, open: false, note: ''};
+let randomDraft = {count: 20, topics: ['A', 'C', 'G', 'N'], contests: ['isl'], min: 1, max: 5, skipDone: true, open: false, note: ''};
 let collDraft = {name: '', description: ''}, editing = null, collMatch = null, noteEditing = '', addNote = '', addText = '';
 // Keys of a collection that pass the sidebar filters (sections always stay); doneIn(key) decides "Your progress".
 function filterCollection(keys, doneIn) {
@@ -826,7 +852,7 @@ function collectionTools(c, byKey, main) {
   const add = node('details', 'coll-addnames'); add.open = !!(addText || addNote);
   add.append(node('summary', null, 'Add problems by name'));
   const f = node('form'), ta = node('textarea');
-  ta.rows = 2; ta.value = addText; ta.placeholder = 'e.g. 2019 ISL C6, USAMO 2021/3, TSTST 2019 P4, RMM 2020/2'; ta.setAttribute('aria-label', 'Problem names to add');
+  ta.rows = 2; ta.value = addText; ta.placeholder = 'e.g. 2019 ISL C6, IMO 2005/1, USAMO 2021/3, TSTST 2019 P4, EGMO 2012/1'; ta.setAttribute('aria-label', 'Problem names to add');
   ta.addEventListener('input', () => { addText = ta.value; });
   const go = node('button', null, 'Add'); go.type = 'submit';
   f.append(ta, go);
@@ -848,11 +874,14 @@ function collectionTools(c, byKey, main) {
 function randomSetForm(byKey) {
   const r = randomDraft, box = node('details', 'coll-random'); box.open = r.open;
   box.addEventListener('toggle', () => { r.open = box.open; });
-  box.append(node('summary', null, 'Random ISL set'));
+  box.append(node('summary', null, 'Random set'));
   const f = node('form');
   const count = node('input'); count.type = 'number'; count.min = 1; count.max = 100; count.value = r.count;
   count.addEventListener('input', () => { r.count = count.value; });
   const countL = node('label', null, 'Problems '); countL.append(count);
+  // Only contests whose problems have topics can be drawn from (unclassified ones have none yet).
+  const choices = collectionOptions(data.problems.filter(p => p.subject), CONTESTS);
+  const contests = node('fieldset'); contests.append(node('legend', null, 'Contests'), ...contestChecks(choices, r.contests));
   const topics = node('fieldset'); topics.append(node('legend', null, 'Topics'));
   for (const [t, label] of TOPICS) {
     const cb = node('input'); cb.type = 'checkbox'; cb.checked = r.topics.includes(t);
@@ -865,26 +894,34 @@ function randomSetForm(byKey) {
   const diff = node('label', null, 'Difficulty: ISL ');
   diff.append(level(r.min, 'Lowest shortlist number', v => { r.min = v; }), ' to ', level(r.max, 'Highest shortlist number', v => { r.max = v; }));
   diff.title = 'The problem’s number in its topic on the shortlist (A1, C5, …)';
+  const islOnly = () => r.contests.length === 1 && r.contests[0] === 'isl';
+  diff.hidden = !islOnly();
+  contests.addEventListener('change', () => {
+    r.contests = [...contests.querySelectorAll('input:checked')].map(cb => cb.value); diff.hidden = !islOnly();
+  });
   const skip = node('input'); skip.type = 'checkbox'; skip.checked = r.skipDone;
   skip.addEventListener('change', () => { r.skipDone = skip.checked; });
   const skipL = node('label'); skipL.append(skip, ' Leave out problems I’ve done');
   const go = node('button', null, 'Make the set'); go.type = 'submit';
-  f.append(countL, topics, diff, skipL, go);
+  f.append(countL, contests, topics, diff, skipL, go);
   f.addEventListener('submit', async e => {
     e.preventDefault();
     const n = Math.round(Number(r.count)); const [min, max] = [Math.min(r.min, r.max), Math.max(r.min, r.max)];
     if (!(n >= 1 && n <= 100)) { r.note = 'Choose between 1 and 100 problems.'; render(); return; }
+    if (!r.contests.length) { r.note = 'Choose at least one contest.'; render(); return; }
     if (!r.topics.length) { r.note = 'Choose at least one topic.'; render(); return; }
-    const {keys, missing} = randomSet(data.problems, {count: n, topics: r.topics, min, max, skip: {has: k => r.skipDone && progress.isDone(k)}});
-    if (!keys.length) { r.note = 'No ISL problems match these choices.'; render(); return; }
+    const {keys, missing} = randomSet(data.problems, {count: n, topics: r.topics, contests: r.contests, min, max, skip: {has: k => r.skipDone && progress.isDone(k)}});
+    if (!keys.length) { r.note = 'No problems match these choices.'; render(); return; }
     const all = r.topics.length === TOPICS.length;
-    const name = `Random ISL · ${keys.length} problems · ISL ${min === max ? min : `${min}–${max}`}${all ? '' : ` · ${r.topics.join('')}`}`;
+    const from = islOnly() ? `ISL · ${keys.length} problems · ISL ${min === max ? min : `${min}–${max}`}`
+      : `${r.contests.length <= 3 ? r.contests.map(id => CONTESTS[id]).join(', ') : `${r.contests.length} contests`} · ${keys.length} problems`;
+    const name = `Random ${from}${all ? '' : ` · ${r.topics.join('')}`}`;
     const id = await progress.createCollection(name, `Made ${new Date().toLocaleDateString()}.`);
     if (!id) { r.note = 'Couldn’t make the collection.'; render(); return; }
     await progress.addManyToCollection(id, keys);
     const c = progress.collection(id), arranged = c && arrangeByTopic(c.keys, byKey, (a, b) => islNumber(a) - islNumber(b) || byName(a, b));
     if (arranged) await progress.arrangeCollection(id, arranged);
-    r.note = missing ? `Only ${keys.length} of ${n} found: there aren’t enough ISL problems left for these choices.` : '';
+    r.note = missing ? `Only ${keys.length} of ${n} found: there aren’t enough problems left for these choices.` : '';
     currentColl = id; editing = null; render();
   });
   box.append(f);
@@ -1290,10 +1327,13 @@ async function start() {
       const r = await fetch('./data/difficulty.json?v=20261127-mohs', {cache:'no-cache'}); if (!r.ok) throw new Error(`HTTP ${r.status}`);
       data.problems = withDifficulty(data.problems, await r.json());
     } catch (error) { console.warn('MOHS ratings unavailable:', error); data.problems = withDifficulty(data.problems, null); }
+    try {
+      const r = await fetch('./data/imo.json?v=20261209-imo', {cache:'no-cache'}); if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      data.problems = withImo(data.problems, (await r.json()).papers);
+    } catch (error) { console.warn('IMO problem numbers unavailable:', error); }
     const options = collectionOptions(data.problems, CONTESTS);
     for (const o of options) CONTESTS[o.id] = o.label;
-    const contestSelect = $('contest');
-    contestSelect.replaceChildren(new Option('All',''), ...options.map(o => new Option(o.label,o.id)));
+    setupContests(options);
     tags = new Map(data.taxonomy.map(t => [t.id, t])); filters = readFilters();
     const totals = catalogueTotals(options);
     $('tag-total').textContent = data.taxonomy.length;
@@ -1339,11 +1379,11 @@ async function start() {
     setupProblemView();
     gridPicker = createGridPicker($('grid-chooser'), options, id => {
       gridContest = id;
-      if (filters.contest && filters.contest !== gridContest) update({contest:''}); else render();
+      if (filters.contest.length && !filters.contest.includes(id)) update({contest:[]}); else render();
     });
     await setupProgress();
     try {
-      const {createNotebook} = await import('./notebook.mjs?v=20261202-chinatst');
+      const {createNotebook} = await import('./notebook.mjs?v=20261209-iran');
       const keys = new Set(data.problems.map(p => p.key)), byKey = new Map(data.problems.map(p => [p.key, p]));
       notebook = createNotebook({store: progress, has: k => keys.has(k), hrefFor: k => entryUrl(byKey.get(k)), open: k => openProblem(byKey.get(k))});
     } catch (error) { console.error('Notebook unavailable:', error); }

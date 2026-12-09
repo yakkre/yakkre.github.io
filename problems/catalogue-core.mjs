@@ -19,8 +19,14 @@ export function validTagIds(ids, taxonomy) {
   const valid = new Set(taxonomy.map(t => t.id));
   return [...new Set(ids.map(Number).filter(id => valid.has(id)))];
 }
+// A comma-separated contest list from a link (?contest=isl,usamo): known ids only, each once.
+export function validContests(value, known) {
+  const ok = new Set(known);
+  return [...new Set(String(value || '').split(',').filter(id => ok.has(id)))];
+}
 export function selectProblems(problems, taxonomy, filters = {}) {
   const ids = validTagIds(filters.tags || [], taxonomy);
+  const contests = new Set([].concat(filters.contest || []));
   const labels = new Map(taxonomy.map(t => [t.id, `${t.id} ${t.label} ${t.definition}`]));
   const words = normalize(filters.query).trim().split(/\s+/).filter(Boolean);
   const mode = filters.mode === 'OR' ? 'OR' : 'AND';
@@ -30,7 +36,7 @@ export function selectProblems(problems, taxonomy, filters = {}) {
     return {problem:p, index, hits, primary:(p.primaryTags || [p.primaryTag]).some(id => ids.includes(id))};
   }).filter(({problem:p, hits}) => {
     if (filters.problem && p.key !== filters.problem) return false;
-    if (filters.contest && p.contest !== filters.contest) return false;
+    if (contests.size && !contests.has(p.contest)) return false;
     if (filters.subject && p.subject !== filters.subject) return false;
     if (filters.evidence && p.forumStatus !== filters.evidence) return false;
     if (filters.difficulty && (filters.difficulty === 'none' ? p.difficulty != null : String(p.difficulty) !== filters.difficulty)) return false;
@@ -38,7 +44,7 @@ export function selectProblems(problems, taxonomy, filters = {}) {
     if (filters.to && p.year > Number(filters.to)) return false;
     if (ids.length && (mode === 'AND' ? hits !== ids.length : hits === 0)) return false;
     if (!words.length) return true;
-    const haystack = normalize(`${problemName(p)} ${p.contestName} ${p.year} ${p.id} ${p.subject} ${p.explanation} ${p.tags.map(t => labels.get(t)).join(' ')}`);
+    const haystack = normalize(`${problemName(p)} ${imoLabel(p)} ${p.imo ? `imo ${p.imo}` : ''} ${p.contestName} ${p.year} ${p.id} ${p.subject} ${p.explanation} ${p.tags.map(t => labels.get(t)).join(' ')}`);
     return words.every(word => haystack.includes(word));
   }).sort((a,b) => Number(b.primary)-Number(a.primary) || b.hits-a.hits || b.problem.year-a.problem.year || a.index-b.index);
 }
@@ -62,6 +68,12 @@ function positionEstimate(p, dayLength) {
   return {difficulty: POSITION_LEVEL[slot], difficultyBasis: `Position estimate: problem ${n} is problem ${slot + 1} of 3 on its day; not a judgement of the solution.`};
 }
 // problems: catalogue rows; mohs: difficulty.json ({ratings: {key: {mohs}}}). Returns new rows; ISL rows are unchanged.
+// ISL problems that were set at the IMO: papers maps an ISL key to 'year/problem' (problems/data/imo.json).
+export function withImo(problems, papers) {
+  return problems.map(p => papers?.[p.key] ? {...p, imo: papers[p.key]} : p);
+}
+export const imoLabel = p => { if (!p.imo) return ''; const [y, n] = p.imo.split('/'); return `IMO ${y} P${n}`; };
+
 export function withDifficulty(problems, mohs) {
   const ratings = mohs?.ratings || {};
   const perYear = new Map(); // problems on the contest paper itself (RMM shortlist rows don't count)
@@ -81,19 +93,31 @@ export function withDifficulty(problems, mohs) {
 }
 
 // ---- "Add by name": turn text like "2019 ISL C6, USAMO 2021/3, TSTST 2019 P4" into catalogue keys.
-const CONTEST_WORDS = [[/\bchina\s*tst\b|\bctst\b/, 'chinatst'], [/\b(?:usa\s*)?tstst\b/, 'usatstst'], [/\busa\s*tst\b|\busatst\b|\btst\b/, 'usatst'], [/\busamo\b/, 'usamo'], [/\belmo\b/, 'elmo'],
-  [/\brmm\b/, 'rmm'], [/\bisl\b|\bimo\s*sl\b|\bshortlist\b|\bimo\s*shortlist\b/, 'isl']];
+const CONTEST_WORDS = [[/\bchina\s*tst\b|\bctst\b/, 'chinatst'], [/\biran\s*tst\b/, 'irantst'], [/\b(?:usa\s*)?tstst\b/, 'usatstst'], [/\busa\s*tst\b|\busatst\b|\btst\b/, 'usatst'], [/\busamo\b/, 'usamo'], [/\belmo\b/, 'elmo'],
+  [/\brmm\b/, 'rmm'], [/\begmo\b/, 'egmo'], [/\bapmo\b/, 'apmo'], [/\busemo\b/, 'usemo'],
+  [/\bbalkan\s*(?:mo\s*)?(?:sl|shortlist)\b/, 'balkansl'], [/\bbaltic\s*way\b/, 'balticway'], [/\bmemo\b/, 'memo'],
+  [/\bcmo\b|\bcanad(?:a|ian)\s*(?:mo)?\b/, 'cmo'],
+  [/\bisl\b|\bimo\s*sl\b|\bshortlist\b|\bimo\s*shortlist\b/, 'isl']];
 export function parseProblemList(text, problems) {
   const index = new Map(problems.map(p => [`${p.contest}|${p.year}|${normalize(p.id).replace(/\s+/g, '')}`, p.key]));
-  // China TST ids are 'T1 P5': also accept the bare problem number (unique in a year) and 'T1 5' (the 'p' is stripped below).
+  // China and Iran TST ids are 'T1 P5': accept 'T1 5' (the 'p' is stripped below) and, for China, the bare
+  // problem number (unique in a year).
   for (const p of problems) {
-    const m = p.contest === 'chinatst' && String(p.id).match(/^T(\d+) P(\d+)$/);
-    if (m) for (const id of [m[2], `t${m[1]}${m[2]}`]) index.set(`chinatst|${p.year}|${id}`, p.key);
+    const m = ['chinatst', 'irantst'].includes(p.contest) && String(p.id).match(/^T(\d+) P(\d+)$/);
+    if (!m) continue;
+    index.set(`${p.contest}|${p.year}|t${m[1]}${m[2]}`, p.key);
+    if (p.contest === 'chinatst') index.set(`chinatst|${p.year}|${m[2]}`, p.key);
   }
+  const byImo = new Map(problems.filter(p => p.imo).map(p => [p.imo, p.key]));
   const keys = [], missing = [];
   for (const raw of String(text ?? '').split(/[,;\n]+/)) {
     const item = raw.trim(); if (!item) continue;
     let s = normalize(item);
+    // An exact problem id as the site stores it, e.g. "egmo:2012:1" or "chinatst:2018:T2 P4".
+    if (/^[a-z]+:\d{4}:\S/.test(item)) { const exact = problems.find(p => p.key === item); if (exact) keys.push(exact.key); else missing.push(item); continue; }
+    // "IMO 2005/1", "IMO 2005 P1", "IMO 2005 Problem 1": the ISL problem that was set as that IMO problem.
+    const imo = s.match(/\bimo\s*((?:19|20)\d\d)\s*(?:\/|#|p|problem)?\s*([1-6])\b/);
+    if (imo) { const key = byImo.get(`${imo[1]}/${imo[2]}`); if (key) keys.push(key); else missing.push(item); continue; }
     const contest = CONTEST_WORDS.find(([re]) => re.test(s))?.[1];
     const year = s.match(/\b(19|20)\d\d\b/)?.[0];
     if (!contest || !year) { missing.push(item); continue; }
@@ -143,32 +167,34 @@ export function arrangeByTopic(keys, byKey, cmp, newId = () => Math.random().toS
 // topics (P3, 17, UNK-2), so their numbers say nothing about difficulty and they're left out.
 export const islNumber = p => { const m = String(p.id).match(/^([ACGN])(\d+)$/); return m && m[1] === p.subject ? Number(m[2]) : null; };
 const REPEAT_WEIGHT = 0.1;
-export function randomSet(problems, {count, topics, min, max, skip = new Set()}, rand = Math.random) {
+// contests: which contests to draw from. With ISL alone, min..max is the shortlist number (A1…A8) and the set
+// spreads over that range; with any other choice the number means nothing, so each topic is drawn at random.
+export function randomSet(problems, {count, topics, min, max, contests = ['isl'], skip = new Set()}, rand = Math.random) {
   const pickIndex = n => Math.floor(rand() * n);
   const between = (a, b) => a + pickIndex(b - a + 1);
+  const levelled = contests.length === 1 && contests[0] === 'isl';
   const pool = new Map();
   for (const p of problems) {
-    if (p.contest !== 'isl' || !topics.includes(p.subject) || skip.has(p.key)) continue;
-    const level = islNumber(p); if (!(level >= min && level <= max)) continue;
-    const k = `${p.subject}${level}`; if (!pool.has(k)) pool.set(k, []); pool.get(k).push(p);
+    if (!contests.includes(p.contest) || !topics.includes(p.subject) || skip.has(p.key)) continue;
+    const level = levelled ? islNumber(p) : null; if (levelled && !(level >= min && level <= max)) continue;
+    const k = levelled ? `${p.subject}${level}` : p.subject; if (!pool.has(k)) pool.set(k, []); pool.get(k).push(p);
   }
   const counts = new Map(topics.map(t => [t, Math.floor(count / topics.length)]));
   const order = [...topics];
   for (let i = order.length - 1; i > 0; i--) { const j = pickIndex(i + 1); [order[i], order[j]] = [order[j], order[i]]; }
   order.slice(0, count % topics.length).forEach(t => counts.set(t, counts.get(t) + 1));
   const keys = [], used = new Set(); let missing = 0;
+  const levelsFor = n => n === 1 || min === max ? Array.from({length: n}, () => between(min, max))
+    : [min, max, ...Array.from({length: n - 2}, () => max - min > 1 ? between(min + 1, max - 1) : (rand() < .5 ? min : max))];
   for (const [t, n] of counts) {
-    let levels;
-    if (n === 1 || min === max) levels = Array.from({length: n}, () => between(min, max));
-    else levels = [min, max, ...Array.from({length: n - 2}, () => max - min > 1 ? between(min + 1, max - 1) : (rand() < .5 ? min : max))];
-    for (const d of levels) {
-      const near = Array.from({length: max - min + 1}, (_, i) => min + i).sort((a, b) => Math.abs(a - d) - Math.abs(b - d) || rand() - .5);
-      const list = near.map(l => pool.get(`${t}${l}`)).find(l => l?.length);
-      if (!list) { missing++; continue; }
+    for (const d of levelled ? levelsFor(n) : Array(n).fill(null)) {
+      const near = levelled ? Array.from({length: max - min + 1}, (_, i) => min + i).sort((a, b) => Math.abs(a - d) - Math.abs(b - d) || rand() - .5) : [];
+      const list = levelled ? near.map(l => pool.get(`${t}${l}`)).find(l => l?.length) : pool.get(t);
+      if (!list?.length) { missing++; continue; }
       const w = list.map(p => used.has(p.primaryTag) ? REPEAT_WEIGHT : 1);
       let r = rand() * w.reduce((a, b) => a + b, 0), i = 0;
       while (i < list.length - 1 && (r -= w[i]) >= 0) i++;
-      const [p] = list.splice(i, 1); keys.push(p.key); used.add(p.primaryTag);
+      const [p] = list.splice(i, 1); keys.push(p.key); if (p.primaryTag != null) used.add(p.primaryTag);
     }
   }
   return {keys, missing};

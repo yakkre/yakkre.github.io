@@ -24295,6 +24295,193 @@
       "sourcePage": 6,
       "sourceSha256": "e1dbb9e00c1368d89263211f649e1013f707372243bfaca6d3dc4571411a2bbd",
       "verified": "2026-12-09"
+    },
+    "mathprize:2018:3": {
+      "text": "Let $S$ be the set of all positive integers from 1 through 1000 that are not perfect squares. What is the length of the longest, non-constant, arithmetic sequence that consists of elements of $S$?",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2018/mathprize2018problems.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2018/3",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "aeb103197d09eee1b11bf696296bad4433d7ce350920bf6b6f03374e819ffe62",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2018:18": {
+      "text": "Evaluate the expression\n\n\\[\\left|\\prod_{k=0}^{15}\\left(1+e^{2\\pi i k^2/31}\\right)\\right|.\\]",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2018/mathprize2018problems.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "18",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2018/18",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 6,
+      "sourceSha256": "aeb103197d09eee1b11bf696296bad4433d7ce350920bf6b6f03374e819ffe62",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2017:2": {
+      "text": "In the figure below, $BDEF$ is a square inscribed in $\\triangle ABC$.\n\n![Square inscribed in triangle ABC](figures/mathprize-2017-2.png)\n\nIf $\\frac{AB}{BC}=\\frac45$, what is the area of $BDEF$ divided by the area of $\\triangle ABC$? Express your answer as a fraction in simplest form.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2017/mathprize2017problems.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2017/2",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "899fce578bbb4f62de4466a81c1b35ac1f3c2164c382454af2a9f22a0e0c50b9",
+      "verified": "2026-12-09",
+      "figures": [
+        {
+          "src": "figures/mathprize-2017-2.png",
+          "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2017/mathprize2017problems.pdf",
+          "sourcePage": 2,
+          "sourceSha256": "899fce578bbb4f62de4466a81c1b35ac1f3c2164c382454af2a9f22a0e0c50b9",
+          "cropped": "2026-12-09"
+        }
+      ]
+    },
+    "mathprize:2017:20": {
+      "text": "Compute the value of the sum\n\n\\[\\sum_{k=1}^{11}\\frac{\\sin(2^{k+4}\\pi/89)}{\\sin(2^k\\pi/89)}.\\]",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2017/mathprize2017problems.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "20",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2017/20",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 6,
+      "sourceSha256": "899fce578bbb4f62de4466a81c1b35ac1f3c2164c382454af2a9f22a0e0c50b9",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2016:12": {
+      "text": "Let $b_1$, $b_2$, $b_3$, $c_1$, $c_2$, and $c_3$ be real numbers such that for every real number $x$, we have\n\n\\[x^6-x^5+x^4-x^3+x^2-x+1=(x^2+b_1x+c_1)(x^2+b_2x+c_2)(x^2+b_3x+c_3).\\]\n\nCompute $b_1c_1+b_2c_2+b_3c_3$.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2016/mathprize2016problems.pdf",
+      "sourceYear": 2016,
+      "sourceProblem": "12",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2016/12",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 4,
+      "sourceSha256": "9a8595ba7176da176e9583c62ad70ebda094cd033170f561b475276c0a563f41",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2016:18": {
+      "text": "Let $T=\\{1,2,3,\\ldots,14,15\\}$. Say that a subset $S$ of $T$ is handy if the sum of all the elements of $S$ is a multiple of 5. For example, the empty set is handy (because its sum is 0) and $T$ itself is handy (because its sum is 120). Compute the number of handy subsets of $T$.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2016/mathprize2016problems.pdf",
+      "sourceYear": 2016,
+      "sourceProblem": "18",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2016/18",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 6,
+      "sourceSha256": "9a8595ba7176da176e9583c62ad70ebda094cd033170f561b475276c0a563f41",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2016:20": {
+      "text": "Let $a_1$, $a_2$, $a_3$, $a_4$, and $a_5$ be random integers chosen independently and uniformly from the set $\\{0,1,2,\\ldots,23\\}$. (Note that the integers are not necessarily distinct.) Find the probability that\n\n\\[\\sum_{k=1}^5\\operatorname{cis}\\left(\\frac{a_k\\pi}{12}\\right)=0.\\]\n\n(Here $\\operatorname{cis}\\theta$ means $\\cos\\theta+i\\sin\\theta$.) Express your answer as a fraction in simplest form.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2016/mathprize2016problems.pdf",
+      "sourceYear": 2016,
+      "sourceProblem": "20",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2016/20",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 6,
+      "sourceSha256": "9a8595ba7176da176e9583c62ad70ebda094cd033170f561b475276c0a563f41",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2015:15": {
+      "text": "Let $z_1$, $z_2$, $z_3$, and $z_4$ be the four distinct complex solutions of the equation\n\n\\[z^4-6z^2+8z+1=-4(z^3-z+2)i.\\]\n\nFind the sum of the six pairwise distances between $z_1$, $z_2$, $z_3$, and $z_4$. Express your answer in simplified radical form.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2015/mathprize2015problems.pdf",
+      "sourceYear": 2015,
+      "sourceProblem": "15",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2015/15",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 5,
+      "sourceSha256": "68f70bf0c6c131eb725ee0702d10bc3ad5a3adc661caddd76c958aec1f5907d1",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2014:20": {
+      "text": "How many complex numbers $z$ such that $|z|<30$ satisfy the equation\n\n\\[e^z=\\frac{z-1}{z+1}\\,?\\]",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2014/mathprize2014problems.pdf",
+      "sourceYear": 2014,
+      "sourceProblem": "20",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2014/20",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 6,
+      "sourceSha256": "9a90ea4c73f2b24e929ab6bd491ba2b18306b9c83021bb766619f4ac72e46439",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2012:13": {
+      "text": "For how many integers $n$ with $1\\le n\\le 2012$ is the product\n\n\\[\\prod_{k=0}^{n-1}\\left(\\left(1+e^{2\\pi i k/n}\\right)^n+1\\right)\\]\n\nequal to zero?",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2012/mathprize2012problems.pdf",
+      "sourceYear": 2012,
+      "sourceProblem": "13",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2012/13",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 5,
+      "sourceSha256": "864cf3d4712146d34c045860f0d2d3559d2cad4ebfe15c93f4810a35cb843d15",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2012:16": {
+      "text": "Say that a complex number $z$ is three-presentable if there is a complex number $w$ of absolute value 3 such that $z=w-\\frac1w$. Let $T$ be the set of all three-presentable complex numbers. The set $T$ forms a closed curve in the complex plane. What is the area inside $T$? Express your answer in the form $\\frac ab\\pi$, where $a$ and $b$ are positive, relatively-prime integers.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2012/mathprize2012problems.pdf",
+      "sourceYear": 2012,
+      "sourceProblem": "16",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2012/16",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 5,
+      "sourceSha256": "864cf3d4712146d34c045860f0d2d3559d2cad4ebfe15c93f4810a35cb843d15",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2011:3": {
+      "text": "The figure below shows a triangle $ABC$ with a semicircle on each of its three sides.\n\n![Triangle with the shaded regions between the semicircles](figures/mathprize-2011-3.png)\n\nIf $AB=20$, $AC=21$, and $BC=29$, what is the area of the shaded region?",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2011/mathprize2011problems.pdf",
+      "sourceYear": 2011,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2011/3",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "83f0349a1e4b05fdf07c7e43439fc5aabf374c4f59807bc59fddb0bde201362a",
+      "verified": "2026-12-09",
+      "figures": [
+        {
+          "src": "figures/mathprize-2011-3.png",
+          "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2011/mathprize2011problems.pdf",
+          "sourcePage": 2,
+          "sourceSha256": "83f0349a1e4b05fdf07c7e43439fc5aabf374c4f59807bc59fddb0bde201362a",
+          "cropped": "2026-12-09"
+        }
+      ]
+    },
+    "mathprize:2010:20": {
+      "text": "What is the value of the sum\n\n\\[\\sum_z\\frac{1}{|1-z|^2},\\]\n\nwhere $z$ ranges over all 7 solutions (real and nonreal) of the equation $z^7=-1$? Express your answer as a fraction in simplest form.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2010/mathprize2010problems.pdf",
+      "sourceYear": 2010,
+      "sourceProblem": "20",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2010/20",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 6,
+      "sourceSha256": "e0a1d34015d96cfb23c71a056c55314c2393ecf82d456267d0b7f589daa7649a",
+      "verified": "2026-12-09"
     }
   }
 }

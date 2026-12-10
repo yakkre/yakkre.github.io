@@ -419,7 +419,7 @@
       "retrieved": "2026-11-01"
     },
     "isl:1991:25": {
-      "text": "Suppose that $ n \\geq 2$ and $ x_1, x_2, \\ldots, x_n$ are real numbers between 0 and 1 (inclusive). Prove that for some index $ i$ between $ 1$ and $ n - 1$ the\n\ninequality\n\n\\[ x_i (1 - x_{i+1}) \\geq \\frac{1}{4} x_1 (1 - x_{n})\\]",
+      "text": "Suppose that $ n \\geq 2$ and $ x_1, x_2, \\ldots, x_n$ are real numbers between 0 and 1 (inclusive). Prove that for some index $ i$ between $ 1$ and $ n - 1$ the inequality\n\n\\[ x_i (1 - x_{i+1}) \\geq \\frac{1}{4} x_1 (1 - x_{n})\\]",
       "kind": "forum",
       "sourceUrl": "https://artofproblemsolving.com/community/c6h220919p1225032",
       "post": 1,
@@ -5678,7 +5678,7 @@
       "retrieved": "2026-10-19T17:24:10.568Z"
     },
     "isl:2009:A1": {
-      "text": "Find the largest possible integer $k$, such that the following statement is true:\n\nLet $2009$ arbitrary non-degenerated triangles be given. In every triangle the three sides are colored, such that one is blue, one is red and one is white. Now, for every color separately, let us sort the lengths of the sides. We obtain\n\n$b_1\\leq b_2\\leq\\cdots\\leq b_{2009}$ the lengths of the blue sides,\n\n$r_1\\leq r_2\\leq\\cdots\\leq r_{2009}$ the lengths of the red sides,\n\nand $w_1\\leq w_2\\leq\\cdots\\leq w_{2009}$ the lengths of the white sides.\n\nThen there exist $k$ indices $j$ such that we can form a non-degenerated triangle with side lengths $b_j,r_j,w_j$.",
+      "text": "Find the largest possible integer $k$, such that the following statement is true:\n\nLet $2009$ arbitrary non-degenerated triangles be given. In every triangle the three sides are colored, such that one is blue, one is red and one is white. Now, for every color separately, let us sort the lengths of the sides. We obtain $b_1\\leq b_2\\leq\\cdots\\leq b_{2009}$ the lengths of the blue sides, $r_1\\leq r_2\\leq\\cdots\\leq r_{2009}$ the lengths of the red sides, and $w_1\\leq w_2\\leq\\cdots\\leq w_{2009}$ the lengths of the white sides.\n\nThen there exist $k$ indices $j$ such that we can form a non-degenerated triangle with side lengths $b_j,r_j,w_j$.",
       "kind": "official",
       "sourceUrl": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf",
       "sourceYear": 2009,
@@ -7902,7 +7902,7 @@
       "retrieved": "2026-11-04T21:02:35.662Z"
     },
     "isl:2017:A2": {
-      "text": "Let $q$ be a real number. Gugu has a napkin with ten distinct real numbers written on it, and he writes the following three lines of real numbers on the blackboard:\n\nIn the first line, Gugu writes down every number of the form $a-b$, where $a$ and $b$ are two (not necessarily distinct) numbers on his napkin.\n\nIn the second line, Gugu writes down every number of the form $qab$, where $a$ and $b$ are\n\ntwo (not necessarily distinct) numbers from the first line.\n\nIn the third line, Gugu writes down every number of the form $a^2+b^2-c^2-d^2$, where $a, b, c, d$ are four (not necessarily distinct) numbers from the first line.\n\nDetermine all values of $q$ such that, regardless of the numbers on Gugu's napkin, every number in the second line is also a number in the third line.",
+      "text": "Let $q$ be a real number. Gugu has a napkin with ten distinct real numbers written on it, and he writes the following three lines of real numbers on the blackboard:\n\nIn the first line, Gugu writes down every number of the form $a-b$, where $a$ and $b$ are two (not necessarily distinct) numbers on his napkin.\n\nIn the second line, Gugu writes down every number of the form $qab$, where $a$ and $b$ are two (not necessarily distinct) numbers from the first line.\n\nIn the third line, Gugu writes down every number of the form $a^2+b^2-c^2-d^2$, where $a, b, c, d$ are four (not necessarily distinct) numbers from the first line.\n\nDetermine all values of $q$ such that, regardless of the numbers on Gugu's napkin, every number in the second line is also a number in the third line.",
       "kind": "forum",
       "sourceUrl": "https://artofproblemsolving.com/community/c6h1671307p10632422",
       "post": 1,
@@ -8803,7 +8803,7 @@
       "retrieved": "2026-10-17T14:45:52.039Z"
     },
     "isl:2020:C1": {
-      "text": "Let $n$ be a positive integer. Find the number of permutations $a_1$, $a_2$, $\\dots a_n$ of the\n\nsequence $1$, $2$, $\\dots$, $n$ satisfying\n\n$$a_1 \\le 2a_2\\le 3a_3 \\le \\dots \\le na_n$$.\n\nProposed by United Kingdom",
+      "text": "Let $n$ be a positive integer. Find the number of permutations $a_1$, $a_2$, $\\dots a_n$ of the sequence $1$, $2$, $\\dots$, $n$ satisfying\n\n$$a_1 \\le 2a_2\\le 3a_3 \\le \\dots \\le na_n$$.\n\nProposed by United Kingdom",
       "kind": "forum",
       "sourceUrl": "https://artofproblemsolving.com/community/c6h2625893p22698309",
       "post": 1,
@@ -10400,7 +10400,7 @@
       "retrieved": "2026-10-15T22:42:08.226Z"
     },
     "isl:2025:N2": {
-      "text": "In an $n \\times n$ board, for each $1 \\leq i \\leq n$ and $1 \\leq j \\leq n$, the cell in the $i$th row from\n\nthe bottom and $j$th column from the left contains $\\gcd(i,j)$ leaves. A koala travels from the bottom left\n\ncorner to the top right corner. At each step, the koala moves up or to the right by a single cell. The\n\nkoala eats the leaves in each cell it visits, including the bottom left and top right cells.\n\nDetermine the maximum number of leaves that the koala can eat.",
+      "text": "In an $n \\times n$ board, for each $1 \\leq i \\leq n$ and $1 \\leq j \\leq n$, the cell in the $i$th row from the bottom and $j$th column from the left contains $\\gcd(i,j)$ leaves. A koala travels from the bottom left corner to the top right corner. At each step, the koala moves up or to the right by a single cell. The koala eats the leaves in each cell it visits, including the bottom left and top right cells.\n\nDetermine the maximum number of leaves that the koala can eat.",
       "kind": "forum",
       "sourceUrl": "https://artofproblemsolving.com/community/c6h3866850p38676934",
       "post": 1,
@@ -10835,7 +10835,7 @@
       "retrieved": "2026-11-04T20:58:52.951Z"
     },
     "rmm:2016:3": {
-      "text": "A $\\textit{cubic sequence}$ is a sequence of integers given by $a_n =n^3 + bn^2 + cn + d$, where $b, c$ and $d$ are integer constants and $n$ ranges over all integers, including negative integers.\n\n$\\textbf{(a)}$ Show that there exists a cubic sequence such that the only terms\n\nof the sequence which are squares of integers are $a_{2015}$ and $a_{2016}$.\n\n$\\textbf{(b)}$ Determine the possible values of $a_{2015} \\cdot a_{2016}$ for a cubic sequence\n\nsatisfying the condition in part $\\textbf{(a)}$.",
+      "text": "A $\\textit{cubic sequence}$ is a sequence of integers given by $a_n =n^3 + bn^2 + cn + d$, where $b, c$ and $d$ are integer constants and $n$ ranges over all integers, including negative integers.\n\n$\\textbf{(a)}$ Show that there exists a cubic sequence such that the only terms of the sequence which are squares of integers are $a_{2015}$ and $a_{2016}$.\n\n$\\textbf{(b)}$ Determine the possible values of $a_{2015} \\cdot a_{2016}$ for a cubic sequence satisfying the condition in part $\\textbf{(a)}$.",
       "kind": "forum",
       "sourceUrl": "https://artofproblemsolving.com/community/c6h1204358p5938852",
       "post": 1,

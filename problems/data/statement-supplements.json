@@ -24005,6 +24005,96 @@
       "author": "sqrtX",
       "postDate": "2022-07-05",
       "retrieved": "2026-12-09"
+    },
+    "aime:2024:II-7": {
+      "text": "Let $N$ be the greatest four-digit integer with the property that whenever one of its digits is changed to $1$, the resulting number is divisible by $7$. Let $Q$ and $R$ be the quotient and remainder, respectively, when $N$ is divided by $1000$. Find $Q+R$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h3252380p29854219",
+      "post": 1,
+      "author": "peace09",
+      "postDate": "2024-02-08",
+      "retrieved": "2026-12-09"
+    },
+    "aime:2024:II-8": {
+      "text": "Torus $\\mathcal{T}$ is the surface produced by revolving a circle with radius $3$ around an axis in the plane of the circle a distance $6$ from the center of the circle.\n\nLet $\\mathcal{S}$ be a sphere of radius $11$. When $\\mathcal{T}$ rests on the inside of $\\mathcal{S}$, it is internally tangent to $\\mathcal{S}$ along a circle with radius $r_{\\operatorname{i}}$, and when $\\mathcal{T}$ rests on the outside of $\\mathcal{S}$, it is externally tangent along a circle with radius $r_{\\operatorname{o}}$. The difference $r_{\\operatorname{i}} - r_{\\operatorname{o}}$ can be written as $\\tfrac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h3252377p29854194",
+      "post": 1,
+      "author": "r00tsOfUnity",
+      "postDate": "2024-02-08",
+      "retrieved": "2026-12-09"
+    },
+    "aime:2024:II-9": {
+      "text": "There is a collection of $25$ indistinguishable black chips and $25$ indistinguishable white chips. Find the number of ways to place some of these chips in $25$ unit cells of a $5 \\times 5$ grid so that:\n\neach cell contains at most one chip,\n\nall chips in the same row and all chips in the same column have the same color,\n\nany additional chip placed on the grid would violate one or more of the previous two conditions.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h3252386p29854284",
+      "post": 1,
+      "author": "ihatemath123",
+      "postDate": "2024-02-08",
+      "retrieved": "2026-12-09"
+    },
+    "aime:2024:II-14": {
+      "text": "Let $b\\ge 2$ be an integer. Call a positive integer $n$ $b$-eautiful if it has exactly two digits when expressed in base $b$ and these two digits sum to $\\sqrt{n}$. For example, $81$ is $13$-eautiful because $81 = \\underline{6} \\ \\underline{3}_{13} $ and $6 + 3 = \\sqrt{81}$. Find the least integer $b\\ge 2$ for which there are more than ten $b$-eautiful integers.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h3252368p29854146",
+      "post": 1,
+      "author": "megarnie",
+      "postDate": "2024-02-08",
+      "retrieved": "2026-12-09"
+    },
+    "aime:2021:II-6": {
+      "text": "For any finite set $S$, let $|S|$ denote the number of elements in $S$. Find the number of ordered pairs $(A,B)$ such that $A$ and $B$ are (not necessarily distinct) subsets of $\\{1,2,3,4,5\\}$ that satisfy\n\n\\[|A| \\cdot |B| = |A \\cap B| \\cdot |A \\cup B|\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h2495187p21026796",
+      "post": 1,
+      "author": "Archimedes15",
+      "postDate": "2021-03-19",
+      "retrieved": "2026-12-09"
+    },
+    "aime:2020:II-15": {
+      "text": "Let $\\triangle ABC$ be an acute scalene triangle with circumcircle $\\omega$. The tangents to $\\omega$ at $B$ and $C$ intersect at $T$. Let $X$ and $Y$ be the projections of $T$ onto lines $AB$ and $AC$, respectively. Suppose $BT=CT=16$, $BC=22$, and $TX^2+TY^2+XY^2=1143$. Find $XY^2$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h2138159p15680911",
+      "post": 1,
+      "author": "franchester",
+      "postDate": "2020-06-07",
+      "retrieved": "2026-12-09"
+    },
+    "aime:2017:II-15": {
+      "text": "Tetrahedron $ABCD$ has $AD=BC=28$, $AC=BD=44$, and $AB=CD=52$. For any point $X$ in space, define $f(X)=AX+BX+CX+DX$. The least possible value of $f(X)$ can be expressed as $m\\sqrt{n}$, where $m$ and $n$ are positive integers, and $n$ is not divisible by the square of any prime. Find $m+n$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h1409444p7910363",
+      "post": 1,
+      "author": "MathSlayer4444",
+      "postDate": "2017-03-23",
+      "retrieved": "2026-12-09"
+    },
+    "aime:2016:II-10": {
+      "text": "Triangle $ABC$ is inscribed in circle $\\omega$. Points $P$ and $Q$ are on side $\\overline{AB}$ with $AP<AQ$. Rays $CP$ and $CQ$ meet $\\omega$ again at $S$ and $T$ (other than $C$), respectively. If $AP=4,PQ=3,QB=6,BT=5,$ and $AS=7$, then $ST=\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m+n$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c4h1407129",
+      "post": 1,
+      "author": "ar_row",
+      "postDate": "2017-03-19",
+      "retrieved": "2026-12-09"
+    },
+    "aime:2013:II-9": {
+      "text": "A $7 \\times 1$ board is completely covered by $m \\times 1$ tiles without overlap; each tile may cover any number of consecutive squares, and each tile lies completely on the board. Each tile is either red, blue, or green. Let $N$ be the number of tilings of the $7 \\times 1$ board in which all three colors are used at least once. For example, a $1 \\times 1$ red tile followed by a $2 \\times 1$ green tile, a $1 \\times 1$ green tile, a $2 \\times 1$ blue tile, and a $1 \\times 1$ green tile is a valid tiling. Note that if the $2 \\times 1$ blue tile is replaced by two $1 \\times 1$ blue tiles, this results in a different tiling. Find the remainder when $N$ is divided by $1000$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h528160p3003345",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2013-04-04",
+      "retrieved": "2026-12-09"
+    },
+    "aime:1995:15": {
+      "text": "Let $p$ be the probability that, in the process of repeatedly flipping a fair coin, one will encounter a run of $5$ heads before one encounters a run of $2$ tails. Given that $p$ can be written in the form $m/n$ where $m$ and $n$ are relatively prime positive integers, find $m+n$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c4h3311866",
+      "post": 1,
+      "author": "jollyman",
+      "postDate": "2024-04-30",
+      "retrieved": "2026-12-09"
     }
   }
 }

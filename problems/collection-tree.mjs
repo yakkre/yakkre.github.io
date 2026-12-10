@@ -82,3 +82,11 @@ export function ancestors(list, id) {
   for (let p = m.get(id)?.parent; p && !seen.has(p) && m.has(p); p = m.get(p).parent) { seen.add(p); out.unshift(m.get(p)); }
   return out;
 }
+
+// A collection's id followed by the ids of everything inside it, at any depth (tree order).
+export function withInside(list, id) {
+  const out = [], seen = new Set();
+  const walk = x => { if (seen.has(x)) return; seen.add(x); out.push(x); for (const c of childrenOf(list, x)) walk(c.id); };
+  walk(id);
+  return out;
+}

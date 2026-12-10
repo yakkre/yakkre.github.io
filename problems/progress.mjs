@@ -8,7 +8,7 @@
 // so it follows the reader to any device. Local data is merged into the account on sign-in.
 // Firebase loads lazily; if it is unavailable the catalogue still works with local data only.
 import {firebaseConfig} from '../firebase-config.js';
-import {cleanParents, canNest, canAddInside} from './collection-tree.mjs?v=20261209-nest';
+import {cleanParents, canNest, canAddInside} from './collection-tree.mjs?v=20261210-pick';
 import {cleanTabs, tabsToMigrate, readLocalTabs, writeLocalTabs, clearLocalTabs, MAX_TEXT, MAX_TITLE} from './notebook-core.mjs?v=20261202-chinatst';
 
 const SDK = 'https://www.gstatic.com/firebasejs/10.12.5/';
@@ -358,6 +358,40 @@ export function createProgress({startHref, validKeys, onChange}) {
       });
       await syncShared(id);
       return added;
+    },
+    // Several collections in one save: add the problems to each (returns how many collections gained any).
+    async addToCollections(ids, keys) {
+      const changed = await change(() => {
+        const touched = [];
+        collections = collections.map(c => {
+          if (!ids.includes(c.id)) return c;
+          const room = Math.max(0, MAX_PER_COLLECTION - c.keys.length);
+          const extra = keys.filter(k => !c.keys.includes(k)).slice(0, room);
+          if (!extra.length) return c;
+          touched.push(c.id);
+          return {...c, keys: [...c.keys, ...extra]};
+        });
+        return touched;
+      });
+      if (changed === undefined) return null;   // not saved (failed, or the storage guard refused it)
+      for (const id of changed) await syncShared(id);
+      return changed.length;
+    },
+    // One problem in or out of several collections in one save.
+    async setInCollections(ids, key, on) {
+      const changed = await change(() => {
+        const touched = [];
+        collections = collections.map(c => {
+          if (!ids.includes(c.id) || c.keys.includes(key) === on) return c;
+          if (on && c.keys.length >= MAX_PER_COLLECTION) return c;
+          touched.push(c.id);
+          if (on) return {...c, keys: [...c.keys, key]};
+          const notes = {...c.notes}; delete notes[key];
+          return {...c, keys: c.keys.filter(k => k !== key), done: c.done.filter(k => k !== key), notes};
+        });
+        return touched;
+      });
+      for (const id of changed || []) await syncShared(id);
     },
     // Public: anyone with the link can view a read-only copy. Needs a signed-in owner.
     async setPublic(id, on) {

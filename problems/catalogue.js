@@ -3,7 +3,7 @@ import {renderStatement, typesetMath, loadStatementSources, statementElement} fr
 import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261210-contests2';
 import {withStatementOnlyProblems, collectionOptions, catalogueTotals, withProblemType} from './statement-catalogue.mjs?v=20261210-contests2';
 import {createGridPicker} from './grid-picker.mjs?v=20261210-contests2';
-import {treeRows, ancestors, moveTargets, canAddInside} from './collection-tree.mjs?v=20261209-nest';
+import {treeRows, ancestors, moveTargets, canAddInside, withInside} from './collection-tree.mjs?v=20261210-pick';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
 
 const START_HREF = location.href; // before render() rewrites the URL: a sign-in link's code is in it
@@ -492,7 +492,7 @@ function openCollectMenu(p, anchor, actions = false) {
 function closeCollectMenu() { menuProblem = null; menuBulk = false; $('collect-menu').hidden = true; }
 
 // ---- Select mode (Problem lookup and Progress grid): pick problems, then mark them done or add them to a collection
-let menuBulk = false;
+let menuBulk = false, bulkPick = new Set();
 function toggleSelect(key) { if (selected.has(key)) selected.delete(key); else selected.add(key); selectNote = ''; render(); }
 function setSelecting(on) { selecting = on; selected.clear(); selectNote = ''; if (!on && menuBulk) closeCollectMenu(); render(); }
 function renderSelectBar() {
@@ -521,20 +521,52 @@ function renderSelectBar() {
 }
 function openBulkMenu(anchor) {
   if (menuBulk) { closeCollectMenu(); return; }
-  menuBulk = true; menuProblem = null; menuDraft = '';
+  menuBulk = true; menuProblem = null; menuDraft = ''; bulkPick = new Set();
   const r = anchor.getBoundingClientRect(), m = $('collect-menu');
   m.style.top = `${r.bottom + scrollY + 4}px`;
   m.style.left = `${Math.max(8, Math.min(r.left + scrollX, scrollX + document.documentElement.clientWidth - 288))}px`;
   renderCollectMenu();
+}
+// One row of a collection picker: a fold toggle (or a gap) on the left, the control, and for a collection with others
+// inside it an "all inside" link.
+function pickerRow({c, depth, children, open}, control, allInside) {
+  const div = node('div', 'collect-row'); div.style.paddingLeft = `${depth * 14}px`;
+  if (children) {
+    const t = button('coll-fold', open ? '▾' : '▸', e => { e.stopPropagation(); toggleFold(c.id); });
+    t.setAttribute('aria-expanded', String(open)); t.setAttribute('aria-label', `${open ? 'Hide' : 'Show'} what’s inside ${c.name}`);
+    t.dataset.pick = `fold:${c.id}`; div.append(t);
+  } else div.append(node('span', 'coll-fold-gap'));
+  div.append(control);
+  if (children && allInside) div.append(allInside);
+  return div;
 }
 function renderBulkMenu(m) {
   const keys = [...selected], items = [node('p', 'collect-title', `Add ${keys.length} problem${keys.length === 1 ? '' : 's'} to:`)];
   const done = (n, c) => { selectNote = n == null ? '' : `Added ${n} to “${c}”${n < keys.length ? ` (${keys.length - n} already there)` : ''}.`; closeCollectMenu(); render(); };
   const list = progress.collections();
   if (!list.length) items.push(node('p', 'help', 'No collections yet. Make one below.'));
-  for (const {c, depth} of treeRows(list)) {
-    const b = button('collect-pick', c.name, async () => done(await progress.addManyToCollection(c.id, keys), c.name));
-    b.style.paddingLeft = `${8 + depth * 14}px`; items.push(b);
+  // Tick any number of collections (a whole branch with "all inside"), then add to all of them at once.
+  for (const row of treeRows(list, folded)) {
+    const label = node('label', 'collect-item'), cb = node('input');
+    cb.type = 'checkbox'; cb.checked = bulkPick.has(row.c.id); cb.dataset.pick = `pick:${row.c.id}`;
+    cb.addEventListener('change', () => { bulkPick = cb.checked ? new Set([...bulkPick, row.c.id]) : new Set([...bulkPick].filter(x => x !== row.c.id)); keepFocus(renderCollectMenu); });
+    label.append(cb, node('span', null, row.c.name));
+    const ids = withInside(list, row.c.id), allOn = ids.every(x => bulkPick.has(x));
+    const all = button('link-button collect-all', allOn ? 'none inside' : 'all inside', e => {
+      e.stopPropagation();
+      bulkPick = allOn ? new Set([...bulkPick].filter(x => !ids.includes(x))) : new Set([...bulkPick, ...ids]); keepFocus(renderCollectMenu);
+    }, `Tick ${row.c.name} and every collection inside it`);
+    all.dataset.pick = `all:${row.c.id}`;
+    items.push(pickerRow(row, label, all));
+  }
+  if (list.length) {
+    const live = [...bulkPick].filter(id => list.some(c => c.id === id)), n = live.length;
+    const go = button('primary collect-go', n ? `Add to ${n} collection${n === 1 ? '' : 's'}` : 'Tick collections above', async () => {
+      const added = await progress.addToCollections(live, keys);
+      selectNote = added == null ? '' : `Added ${keys.length} problem${keys.length === 1 ? '' : 's'} to ${n} collection${n === 1 ? '' : 's'}${added < n ? ` (${n - added} had them already or are full)` : ''}.`;
+      closeCollectMenu(); render();
+    });
+    go.disabled = !n; items.push(go);
   }
   const form = node('form', 'collect-new'), input = node('input');
   input.placeholder = 'New collection name'; input.maxLength = 80; input.value = menuDraft; input.setAttribute('aria-label', 'New collection name');
@@ -568,12 +600,18 @@ function renderCollectMenu() {
   } else items.push(node('p', 'collect-title', `Add ${displayName(p, sourceHidden(p))} to:`));
   const list = progress.collections();
   if (!list.length) items.push(node('p', 'help', 'No collections yet. Make one below.'));
-  for (const {c, depth} of treeRows(list)) {
-    const label = node('label', 'collect-item'), cb = node('input');
-    label.style.paddingLeft = `${depth * 14}px`;
-    cb.type = 'checkbox'; cb.checked = c.keys.includes(p.key);
-    cb.addEventListener('change', () => progress.setInCollection(c.id, p.key, cb.checked));
-    label.append(cb, node('span', null, c.name)); items.push(label);
+  for (const row of treeRows(list, folded)) {
+    const {c} = row, label = node('label', 'collect-item'), cb = node('input');
+    cb.type = 'checkbox'; cb.checked = c.keys.includes(p.key); cb.dataset.pick = `in:${c.id}`;
+    cb.addEventListener('change', () => { const pick = cb.dataset.pick; progress.setInCollection(c.id, p.key, cb.checked).then(() => document.querySelector(`[data-pick="${CSS.escape(pick)}"]`)?.focus()); });
+    label.append(cb, node('span', null, c.name));
+    const ids = withInside(list, c.id), allIn = ids.every(x => progress.inCollection(x, p.key));
+    const all = button('link-button collect-all', allIn ? 'none inside' : 'all inside', e => {
+      e.stopPropagation(); progress.setInCollections(ids, p.key, !allIn).then(() => document.querySelector(`[data-pick="inall:${CSS.escape(c.id)}"]`)?.focus());
+    },
+      allIn ? `Remove from ${c.name} and every collection inside it` : `Add to ${c.name} and every collection inside it`);
+    all.dataset.pick = `inall:${c.id}`;
+    items.push(pickerRow(row, label, all));
   }
   const form = node('form', 'collect-new'), input = node('input');
   input.placeholder = 'New collection name'; input.maxLength = 80; input.value = menuDraft;
@@ -942,7 +980,13 @@ let folded = new Set((() => { try { return JSON.parse(localStorage.getItem(FOLD_
 function toggleFold(id) {
   folded = folded.has(id) ? new Set([...folded].filter(x => x !== id)) : new Set([...folded, id]);
   try { localStorage.setItem(FOLD_KEY, JSON.stringify([...folded])); } catch {}
-  render();
+  keepFocus(render);
+}
+// Redraws replace the controls; put keyboard focus back on the control with the same data-pick.
+function keepFocus(redraw) {
+  const pick = document.activeElement?.dataset?.pick;
+  redraw();
+  if (pick) document.querySelector(`[data-pick="${CSS.escape(pick)}"]`)?.focus();
 }
 function openCollection(id) {
   // Unfold the branch it sits in, so its row shows in the sidebar.
@@ -1008,7 +1052,7 @@ function renderCollections() {
     if (children) {
       const t = button('coll-fold', open ? '▾' : '▸', () => toggleFold(c.id), `${open ? 'Hide' : 'Show'} the ${children} collection${children === 1 ? '' : 's'} inside ${c.name}`);
       t.setAttribute('aria-expanded', String(open)); t.setAttribute('aria-label', `${open ? 'Hide' : 'Show'} what’s inside ${c.name}`);
-      li.append(t);
+      t.dataset.pick = `side-fold:${c.id}`; li.append(t);
     } else li.append(node('span', 'coll-fold-gap'));
     li.append(b); ul.append(li);
   }
@@ -1373,7 +1417,7 @@ function setupProblemView() {
 
 async function setupProgress() {
   try {
-    const {createProgress} = await import('./progress.mjs?v=20261209-nest2');
+    const {createProgress} = await import('./progress.mjs?v=20261210-pick2');
     progress = createProgress({startHref: START_HREF, validKeys: new Set(data.problems.map(p => p.key)), onChange: () => { renderProgress(); render(); notebook?.refresh(); }});
     $('signin-form').addEventListener('submit', async e => {
       e.preventDefault(); const b = e.submitter || e.target.querySelector('button'); b.disabled = true;

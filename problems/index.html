@@ -9,8 +9,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Olympiad problems classified by solution method, including synthetic and analytic geometry routes, with source links.">
   <title>Problems by method · raindrops</title>
-  <link rel="stylesheet" href="./catalogue.css?v=20261209-nest">
-  <script type="module" src="./catalogue.js?v=20261209-nest2"></script>
+  <link rel="stylesheet" href="./catalogue.css?v=20261210-otis">
+  <script type="module" src="./catalogue.js?v=20261210-otis2"></script>
 </head>
 <body>
   <a class="skip" href="#results">Skip to results</a>
@@ -85,7 +85,10 @@
             <label>To<select id="to-year"><option value="">Any</option></select></label>
           </div>
           <label class="check"><input type="checkbox" id="blind"> Hide source of random problems <span class="help">Random won’t show where the problem is from until you press Show source</span></label>
-          <label>Your progress<select id="done"><option value="">All</option><option value="no">Not done yet</option><option value="yes">Marked done</option><option value="due">Due to revisit</option></select></label>
+          <div class="row2">
+            <label>Type<select id="type" title="Olympiad: proof problems. Computational: problems with a numerical answer (AIME, HMMT, …)"><option value="">Any</option><option value="olympiad">Olympiad</option><option value="computational">Computational</option></select></label>
+            <label>Your progress<select id="done"><option value="">All</option><option value="no">Not done yet</option><option value="yes">Marked done</option><option value="due">Due to revisit</option></select></label>
+          </div>
           <fieldset class="methods">
             <legend>Methods <span id="selection-count"></span></legend>
             <div class="mode" role="group" aria-label="Method matching">
@@ -164,7 +167,7 @@
     <ul>
       <li><strong>Methods:</strong> every problem is tagged by the methods its solutions use. Pick tags in the <span class="ui">Methods</span> list in the filters (type a name or a number to find one). <span class="ui">All selected (AND)</span> needs every tag; <span class="ui">Any selected (OR)</span> needs one. Clicking a tag on any problem also filters by it.</li>
       <li><strong>Search:</strong> problem names (“2019 C6”, “USAMO 2021”, “IMO 2005 P1”), method names or words from the classification. Shortlist problems that were set at the IMO carry an <span class="ui">IMO</span> tag.</li>
-      <li><strong>Filters:</strong> one or more contests, subject, years, difficulty (a rough 1–5 estimate; see Coverage &amp; caveats) and your progress (not done, done, or due to revisit).</li>
+      <li><strong>Filters:</strong> one or more contests, subject, type (olympiad proof problems or computational ones with a numerical answer), years, difficulty (a rough 1–5 estimate; see Coverage &amp; caveats) and your progress (not done, done, or due to revisit).</li>
       <li><span class="ui">Random problem</span> opens a problem that matches your filters, preferring ones you haven’t done. <span class="ui">Copy search link</span> saves the current search as a link.</li>
     </ul>
     <p class="guide-try"><button type="button" data-guide="random">Try a random problem</button></p>

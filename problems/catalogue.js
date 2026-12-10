@@ -1,8 +1,8 @@
-import {normalize, parseTagInput, selectProblems, validTagIds, validContests, problemName, withDifficulty, withImo, imoLabel, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261209-nest';
-import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261209-nest';
-import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261209-nest';
-import {withStatementOnlyProblems, collectionOptions, catalogueTotals} from './statement-catalogue.mjs?v=20261207-summary';
-import {createGridPicker} from './grid-picker.mjs?v=20261207-summary';
+import {normalize, parseTagInput, selectProblems, validTagIds, validContests, problemName, withDifficulty, withImo, imoLabel, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261210-otis2';
+import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261210-otis2';
+import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261210-otis2';
+import {withStatementOnlyProblems, collectionOptions, catalogueTotals, withProblemType} from './statement-catalogue.mjs?v=20261210-otis2';
+import {createGridPicker} from './grid-picker.mjs?v=20261210-otis2';
 import {treeRows, ancestors, moveTargets, canAddInside} from './collection-tree.mjs?v=20261209-nest';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
 
@@ -11,8 +11,9 @@ const $ = id => document.getElementById(id);
 const PAGE_SIZE = 50;
 const SUBJECTS = {A:'Algebra', C:'Combinatorics', N:'Number theory', G:'Geometry'};
 const STATUS = {live:'Live forum checked', archive:'Archived forum checked', pending:'Forum check pending'};
-const CONTESTS = {isl:'IMO Shortlist', rmm:'RMM', usatst:'USA TST', usatstst:'USA TSTST', usamo:'USAMO', elmo:'ELMO', chinatst:'China TST'};
-const FIELDS = [['search','query'],['subject','subject'],['evidence','evidence'],['difficulty','difficulty'],['done','done'],['from-year','from'],['to-year','to']];
+const CONTESTS = {isl:'IMO Shortlist', rmm:'RMM', usatst:'USA TST', usatstst:'USA TSTST', usamo:'USAMO', elmo:'ELMO', chinatst:'China TST', other:'Other contests'};
+const TYPES = {olympiad:'Olympiad', computational:'Computational'};
+const FIELDS = [['search','query'],['subject','subject'],['type','type'],['evidence','evidence'],['difficulty','difficulty'],['done','done'],['from-year','from'],['to-year','to']];
 const DONE = {yes:'Marked done', no:'Not done yet', due:'Due to revisit'};
 let data, tags, filters, page = 1, progress = null, view = 'list', currentColl = '', sharedId = '', sharedCache = null;
 let selecting = false, selectNote = '', lastResults = [];
@@ -48,7 +49,7 @@ function sourceLink(label, url) {
   return a;
 }
 const shorten = label => label.replace(/^[ACNG]: /, '');
-const emptyFilters = () => ({query:'', contest:[], subject:'', from:'', to:'', evidence:'', difficulty:'', done:'', tags:[], mode:'AND', problem:''});
+const emptyFilters = () => ({query:'', contest:[], subject:'', type:'', from:'', to:'', evidence:'', difficulty:'', done:'', tags:[], mode:'AND', problem:''});
 
 function readFilters() {
   const q = new URLSearchParams(location.search);
@@ -57,6 +58,7 @@ function readFilters() {
   randomKey = known(r) ? r : '';
   return {query:q.get('q')||'', contest:validContests(q.get('contest'), Object.keys(CONTESTS)),
     subject:Object.hasOwn(SUBJECTS,q.get('subject'))?q.get('subject'):'',
+    type:Object.hasOwn(TYPES,q.get('type'))?q.get('type'):'',
     evidence:['live','archive','pending'].includes(q.get('evidence'))?q.get('evidence'):'',
     difficulty:['1','2','3','4','5','none'].includes(q.get('difficulty'))?q.get('difficulty'):'',
     done:Object.hasOwn(DONE,q.get('done'))?q.get('done'):'',
@@ -67,7 +69,7 @@ function readFilters() {
 function searchUrl(override={}) {
   const f = {...filters, ...override}, q = new URLSearchParams();
   const scramble = !('problem' in override) && (override.view ?? view) === 'list' && keyHidden(f.problem);
-  for (const [key,val] of Object.entries({q:f.query, contest:f.contest.join(','), subject:f.subject, evidence:f.evidence, difficulty:f.difficulty, done:f.done, from:f.from, to:f.to, problem:scramble ? '' : f.problem})) if (val) q.set(key, val);
+  for (const [key,val] of Object.entries({q:f.query, contest:f.contest.join(','), subject:f.subject, type:f.type, evidence:f.evidence, difficulty:f.difficulty, done:f.done, from:f.from, to:f.to, problem:scramble ? '' : f.problem})) if (val) q.set(key, val);
   if (scramble) q.set('r', scrambleKey(f.problem));
   if (f.tags.length) q.set('tags', f.tags.join(','));
   const v = override.view ?? view;
@@ -80,7 +82,7 @@ function searchUrl(override={}) {
   return location.pathname + (q.size ? '?' + q : '');
 }
 const entryUrl = p => searchUrl({...emptyFilters(), problem:p.key, view:'list'});
-const filtersActive = f => !!(f.query || f.contest.length || f.subject || f.from || f.to || f.evidence || f.difficulty || f.done || f.tags.length);
+const filtersActive = f => !!(f.query || f.contest.length || f.subject || f.type || f.from || f.to || f.evidence || f.difficulty || f.done || f.tags.length);
 
 function syncControls() {
   if (filters.evidence) $('more-filters').open = true;
@@ -148,6 +150,7 @@ function renderActive() {
   if (filters.query) chip(`“${filters.query}”`, () => update({query:''}));
   for (const id of filters.contest) chip(CONTESTS[id], () => update({contest:filters.contest.filter(x => x !== id)}));
   if (filters.subject) chip(SUBJECTS[filters.subject], () => update({subject:''}));
+  if (filters.type) chip(TYPES[filters.type], () => update({type:''}));
   if (filters.from || filters.to) chip(`Years ${filters.from || '…'}–${filters.to || '…'}`, () => update({from:'', to:''}));
   if (filters.evidence) chip(STATUS[filters.evidence], () => update({evidence:''}));
   if (filters.done) chip(DONE[filters.done], () => update({done:''}));
@@ -187,7 +190,7 @@ function problemRow(result) {
   if (progress?.hasNote(p.key)) { const t = node('span', 'note-tag', 'Notes'); t.title = 'You have notes on this problem'; head.append(t); }
   const rv = progress?.revisitOn(p.key);
   if (rv) { const due = rv <= todayStr(), t = node('span', `revisit-tag${due ? ' due' : ''}`, due ? 'Revisit due' : `Revisit ${shortDate(rv)}`); t.title = `You planned to come back to this on ${shortDate(rv)}`; head.append(t); }
-  if (!hidden) head.append(node('span', 'sub', `${CONTESTS[p.contest] || p.contestName}${p.section && !['Shortlist','Contest'].includes(p.section) ? ` ${p.section}` : ''}${p.subject ? ` · ${SUBJECTS[p.subject] || p.subject}` : ''}`));
+  if (!hidden) head.append(node('span', 'sub', `${p.contest === 'other' ? p.contestName : CONTESTS[p.contest] || p.contestName}${p.section && !['Shortlist','Contest'].includes(p.section) ? ` ${p.section}` : ''}${p.subject ? ` · ${SUBJECTS[p.subject] || p.subject}` : ''}`));
   if (!hidden && p.imo) { const t = node('span', 'imo-tag', imoLabel(p)); t.title = `Set at the IMO as ${imoLabel(p).replace(/^IMO (\d+) P(\d)$/, 'Problem $2 of IMO $1')}`; head.append(t); }
   if (filters.tags.length) head.append(node('span', 'sub match', `${result.primary ? 'Primary match' : 'Additional match'} · ${result.hits}/${filters.tags.length}`));
   const primary = cell('c-method');
@@ -1385,12 +1388,13 @@ async function setupProgress() {
   } catch (error) { progress = null; renderProgress(); console.error('Progress tracking unavailable:', error); }
 }
 
+let statementsByKey = {};
 async function start() {
   try {
     const response = await fetch('./data/catalogue.json', {cache:'no-cache'}); if (!response.ok) throw new Error(`HTTP ${response.status}`);
     data = await response.json();
     try {
-      const sources = await loadStatementSources();
+      const sources = await loadStatementSources(); statementsByKey = sources.statements || {};
       data.problems = withStatementOnlyProblems(data.problems, sources.statements);
     } catch (error) { console.warn('Additional statements unavailable:', error); }
     try {
@@ -1401,6 +1405,7 @@ async function start() {
       const r = await fetch('./data/imo.json?v=20261209-imo', {cache:'no-cache'}); if (!r.ok) throw new Error(`HTTP ${r.status}`);
       data.problems = withImo(data.problems, (await r.json()).papers);
     } catch (error) { console.warn('IMO problem numbers unavailable:', error); }
+    data.problems = withProblemType(data.problems, statementsByKey);
     const options = collectionOptions(data.problems, CONTESTS);
     for (const o of options) CONTESTS[o.id] = o.label;
     setupContests(options);
@@ -1453,7 +1458,7 @@ async function start() {
     });
     await setupProgress();
     try {
-      const {createNotebook} = await import('./notebook.mjs?v=20261209-nest');
+      const {createNotebook} = await import('./notebook.mjs?v=20261210-otis2');
       const keys = new Set(data.problems.map(p => p.key)), byKey = new Map(data.problems.map(p => [p.key, p]));
       notebook = createNotebook({store: progress, has: k => keys.has(k), hrefFor: k => entryUrl(byKey.get(k)), open: k => openProblem(byKey.get(k))});
     } catch (error) { console.error('Notebook unavailable:', error); }

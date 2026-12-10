@@ -2,6 +2,9 @@ export function normalize(text) {
   return String(text ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 }
 export function problemName(problem) {
+  // 'other' ids start with a short contest name ("Singapore 5"), so the full contestName isn't repeated; an id
+  // without one ("A5") gets the contestName in front.
+  if (problem.contest === 'other') return /\S \S/.test(problem.id) ? `${problem.year} ${problem.id}` : `${problem.year} ${problem.contestName || 'Other'} ${problem.id}`;
   const rmmShortlist = problem.contest === 'rmm'
     && (problem.section === 'Shortlist' || /^SL\s+/i.test(String(problem.id)));
   const collection = problem.contest === 'isl' ? 'ISL'
@@ -38,6 +41,7 @@ export function selectProblems(problems, taxonomy, filters = {}) {
     if (filters.problem && p.key !== filters.problem) return false;
     if (contests.size && !contests.has(p.contest)) return false;
     if (filters.subject && p.subject !== filters.subject) return false;
+    if (filters.type && !!p.computational !== (filters.type === 'computational')) return false;
     if (filters.evidence && p.forumStatus !== filters.evidence) return false;
     if (filters.difficulty && (filters.difficulty === 'none' ? p.difficulty != null : String(p.difficulty) !== filters.difficulty)) return false;
     if (filters.from && p.year < Number(filters.from)) return false;
@@ -93,7 +97,11 @@ export function withDifficulty(problems, mohs) {
 }
 
 // ---- "Add by name": turn text like "2019 ISL C6, USAMO 2021/3, TSTST 2019 P4" into catalogue keys.
-const CONTEST_WORDS = [[/\bchina\s*tst\b|\bctst\b/, 'chinatst'], [/\biran\s*tst\b/, 'irantst'], [/\b(?:usa\s*)?tstst\b/, 'usatstst'], [/\busa\s*tst\b|\busatst\b|\btst\b/, 'usatst'], [/\busamo\b/, 'usamo'], [/\belmo\b/, 'elmo'],
+const CONTEST_WORDS = [[/\bchina\s*tst\b|\bctst\b/, 'chinatst'], [/\biran\s*tst\b/, 'irantst'], [/\bromania\s*tst\b/, 'romtst'],
+  [/\botis\s*mock(?:\s*aime)?\b/, 'otismock'], [/\belmo\s*(?:sl|shortlist)\b/, 'elmosl'], [/\bjbmo\b|\bjunior\s*balkan(?:\s*mo)?\b/, 'jbmo'],
+  [/\b(?:usa)?jmo\b/, 'jmo'], [/\bputnam\b/, 'putnam'], [/\baime\b/, 'aime'], [/\bhmmt\b|\bhmic\b/, 'hmmt'], [/\bbamo\b/, 'bamo'],
+  [/\bpumac\b/, 'pumac'], [/\bmath\s*prize(?:\s*for\s*girls)?\b|\bmp4g\b/, 'mathprize'], [/\btournament\s*of\s*towns\b|\btot\b/, 'tot'],
+  [/\binmo\b|\bindia\s*mo\b/, 'inmo'], [/\bcgmo\b|\bchina\s*girls?\s*mo\b/, 'cgmo'], [/\bchina\s*mo\b/, 'chinamo'], [/\b(?:usa\s*)?tstst\b/, 'usatstst'], [/\busa\s*tst\b|\busatst\b|\btst\b/, 'usatst'], [/\busamo\b/, 'usamo'], [/\belmo\b/, 'elmo'],
   [/\brmm\b/, 'rmm'], [/\begmo\b/, 'egmo'], [/\bapmo\b/, 'apmo'], [/\busemo\b/, 'usemo'],
   [/\bbalkan\s*(?:mo\s*)?(?:sl|shortlist)\b/, 'balkansl'], [/\bbaltic\s*way\b/, 'balticway'], [/\bmemo\b/, 'memo'],
   [/\bcmo\b|\bcanad(?:a|ian)\s*(?:mo)?\b/, 'cmo'],
@@ -103,7 +111,7 @@ export function parseProblemList(text, problems) {
   // China and Iran TST ids are 'T1 P5': accept 'T1 5' (the 'p' is stripped below) and, for China, the bare
   // problem number (unique in a year).
   for (const p of problems) {
-    const m = ['chinatst', 'irantst'].includes(p.contest) && String(p.id).match(/^T(\d+) P(\d+)$/);
+    const m = ['chinatst', 'irantst', 'romtst'].includes(p.contest) && String(p.id).match(/^T(\d+) P(\d+)$/);
     if (!m) continue;
     index.set(`${p.contest}|${p.year}|t${m[1]}${m[2]}`, p.key);
     if (p.contest === 'chinatst') index.set(`chinatst|${p.year}|${m[2]}`, p.key);
@@ -117,7 +125,11 @@ export function parseProblemList(text, problems) {
     if (/^[a-z]+:\d{4}:\S/.test(item)) { const exact = problems.find(p => p.key === item); if (exact) keys.push(exact.key); else missing.push(item); continue; }
     // "IMO 2005/1", "IMO 2005 P1", "IMO 2005 Problem 1": the ISL problem that was set as that IMO problem.
     const imo = s.match(/\bimo\s*((?:19|20)\d\d)\s*(?:\/|#|p|problem)?\s*([1-6])\b/);
-    if (imo) { const key = byImo.get(`${imo[1]}/${imo[2]}`); if (key) keys.push(key); else missing.push(item); continue; }
+    if (imo) {
+      // An ISL problem set at the IMO, else an IMO problem kept as its own row (the papers before 1990).
+      const key = byImo.get(`${imo[1]}/${imo[2]}`) || index.get(`imo|${imo[1]}|${imo[2]}`);
+      if (key) keys.push(key); else missing.push(item); continue;
+    }
     const contest = CONTEST_WORDS.find(([re]) => re.test(s))?.[1];
     const year = s.match(/\b(19|20)\d\d\b/)?.[0];
     if (!contest || !year) { missing.push(item); continue; }

@@ -90,3 +90,18 @@ export function withInside(list, id) {
   walk(id);
   return out;
 }
+
+// Practising a collection: its own problems, then those of each collection inside it (tree order), each problem
+// once, with the collection it came from (where "done here" is marked). isProblem filters out sections and keys
+// that aren't on the site.
+export function practiceItems(list, id, isProblem) {
+  const byIdMap = byId(list), seen = new Set(), items = [];
+  if (!byIdMap.has(id)) return items;
+  for (const cid of withInside(list, id)) {
+    for (const key of byIdMap.get(cid).keys || []) {
+      if (seen.has(key) || !isProblem(key)) continue;
+      seen.add(key); items.push({key, from: cid});
+    }
+  }
+  return items;
+}

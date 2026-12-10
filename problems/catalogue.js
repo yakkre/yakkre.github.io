@@ -3,7 +3,7 @@ import {renderStatement, typesetMath, loadStatementSources, statementElement} fr
 import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261210-contests2';
 import {withStatementOnlyProblems, collectionOptions, catalogueTotals, withProblemType} from './statement-catalogue.mjs?v=20261210-contests2';
 import {createGridPicker} from './grid-picker.mjs?v=20261210-contests2';
-import {treeRows, ancestors, moveTargets, canAddInside, withInside} from './collection-tree.mjs?v=20261210-pick';
+import {treeRows, ancestors, moveTargets, canAddInside, withInside, practiceItems} from './collection-tree.mjs?v=20261210-practice';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
 
 const START_HREF = location.href; // before render() rewrites the URL: a sign-in link's code is in it
@@ -1093,8 +1093,9 @@ function renderCollections() {
     titles.append(node('h2', null, c.name));
     if (c.description) titles.append(node('p', 'coll-desc', c.description));
     const actions = node('div', 'coll-actions');
-    const practise = button('primary', 'Practice', () => startPractice(c, byKey), 'Work through this collection one problem at a time: statement first, method hints on request, with a timer');
-    practise.disabled = !keys.length;
+    const inside = practiceList(c).length - keys.length;
+    const practise = button('primary', 'Practice', () => startPractice(c), `Work through this collection${inside > 0 ? ' and the collections inside it' : ''} one problem at a time: statement first, method hints on request, with a timer`);
+    practise.disabled = !practiceList(c).length;
     const printB = button(null, 'Print', e => printCollection(c.name, c.description, items, byKey, e.currentTarget), 'Print the statements as a problem set (or save as PDF)');
     printB.disabled = !keys.length;
     actions.append(practise, printB, button(null, 'Edit', () => { editing = c.id; render(); }),
@@ -1118,7 +1119,8 @@ function renderCollections() {
     const kids = list.filter(x => x.parent === c.id);
     if (kids.length) {
       const box2 = node('section', 'coll-kids'); box2.setAttribute('aria-label', 'Collections inside this one');
-      box2.append(node('p', 'collect-sub', `Inside this collection (${kids.length})`));
+      const total = practiceList(c).length;
+      box2.append(node('p', 'collect-sub', `Inside this collection (${kids.length}) · ${total} problem${total === 1 ? '' : 's'} in all, for Practice`));
       const kl = node('ul');
       for (const k of kids) {
         const {keys: kk, d: kd} = collectionCount(k, byKey), more = list.filter(x => x.parent === k.id).length;
@@ -1147,15 +1149,19 @@ function renderCollections() {
 let practiceId = '';
 const SKIP_KEY = 'raindrops.practiceSkipDone';
 const skipDone = () => { try { return localStorage.getItem(SKIP_KEY) === '1'; } catch { return false; } };
-function practiceKeys(c, current) {
-  const byKey = new Set(data.problems.map(p => p.key));
-  const all = c.keys.filter(k => byKey.has(k));
-  return skipDone() ? all.filter(k => k === current || !progress.isDoneIn(c.id, k)) : all;
+// A collection is practised with everything inside it: [{key, from}], from = the collection holding the problem.
+function practiceList(c) {
+  const onSite = new Set(data.problems.map(p => p.key));
+  return practiceItems(progress.collections(), c.id, k => onSite.has(k));
 }
-function startPractice(c, byKey) {
-  const keys = c.keys.filter(k => byKey.has(k));
-  const first = keys.find(k => !progress.isDoneIn(c.id, k)) || keys[0];
-  if (first) openPractice(c.id, first);
+function practiceKeys(c, current) {
+  const all = practiceList(c);
+  return skipDone() ? all.filter(it => it.key === current || !progress.isDoneIn(it.from, it.key)) : all;
+}
+function startPractice(c) {
+  const items = practiceList(c);
+  const first = items.find(it => !progress.isDoneIn(it.from, it.key)) || items[0];
+  if (first) openPractice(c.id, first.key);
 }
 function openPractice(id, key) {
   filters = {...emptyFilters(), problem: key}; view = 'list'; currentColl = ''; sharedId = ''; page = 1; practiceId = id;
@@ -1166,14 +1172,19 @@ function openPractice(id, key) {
 function renderPractice(shown) {
   const bar = $('practice-bar');
   const c = practiceId && progress?.collection(practiceId);
-  const on = !!(shown && c && c.keys.includes(shown.key));
+  const item = shown && c && practiceList(c).find(it => it.key === shown.key);
+  const on = !!item;
   if (!on) practiceId = shown ? '' : practiceId;
   document.body.classList.toggle('practicing', on);
   bar.hidden = !on;
   if (!on) { stopTimer(); return; }
-  const keys = practiceKeys(c, shown.key), i = keys.indexOf(shown.key), byKey = new Map(data.problems.map(p => [p.key, p]));
-  let section = ''; for (const k of c.keys) { if (k === shown.key) break; if (isSection(k)) section = sectionTitle(k); }
-  const here = progress.isDoneIn(c.id, shown.key);
+  const keys = practiceKeys(c, shown.key).map(it => it.key), i = keys.indexOf(shown.key);
+  // Where the problem sits: the collections below the practised one, then a section heading inside its own collection.
+  const holder = progress.collection(item.from), list = progress.collections();
+  const path = item.from === c.id ? [] : [...ancestors(list, item.from).map(a => a.id).slice(ancestors(list, item.from).findIndex(a => a.id === c.id) + 1), item.from];
+  let section = ''; for (const k of holder.keys) { if (k === shown.key) break; if (isSection(k)) section = sectionTitle(k); }
+  section = [...path.map(id => progress.collection(id).name), section].filter(Boolean).join(' › ');
+  const here = progress.isDoneIn(item.from, shown.key);
   const where = node('div', 'practice-where');
   where.append(node('span', 'collect-sub', 'Practice'), node('strong', null, c.name),
     node('span', 'sub', `${section ? `${section} · ` : ''}${i + 1} of ${keys.length}`));
@@ -1182,13 +1193,13 @@ function renderPractice(shown) {
   const next = button(null, 'Next →', () => openPractice(c.id, keys[i + 1])); next.disabled = i >= keys.length - 1;
   const time = node('span', 'practice-time'); time.id = 'practice-time';
   const pause = button('practice-pause', timer.paused ? 'Resume' : 'Pause', () => { if (timer.paused) resumeTimer(); else pauseTimer(); renderPractice(shown); }, 'Pause or resume the timer for this problem');
-  const done = button(`coll-done${here ? ' is-on' : ''}`, here ? '✓ Done here' : 'Done here', () => progress.toggleDoneIn(c.id, shown.key), 'Mark done in this collection');
+  const done = button(`coll-done${here ? ' is-on' : ''}`, here ? '✓ Done here' : 'Done here', () => progress.toggleDoneIn(item.from, shown.key), `Mark done in ${holder.name}`);
   const skip = node('label', 'practice-skip'), cb = node('input'); cb.type = 'checkbox'; cb.checked = skipDone();
   cb.addEventListener('change', () => { try { localStorage.setItem(SKIP_KEY, cb.checked ? '1' : '0'); } catch {} renderPractice(shown); });
   skip.append(cb, ' Skip done');
   const exit = button(null, 'Exit', () => { const id = c.id; stopTimer(); practiceId = ''; view = 'collections'; currentColl = id; filters.problem = ''; history.pushState(null, '', searchUrl()); render(); }, 'Back to the collection');
   nav.append(prev, next, time, pause, done, skip, exit);
-  const note = progress.collectionNote(c.id, shown.key);
+  const note = progress.collectionNote(item.from, shown.key);
   bar.replaceChildren(where, nav);
   if (note) bar.append(node('p', 'coll-note', note));
   timerFor(shown.key); showTime();
@@ -1417,7 +1428,7 @@ function setupProblemView() {
 
 async function setupProgress() {
   try {
-    const {createProgress} = await import('./progress.mjs?v=20261210-pick2');
+    const {createProgress} = await import('./progress.mjs?v=20261210-practice');
     progress = createProgress({startHref: START_HREF, validKeys: new Set(data.problems.map(p => p.key)), onChange: () => { renderProgress(); render(); notebook?.refresh(); }});
     $('signin-form').addEventListener('submit', async e => {
       e.preventDefault(); const b = e.submitter || e.target.querySelector('button'); b.disabled = true;

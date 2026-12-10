@@ -49,9 +49,18 @@ function appendStatementText(parent, text) {
   }
   parent.append(document.createTextNode(text.slice(position)));
 }
+// A period, comma, semicolon or colon written just after a displayed formula ("$$…$$." or "\[…\].") would sit on a
+// line of its own under the display; move it inside, where it ends the formula.
+export function punctuationIntoDisplay(text) {
+  // Only a single mark (not a decimal or an ellipsis), and only into a display that doesn't already end in one.
+  const into = (open, close) => (whole, math, p) => /[.,;:]\s*$/.test(math) ? whole : `${open}${math}${p}${close}`;
+  return String(text)
+    .replace(/\$\$([^$]+?)\$\$[ \t]*([.,;:])(?![\d.,;:])/g, into('$$', '$$'))
+    .replace(/\\\[([\s\S]+?)\\\][ \t]*([.,;:])(?![\d.,;:])/g, into('\\[', '\\]'));
+}
 function statementBody(statement) {
   const body = element('div', null, 'statement-text');
-  const text = statement.text.replace(/\n[ \t]*\n(?:[ \t]*\n)+/g, '\n\n');
+  const text = punctuationIntoDisplay(statement.text.replace(/\n[ \t]*\n(?:[ \t]*\n)+/g, '\n\n'));
   // Keep forum text inert. Only archived Markdown image references get special handling.
   const pattern = /!\[([^\]]*)\]\((https:\/\/[^\s)]+|figures\/[A-Za-z0-9_-]+\.png)\)/g;
   let position = 0;

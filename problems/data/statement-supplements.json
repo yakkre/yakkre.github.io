@@ -24095,6 +24095,206 @@
       "author": "jollyman",
       "postDate": "2024-04-30",
       "retrieved": "2026-12-09"
+    },
+    "mathprize:2024:4": {
+      "text": "You have a rectangular grid of squares, 3 columns wide and 6 rows high. How many ways are there to color half of its 18 squares black and the other half white so that no two rows have the exact same pattern of black and white squares?",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2024/mathprize2024problems.pdf",
+      "sourceYear": 2024,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2024/4",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 3,
+      "sourceSha256": "b492c2a3760d2642d139ea02e35bbaf952a509a1007cd709815ef24f52bc58f9",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2024:13": {
+      "text": "Let $p$ be the unique polynomial of degree 6 such that\n\n\\[p(n)=(-1)^n \\binom{6}{n}\\]\n\nfor $n=0,1,2,3,\\ldots,6$. What is $p(7)$?",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2024/mathprize2024problems.pdf",
+      "sourceYear": 2024,
+      "sourceProblem": "13",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2024/13",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 6,
+      "sourceSha256": "b492c2a3760d2642d139ea02e35bbaf952a509a1007cd709815ef24f52bc58f9",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2024:14": {
+      "text": "The set $S$ contains 2024 elements. What is the size of a largest collection $C$ of subsets of $S$ with the property that the intersection of every three subsets in $C$ is nonempty, but the intersection of every four is empty?",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2024/mathprize2024problems.pdf",
+      "sourceYear": 2024,
+      "sourceProblem": "14",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2024/14",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 6,
+      "sourceSha256": "b492c2a3760d2642d139ea02e35bbaf952a509a1007cd709815ef24f52bc58f9",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2023:1": {
+      "text": "The frame of a painting has the form of a $105''$ by $105''$ square with a $95''$ by $95''$ square removed from its center. The frame is built out of congruent isosceles trapezoids with angles measuring $45^\\circ$ and $135^\\circ$. Each trapezoid has one base on the frame’s outer edge and one base on the frame’s inner edge. Each outer edge of the frame contains an odd number of trapezoid bases that alternate long, short, long, short, etc. What is the maximum possible number of trapezoids in the frame?",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2023/mathprize2023problems.pdf",
+      "sourceYear": 2023,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2023/1",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 3,
+      "sourceSha256": "48471992367fb2a4d03aa60555b49f61d1297fb618f87abb522162fd63b338a8",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2023:4": {
+      "text": "Let $\\triangle A_1A_2A_3$ be an equilateral triangle with unit side length. For $k=1,2,\\text{ and }3$, let $B_k$ be the point on the boundary of $\\triangle A_1A_2A_3$ located $1/3$ unit away from $A_k$ in the clockwise direction and let $C_k$ be the point on the boundary of $\\triangle A_1A_2A_3$ located $1/3$ unit away from $A_k$ in the counterclockwise direction. What fraction of the area of $\\triangle A_1A_2A_3$ is the area of the intersection of $\\triangle B_1B_2B_3$ and $\\triangle C_1C_2C_3$? Express your answer as a fraction in simplest form.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2023/mathprize2023problems.pdf",
+      "sourceYear": 2023,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2023/4",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 3,
+      "sourceSha256": "48471992367fb2a4d03aa60555b49f61d1297fb618f87abb522162fd63b338a8",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2022:1": {
+      "text": "Determine the real value of $t$ that minimizes the expression\n\n\\[\\sqrt{t^2+(t^2-1)^2}+\\sqrt{(t-14)^2+(t^2-46)^2}.\\]\n\nExpress your answer as a fraction in simplest form.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2022/mathprize2022problems.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2022/1",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "09618c501aa9b2cd978671bebce66633f807abe12f11dedb91c0659d52aefd1b",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2022:2": {
+      "text": "Let $b$ and $c$ be random integers from the set $\\{1,2,\\ldots,100\\}$, chosen uniformly and independently. What is the probability that the roots of the quadratic $x^2+bx+c$ are real? Express your answer as a fraction in simplest form.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2022/mathprize2022problems.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2022/2",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "09618c501aa9b2cd978671bebce66633f807abe12f11dedb91c0659d52aefd1b",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2022:4": {
+      "text": "Determine the largest integer $n$ such that $n<103$ and $n^3-1$ is divisible by 103.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2022/mathprize2022problems.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2022/4",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "09618c501aa9b2cd978671bebce66633f807abe12f11dedb91c0659d52aefd1b",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2022:6": {
+      "text": "An L-shaped region is formed by attaching two 2 by 5 rectangles to adjacent sides of a 2 by 2 square as shown below.\n\n![L-shaped region with side lengths](figures/mathprize-2022-6.png)\n\nThe resulting shape has an area of 24 square units. How many ways are there to tile this shape with 2 by 1 dominos (each of which may be placed horizontally or vertically)?",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2022/mathprize2022problems.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "6",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2022/6",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 3,
+      "sourceSha256": "09618c501aa9b2cd978671bebce66633f807abe12f11dedb91c0659d52aefd1b",
+      "verified": "2026-12-09",
+      "figures": [
+        {
+          "src": "figures/mathprize-2022-6.png",
+          "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2022/mathprize2022problems.pdf",
+          "sourcePage": 3,
+          "sourceSha256": "09618c501aa9b2cd978671bebce66633f807abe12f11dedb91c0659d52aefd1b",
+          "cropped": "2026-12-09"
+        }
+      ]
+    },
+    "mathprize:2019:1": {
+      "text": "In the USA, standard letter-size paper is 8.5 inches wide and 11 inches long. What is the largest integer that cannot be written as a sum of a whole number (possibly zero) of 8.5’s and a whole number (possibly zero) of 11’s?",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2019/mathprize2019problems.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2019/1",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "e1dbb9e00c1368d89263211f649e1013f707372243bfaca6d3dc4571411a2bbd",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2019:3": {
+      "text": "The degree measures of the six interior angles of a convex hexagon form an arithmetic sequence (not necessarily in cyclic order). The common difference of this arithmetic sequence can be any real number in the open interval $(-D,D)$. Compute the greatest possible value of $D$.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2019/mathprize2019problems.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2019/3",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "e1dbb9e00c1368d89263211f649e1013f707372243bfaca6d3dc4571411a2bbd",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2019:4": {
+      "text": "A paper equilateral triangle with area 2019 is folded over a line parallel to one of its sides. What is the greatest possible area of the overlap of folded and unfolded parts of the triangle?",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2019/mathprize2019problems.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2019/4",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "e1dbb9e00c1368d89263211f649e1013f707372243bfaca6d3dc4571411a2bbd",
+      "verified": "2026-12-09"
+    },
+    "mathprize:2019:16": {
+      "text": "The figure shows a regular heptagon with sides of length 1.\n\n![Regular heptagon with the indicated segment d](figures/mathprize-2019-16.png)\n\nDetermine the indicated length $d$. Express your answer in simplified radical form.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2019/mathprize2019problems.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "16",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2019/16",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 5,
+      "sourceSha256": "e1dbb9e00c1368d89263211f649e1013f707372243bfaca6d3dc4571411a2bbd",
+      "verified": "2026-12-09",
+      "figures": [
+        {
+          "src": "figures/mathprize-2019-16.png",
+          "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2019/mathprize2019problems.pdf",
+          "sourcePage": 5,
+          "sourceSha256": "e1dbb9e00c1368d89263211f649e1013f707372243bfaca6d3dc4571411a2bbd",
+          "cropped": "2026-12-09"
+        }
+      ]
+    },
+    "mathprize:2019:20": {
+      "text": "Evaluate the infinite product\n\n\\[\\prod_{k=2}^\\infty \\left(1-4\\sin^2\\frac{\\pi}{3\\cdot 2^k}\\right).\\]\n\nExpress your answer as a fraction in simplest form.",
+      "kind": "official",
+      "sourceUrl": "https://mathprize.atfoundation.org/resources/past-tests/2019/mathprize2019problems.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "20",
+      "sourceFormat": "pdf",
+      "sourceSection": "Math Prize 2019/20",
+      "sourceLabel": "Official Math Prize for Girls problem paper",
+      "sourcePage": 6,
+      "sourceSha256": "e1dbb9e00c1368d89263211f649e1013f707372243bfaca6d3dc4571411a2bbd",
+      "verified": "2026-12-09"
     }
   }
 }

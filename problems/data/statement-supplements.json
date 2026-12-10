@@ -23797,6 +23797,214 @@
       "author": "Kent Merryfield",
       "postDate": "2008-12-07",
       "retrieved": "2026-12-09"
+    },
+    "putnam:2014:B2": {
+      "text": "Suppose that $f$ is a function on the interval $[1,3]$ such that $-1\\le f(x)\\le 1$ for all $x$ and $\\displaystyle \\int_1^3f(x)\\,dx=0.$ How large can $\\displaystyle\\int_1^3\\frac{f(x)}x\\,dx$ be?",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h616735p3674020",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2014-12-07",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2014:B4": {
+      "text": "Show that for each positive integer $n,$ all the roots of the polynomial\n\n\\[\\sum_{k=0}^n 2^{k(n-k)}x^k\\]\n\nare real numbers.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h616738p3674025",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2014-12-07",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2013:A5": {
+      "text": "For $m\\ge 3,$ a list of $\\binom m3$ real numbers $a_{ijk}$ $(1\\le i<j<k\\le m)$ is said to be area definite for $\\mathbb{R}^n$ if the inequality\n\n\\[\\sum_{1\\le i<j<k\\le m}a_{ijk}\\cdot\\text{Area}(\\triangle A_iA_jA_k)\\ge0\\]\n\nholds for every choice of $m$ points $A_1,\\dots,A_m$ in $\\mathbb{R}^n.$ For example, the list of four numbers $a_{123}=a_{124}=a_{134}=1, a_{234}=-1$ is area definite for $\\mathbb{R}^2.$ Prove that if a list of $\\binom m3$ numbers is area definite for $\\mathbb{R}^2,$ then it is area definite for $\\mathbb{R}^3.$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h566366p3315670",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2013-12-08",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2013:A6": {
+      "text": "Define a function $w:\\mathbb{Z}\\times\\mathbb{Z}\\to\\mathbb{Z}$ as follows. For $|a|,|b|\\le 2,$ let $w(a,b)$ be as in the table shown; otherwise, let $w(a,b)=0.$\n\n\\[\\begin{array}{|lr|rrrrr|}\\hline &&&&b&&\\\\ &w(a,b)&-2&-1&0&1&2\\\\ \\hline &-2&-1&-2&2&-2&-1\\\\ &-1&-2&4&-4&4&-2\\\\ a&0&2&-4&12&-4&2\\\\ &1&-2&4&-4&4&-2\\\\ &2&-1&-2&2&-2&-1\\\\ \\hline\\end{array}\\]\n\nFor every finite subset $S$ of $\\mathbb{Z}\\times\\mathbb{Z},$ define\n\n\\[A(S)=\\sum_{(\\mathbf{s},\\mathbf{s'})\\in S\\times S} w(\\mathbf{s}-\\mathbf{s'}).\\]\n\nProve that if $S$ is any finite nonempty subset of $\\mathbb{Z}\\times\\mathbb{Z},$ then $A(S)>0.$ (For example, if $S=\\{(0,1),(0,2),(2,0),(3,1)\\},$ then the terms in $A(S)$ are $12,12,12,12,4,4,0,0,0,0,-1,-1,-2,-2,-4,-4.$)",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h566367p3315672",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2013-12-08",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2006:B5": {
+      "text": "For each continuous function $f: [0,1]\\to\\mathbb{R},$ let $I(f)=\\int_{0}^{1}x^{2}f(x)\\,dx$ and $J(f)=\\int_{0}^{1}x\\left(f(x)\\right)^{2}\\,dx.$ Find the maximum value of $I(f)-J(f)$ over all such functions $f.$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h122456p694702",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2006-12-03",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2005:A5": {
+      "text": "Evaluate $\\int_0^1\\frac{\\ln(x+1)}{x^2+1}\\,dx.$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h64436p383281",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2005-12-04",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2004:A5": {
+      "text": "An $m\\times n$ checkerboard is colored randomly: each square is independently assigned red or black with probability $\\frac12.$ we say that two squares, $p$ and $q$, are in the same connected monochromatic region if there is a sequence of squares, all of the same color, starting at $p$ and ending at $q,$ in which successive squares in the sequence share a common side. Show that the expected number of connected monochromatic regions is greater than $\\frac{mn}8.$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h20502p134605",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2004-12-10",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2004:B5": {
+      "text": "Evaluate $\\lim_{x\\to 1^-}\\prod_{n=0}^{\\infty}\\left(\\frac{1+x^{n+1}}{1+x^n}\\right)^{x^n}$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h20512p134623",
+      "post": 1,
+      "author": "jmerry",
+      "postDate": "2004-12-10",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2003:A6": {
+      "text": "For a set $S$ of nonnegative integers, let $r_S(n)$ denote the number of ordered pairs $(s_1, s_2)$ such that $s_1 \\in S$, $s_2 \\in S$, $s_1 \\neq s_2$, and $s_1 + s_2 = n$. Is it possible to partition the nonnegative integers into two sets $A$ and $B$ in such a way that $r_A(n) = r_B(n)$ for all $n$?",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h413605p2325361",
+      "post": 1,
+      "author": "btilm305",
+      "postDate": "2011-06-22",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2003:B3": {
+      "text": "Show that for each positive integer $n$,\n\n\\[n!=\\prod_{i=1}^n \\; \\text{lcm} \\; \\{1, 2, \\ldots, \\left\\lfloor\\frac{n}{i} \\right\\rfloor\\}\\]\n\n(Here lcm denotes the least common multiple, and $\\lfloor x\\rfloor$ denotes the greatest integer $\\le x$.)",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h413609p2325386",
+      "post": 1,
+      "author": "btilm305",
+      "postDate": "2011-06-22",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2003:B6": {
+      "text": "Let $f(x)$ be a continuous real-valued function defined on the interval $[0, 1]$. Show that\n\n\\[\\int_0^1\\int_0^1|f(x)+f(y)|dx \\; dy \\ge \\int_0^1 |f(x)|dx\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h413612p2325401",
+      "post": 1,
+      "author": "btilm305",
+      "postDate": "2011-06-22",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2002:A3": {
+      "text": "Let $n$ be an integer greater than $1$ and let $T_n$ be the number of non empty subsets $S$ of $\\{1,2,\\ldots,n\\}$ with the property that the average of the elements of $S$ is an integer. Prove that $T_n - n$ is always even.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h442824p2494271",
+      "post": 1,
+      "author": "waver123",
+      "postDate": "2011-11-02",
+      "retrieved": "2026-12-09",
+      "sourceCaveat": "The first post capitalizes the initial $n$ inconsistently. The original contest paper uses lowercase $n$ throughout."
+    },
+    "putnam:2002:B1": {
+      "text": "Shanille O'Keal shoots free throws on a basketball court. She hits the first and misses the second, and thereafter the probability that she hits the next shot is equal to the proportion of shots she has hit so far. What is the probability she hits exactly $50$ of her first $100$ shots?",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h469261p2626894",
+      "post": 1,
+      "author": "ahaanomegas",
+      "postDate": "2012-03-12",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2000:B1": {
+      "text": "Let $a_j$, $b_j$, $c_j$ be integers for $1 \\le j \\le N$. Assume for each $j$, at least one of $a_j$, $b_j$, $c_j$ is odd. Show that there exists integers $r, s, t$ such that $ra_j+sb_j+tc_j$ is odd for at least $\\tfrac{4N}{7}$ values of $j$, $1 \\le j \\le N$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h429341p2429217",
+      "post": 1,
+      "author": "ahaanomegas",
+      "postDate": "2011-09-06",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2000:B2": {
+      "text": "Prove that the expression\n\n\\[ \\dfrac {\\text {gcd}(m, n)}{n} \\dbinom {n}{m} \\]\n\nis an integer for all pairs of integers $ n \\ge m \\ge 1 $.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h429342p2429218",
+      "post": 1,
+      "author": "ahaanomegas",
+      "postDate": "2011-09-06",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:1996:B6": {
+      "text": "Let $(a_1,b_1),(a_2,b_2),\\ldots ,(a_n,b_n)$ be the vertices of a convex polygon containing the origin in its interior. Prove that there are positive real numbers $x,y$ such that :\n\n\\[ (a_1,b_1)x^{a_1}y^{b_1}+(a_2,b_2)x^{a_2}y^{b_2}+\\ldots +(a_n,b_n)x^{a_n}y^{b_n}=(0,0) \\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h592561p3512985",
+      "post": 1,
+      "author": "joybangla",
+      "postDate": "2014-06-06",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:1981:A2": {
+      "text": "Two distinct squares of the $8\\times8$ chessboard $C$ are said to be adjacent if they have a vertex or side in common. Also, $g$ is called a $C$-gap if for every numbering of the squares of $C$ with all the integers $1, 2, \\ldots, 64$ there exist two adjacent squares whose numbers differ by at least $g$. Determine the largest $C$-gap $g$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2813953",
+      "post": 1,
+      "author": "sqrtX",
+      "postDate": "2022-03-31",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:1980:A3": {
+      "text": "Evaluate\n\n\\[\\int_{0}^{ \\pi \\slash 2} \\frac{ dx}{1+( \\tan x)^{\\sqrt{2}} }\\;.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2814485",
+      "post": 1,
+      "author": "sqrtX",
+      "postDate": "2022-04-01",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:1976:B6": {
+      "text": "As usual, let $\\sigma (N)$ denote the sum of all the (positive integral) divisors of $N.$ (Included among these divisors are $1$ and $N$ itself.) For example, if $p$ is a prime, then $\\sigma (p)=p+1.$ Motivated by the notion of a \"perfect\" number, a positive integer $N$ is called \"quasiperfect\" if $\\sigma (N) =2N+1.$ Prove that every quasiperfect number is the square of an odd integer.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2827959",
+      "post": 1,
+      "author": "ZETA_in_olympiad",
+      "postDate": "2022-04-19",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:1969:A1": {
+      "text": "Let $f(x,y)$ be a polynomial with real coefficients in the real variables $x$ and $y$ defined over the entire $xy$-plane. What are the possibilities for the range of $f(x,y)?$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2813713p24836484",
+      "post": 1,
+      "author": "sqrtX",
+      "postDate": "2022-03-31",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:1969:A4": {
+      "text": "Show that\n\n\\[\\int_{0}^{1} x^{x} \\, dx = \\sum_{n=1}^{\\infty} \\frac{(-1)^{n+1}}{n^n }.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2813717p24836492",
+      "post": 1,
+      "author": "sqrtX",
+      "postDate": "2022-03-31",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:1968:A6": {
+      "text": "Find all polynomials whose coefficients are all $\\pm1$ and whose roots are all real.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2784312",
+      "post": 1,
+      "author": "sqrtX",
+      "postDate": "2022-02-19",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:1956:B7": {
+      "text": "The polynomials $P(z)$ and $Q(z)$ with complex coefficients have the same set of numbers for their zeros but possibly different multiplicities. The same is true for the polynomials\n\n\\[P(z)+1 \\;\\; \\text{and} \\;\\; Q(z)+1.\\]\n\nProve that $P(z)=Q(z).$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2878057",
+      "post": 1,
+      "author": "sqrtX",
+      "postDate": "2022-07-05",
+      "retrieved": "2026-12-09"
     }
   }
 }

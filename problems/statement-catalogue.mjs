@@ -5,8 +5,8 @@
 export const CONTEST_NAMES = {usatst:'USA TST', rmm:'RMM', usatstst:'USA TSTST', usamo:'USAMO', elmo:'ELMO',
   chinatst:'China TST', egmo:'EGMO', apmo:'APMO', balkansl:'Balkan MO Shortlist', balticway:'Baltic Way',
   usemo:'USEMO', allrussia:'All-Russian MO', irantst:'Iran TST', memo:'MEMO', cmo:'Canadian MO',
-  // Problems from OTIS units (user, 2026-12-10): only the problems the units use, not whole contests. Sources with
-  // fewer than eight such problems share 'other', and each of those entries names its contest (contestName).
+  // Added 2026-12-10: selected problems only, not whole contests. Smaller sources share 'other', and each of those
+  // entries names its contest (contestName).
   imo:'IMO', jmo:'USAJMO', putnam:'Putnam', aime:'AIME', hmmt:'HMMT', mathprize:'Math Prize for Girls', bamo:'BAMO',
   pumac:'PUMaC', otismock:'OTIS Mock AIME', tot:'Tournament of Towns', romtst:'Romania TST', elmosl:'ELMO Shortlist',
   inmo:'India MO', cgmo:'China Girls MO', chinamo:'China MO', jbmo:'Junior Balkan MO', other:'Other contests'};

@@ -1,8 +1,8 @@
-import {normalize, parseTagInput, selectProblems, validTagIds, validContests, problemName, withDifficulty, withImo, imoLabel, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261210-otis2';
-import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261210-otis2';
-import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261210-otis2';
-import {withStatementOnlyProblems, collectionOptions, catalogueTotals, withProblemType} from './statement-catalogue.mjs?v=20261210-otis2';
-import {createGridPicker} from './grid-picker.mjs?v=20261210-otis2';
+import {normalize, parseTagInput, selectProblems, validTagIds, validContests, problemName, withDifficulty, withImo, imoLabel, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261210-contests2';
+import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261210-contests2';
+import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261210-contests2';
+import {withStatementOnlyProblems, collectionOptions, catalogueTotals, withProblemType} from './statement-catalogue.mjs?v=20261210-contests2';
+import {createGridPicker} from './grid-picker.mjs?v=20261210-contests2';
 import {treeRows, ancestors, moveTargets, canAddInside} from './collection-tree.mjs?v=20261209-nest';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
 
@@ -1458,7 +1458,7 @@ async function start() {
     });
     await setupProgress();
     try {
-      const {createNotebook} = await import('./notebook.mjs?v=20261210-otis2');
+      const {createNotebook} = await import('./notebook.mjs?v=20261210-contests2');
       const keys = new Set(data.problems.map(p => p.key)), byKey = new Map(data.problems.map(p => [p.key, p]));
       notebook = createNotebook({store: progress, has: k => keys.has(k), hrefFor: k => entryUrl(byKey.get(k)), open: k => openProblem(byKey.get(k))});
     } catch (error) { console.error('Notebook unavailable:', error); }

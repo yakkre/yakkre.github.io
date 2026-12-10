@@ -23572,6 +23572,231 @@
       "sourcePage": 1,
       "sourceSha256": "1118e6b349aa65197e698a7bace0bc944a4df36e29e0b965f8995d9299adcc31",
       "verified": "2026-12-09"
+    },
+    "putnam:2024:A1": {
+      "text": "Determine all positive integers $n$ for which there exist positive integers $a$, $b$, and $c$ satisfying\n\n\\[2a^n+3b^n=4c^n.\\]",
+      "kind": "official",
+      "sourceUrl": "https://maa.org/wp-content/uploads/2026/02/2024-Putnam-Problems.pdf",
+      "sourceYear": 2024,
+      "sourceProblem": "A1",
+      "sourceFormat": "pdf",
+      "sourceSection": "Putnam 2024/A1",
+      "sourceLabel": "Official MAA Putnam problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "a5077a5727dc6f1a3de408c109f86cd239bba204b67333af78f3bc452884d9eb",
+      "verified": "2026-12-09"
+    },
+    "putnam:2024:A4": {
+      "text": "Find all primes $p>5$ for which there exists an integer $a$ and an integer $r$ satisfying $1\\le r\\le p-1$ with the following property: the sequence $1,a,a^2,\\ldots,a^{p-5}$ can be rearranged to form a sequence $b_0,b_1,b_2,\\ldots,b_{p-5}$ such that $b_n-b_{n-1}-r$ is divisible by $p$ for $1\\le n\\le p-5$.",
+      "kind": "official",
+      "sourceUrl": "https://maa.org/wp-content/uploads/2026/02/2024-Putnam-Problems.pdf",
+      "sourceYear": 2024,
+      "sourceProblem": "A4",
+      "sourceFormat": "pdf",
+      "sourceSection": "Putnam 2024/A4",
+      "sourceLabel": "Official MAA Putnam problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "a5077a5727dc6f1a3de408c109f86cd239bba204b67333af78f3bc452884d9eb",
+      "verified": "2026-12-09"
+    },
+    "putnam:2023:A3": {
+      "text": "Determine the smallest positive real number $r$ such that there exist differentiable functions $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ and $g: \\mathbb{R} \\rightarrow \\mathbb{R}$ satisfying\n\n(a) $f(0)>0$,\n\n(b) $g(0)=0$,\n\n(c) $\\left|f^{\\prime}(x)\\right| \\leq|g(x)|$ for all $x$,\n\n(d) $\\left|g^{\\prime}(x)\\right| \\leq|f(x)|$ for all $x$, and\n\n(e) $f(r)=0$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h3209182p29337616",
+      "post": 1,
+      "author": "giginori",
+      "postDate": "2023-12-02",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2022:A2": {
+      "text": "Let $n$ be an integer with $n\\geq 2.$ Over all real polynomials $p(x)$ of degree $n,$ what is the largest possible number of negative coefficients of $p(x)^2?$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2971707p26632957",
+      "post": 1,
+      "author": "giginori",
+      "postDate": "2022-12-03",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2022:A4": {
+      "text": "Suppose that $X_1, X_2, \\ldots$ are real numbers between 0 and 1 that are chosen independently and uniformly at random. Let $S=\\sum_{i=1}^kX_i/2^i,$ where $k$ is the least positive integer such that $X_k<X_{k+1},$ or $k=\\infty$ if there is no such integer. Find the expected value of $S.$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2971710p26632965",
+      "post": 1,
+      "author": "giginori",
+      "postDate": "2022-12-03",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2022:B1": {
+      "text": "Suppose that $P(x)=a_1x+a_2x^2+\\ldots+a_nx^n$ is a polynomial with integer coefficients, with $a_1$ odd. Suppose that $e^{P(x)}=b_0+b_1x+b_2x^2+\\ldots$ for all $x.$ Prove that $b_k$ is nonzero for all $k \\geq 0.$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2971713p26632974",
+      "post": 1,
+      "author": "giginori",
+      "postDate": "2022-12-03",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2021:A5": {
+      "text": "Let $A$ be the set of all integers $n$ such that $1 \\le n \\le 2021$ and $\\text{gcd}(n,2021)=1$. For every nonnegative integer $j$, let\n\n\\[ S(j)=\\sum_{n \\in A}n^j. \\]\n\nDetermine all values of $j$ such that $S(j)$ is a multiple of $2021$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2731216p23794700",
+      "post": 1,
+      "author": "awesomemathlete",
+      "postDate": "2021-12-04",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2019:A1": {
+      "text": "Determine all possible values of $A^3+B^3+C^3-3ABC$ where $A$, $B$, and $C$ are nonnegative integers.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1966303p13617032",
+      "post": 1,
+      "author": "awesomemathlete",
+      "postDate": "2019-12-09",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2019:A3": {
+      "text": "Given real numbers $b_0,b_1,\\ldots, b_{2019}$ with $b_{2019}\\neq 0$, let $z_1,z_2,\\ldots, z_{2019}$ be the roots in the complex plane of the polynomial\n\n\\[ P(z) = \\sum_{k=0}^{2019}b_kz^k. \\]\n\nLet $\\mu = (|z_1|+ \\cdots + |z_{2019}|)/2019$ be the average of the distances from $z_1,z_2,\\ldots, z_{2019}$ to the origin. Determine the largest constant $M$ such that $\\mu\\geq M$ for all choices of $b_0,b_1,\\ldots, b_{2019}$ that satisfy\n\n\\[ 1\\leq b_0 < b_1 < b_2 < \\cdots < b_{2019} \\leq 2019. \\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1966308p13617074",
+      "post": 1,
+      "author": "djmathman",
+      "postDate": "2019-12-09",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2018:B3": {
+      "text": "Find all positive integers $n < 10^{100}$ for which simultaneously $n$ divides $2^n$, $n-1$ divides $2^n - 1$, and $n-2$ divides $2^n - 2$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1747717p11382960",
+      "post": 1,
+      "author": "62861",
+      "postDate": "2018-12-02",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2017:A3": {
+      "text": "Let $a$ and $b$ be real numbers with $a<b,$ and let $f$ and $g$ be continuous functions from $[a,b]$ to $(0,\\infty)$ such that $\\int_a^b f(x)\\,dx=\\int_a^b g(x)\\,dx$ but $f\\ne g.$ For every positive integer $n,$ define\n\n\\[I_n=\\int_a^b\\frac{(f(x))^{n+1}}{(g(x))^n}\\,dx.\\]\n\nShow that $I_1,I_2,I_3,\\dots$ is an increasing sequence with $\\displaystyle\\lim_{n\\to\\infty}I_n=\\infty.$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1554573p9472763",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2017-12-03",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2017:B3": {
+      "text": "Suppose that\n\n\\[f(x) = \\sum_{i=0}^\\infty c_ix^i\\]\n\nis a power series for which each coefficient $c_i$ is $0$ or $1$. Show that if $f(2/3) = 3/2$, then $f(1/2)$ must be irrational.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1554588p9472912",
+      "post": 1,
+      "author": "goveganddomath",
+      "postDate": "2017-12-03",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2016:A5": {
+      "text": "Suppose that $G$ is a finite group generated by the two elements $g$ and $h,$ where the order of $g$ is odd. Show that every element of $G$ can be written in the form\n\n\\[g^{m_1}h^{n_1}g^{m_2}h^{n_2}\\cdots g^{m_r}h^{n_r}\\]\n\nwith $1\\le r\\le |G|$ and $m_1,n_1,m_2,n_2,\\dots,m_r,n_r\\in\\{1,-1\\}.$ (Here $|G|$ is the number of elements of $G.$)",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1349021p7357500",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2016-12-04",
+      "retrieved": "2026-12-09",
+      "sourceCaveat": "The first post mistypes the first exponent in the list as $m_n$. The original contest paper has $m_1$."
+    },
+    "putnam:2016:B1": {
+      "text": "Let $x_0,x_1,x_2,\\dots$ be the sequence such that $x_0=1$ and for $n\\ge 0,$\n\n\\[x_{n+1}=\\ln(e^{x_n}-x_n)\\]\n\n(as usual, the function $\\ln$ is the natural logarithm). Show that the infinite series\n\n\\[x_0+x_1+x_2+\\cdots\\]\n\nconverges and find its sum.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1349023p7357508",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2016-12-04",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2016:B2": {
+      "text": "Define a positive integer $n$ to be squarish if either $n$ is itself a perfect square or the distance from $n$ to the nearest perfect square is a perfect square. For example, $2016$ is squarish, because the nearest perfect square to $2016$ is $45^2=2025$ and $2025-2016=9$ is a perfect square. (Of the positive integers between $1$ and $10,$ only $6$ and $7$ are not squarish.)\n\nFor a positive integer $N,$ let $S(N)$ be the number of squarish integers between $1$ and $N,$ inclusive. Find positive constants $\\alpha$ and $\\beta$ such that\n\n\\[\\lim_{N\\to\\infty}\\frac{S(N)}{N^{\\alpha}}=\\beta,\\]\n\nor show that no such constants exist.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1349024p7357512",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2016-12-04",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2016:B3": {
+      "text": "Suppose that $S$ is a finite set of points in the plane such that the area of triangle $\\triangle ABC$ is at most $1$ whenever $A,B,$ and $C$ are in $S.$ Show that there exists a triangle of area $4$ that (together with its interior) covers the set $S.$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1349025p7357521",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2016-12-04",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2016:B6": {
+      "text": "Evaluate\n\n\\[\\sum_{k=1}^{\\infty}\\frac{(-1)^{k-1}}{k}\\sum_{n=0}^{\\infty}\\frac{1}{k2^n+1}.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1349031p7357541",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2016-12-04",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2015:A3": {
+      "text": "Compute\n\n\\[\\log_2\\left(\\prod_{a=1}^{2015}\\prod_{b=1}^{2015}\\left(1+e^{2\\pi iab/2015}\\right)\\right)\\]\n\nHere $i$ is the imaginary unit (that is, $i^2=-1$).",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1171025p5624333",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2015-12-06",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2015:B6": {
+      "text": "For each positive integer $k,$ let $A(k)$ be the number of odd divisors of $k$ in the interval $\\left[1,\\sqrt{2k}\\right).$ Evaluate:\n\n\\[\\sum_{k=1}^{\\infty}(-1)^{k-1}\\frac{A(k)}k.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h1171043p5624411",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2015-12-06",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2012:B3": {
+      "text": "A round-robin tournament among $2n$ teams lasted for $2n-1$ days, as follows. On each day, every team played one game against another team, with one team winning and one team losing in each of the $n$ games. Over the course of the tournament, each team played every other team exactly once. Can one necessarily choose one winning team from each day without choosing any team more than once?",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h509875p2865753",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2012-12-02",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2011:A2": {
+      "text": "Let $a_1,a_2,\\dots$ and $b_1,b_2,\\dots$ be sequences of positive real numbers such that $a_1=b_1=1$ and $b_n=b_{n-1}a_n-2$ for $n=2,3,\\dots.$ Assume that the sequence $(b_j)$ is bounded. Prove that\n\n\\[S=\\sum_{n=1}^{\\infty}\\frac1{a_1\\cdots a_n}\\]\n\nconverges, and evaluate $S.$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h449983p2531775",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2011-12-04",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2010:A6": {
+      "text": "Let $f:[0,\\infty)\\to\\mathbb{R}$ be a strictly decreasing continuous function such that $\\lim_{x\\to\\infty}f(x)=0.$ Prove that $\\displaystyle\\int_0^{\\infty}\\frac{f(x)-f(x+1)}{f(x)}\\,dx$ diverges.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h381039p2109513",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2010-12-05",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2008:A5": {
+      "text": "Let $ n\\ge 3$ be an integer. Let $ f(x)$ and $ g(x)$ be polynomials with real coefficients such that the points $ (f(1),g(1)),(f(2),g(2)),\\dots,(f(n),g(n))$ in $ \\mathbb{R}^2$ are the vertices of a regular $ n$-gon in counterclockwise order. Prove that at least one of $ f(x)$ and $ g(x)$ has degree greater than or equal to $ n-1.$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h244047p1341773",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2008-12-07",
+      "retrieved": "2026-12-09"
+    },
+    "putnam:2008:B3": {
+      "text": "What is the largest possible radius of a circle contained in a 4-dimensional hypercube of side length 1?",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h244052p1341792",
+      "post": 1,
+      "author": "Kent Merryfield",
+      "postDate": "2008-12-07",
+      "retrieved": "2026-12-09"
     }
   }
 }

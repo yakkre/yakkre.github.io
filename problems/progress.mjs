@@ -8,6 +8,7 @@
 // so it follows the reader to any device. Local data is merged into the account on sign-in.
 // Firebase loads lazily; if it is unavailable the catalogue still works with local data only.
 import {firebaseConfig} from '../firebase-config.js';
+import {cleanParents, canNest, canAddInside} from './collection-tree.mjs?v=20261209-nest';
 import {cleanTabs, tabsToMigrate, readLocalTabs, writeLocalTabs, clearLocalTabs, MAX_TEXT, MAX_TITLE} from './notebook-core.mjs?v=20261202-chinatst';
 
 const SDK = 'https://www.gstatic.com/firebasejs/10.12.5/';
@@ -18,8 +19,11 @@ const REVISIT_KEY = 'raindrops-revisit-v1';
 export const MAX_NOTE = 10000; // must match firestore.rules
 const EMAIL_KEY = 'raindrops-signin-email';
 // Limits; MAX_MARKS and MAX_COLLECTIONS must match firestore.rules.
-const MAX_MARKS = 5000, MAX_COLLECTIONS = 100, MAX_PER_COLLECTION = 500, MAX_NAME = 80, MAX_DESC = 1000;
-const MAX_ITEM_NOTE = 300, MAX_REVISIT = 5000;
+const MAX_MARKS = 5000, MAX_COLLECTIONS = 500, MAX_PER_COLLECTION = 500, MAX_NAME = 80, MAX_DESC = 1000;
+const MAX_ITEM_NOTE = 300, MAX_REVISIT = 5000, MAX_ID = 40;
+// Firestore stores the whole progress document in at most 1 MiB; refuse edits that grow it past ~900 KB.
+const MAX_DOC_BYTES = 900000;
+const docBytes = (done, collections, revisit) => new TextEncoder().encode(JSON.stringify({done: [...done], collections, revisit})).length;
 // A collection's keys can also hold section dividers ("Week 1"): "§<id>|<title>". They travel with the keys,
 // so reordering, sharing and copying keep them without any extra field.
 export const isSection = k => typeof k === 'string' && k.startsWith('§');
@@ -41,15 +45,16 @@ const parse = (text, fallback) => { try { return JSON.parse(text) ?? fallback; }
 const cleanKeys = v => Array.isArray(v) ? [...new Set(v.filter(k => typeof k === 'string'))] : [];
 function cleanCollections(v) {
   if (!Array.isArray(v)) return [];
-  return v.filter(c => c && typeof c.id === 'string' && typeof c.name === 'string').slice(0, MAX_COLLECTIONS).map(c => {
+  return cleanParents(v.filter(c => c && typeof c.id === 'string' && typeof c.name === 'string').slice(0, MAX_COLLECTIONS).map(c => {
     const keys = cleanKeys(c.keys).slice(0, MAX_PER_COLLECTION), inList = new Set(keys);
     // done: marks local to this collection, independent of the overall done marks and other collections.
     // notes: a short private line per problem ("why it's here").
     const notes = {};
     if (c.notes && typeof c.notes === 'object') for (const [k, t] of Object.entries(c.notes)) if (inList.has(k) && typeof t === 'string' && t.trim()) notes[k] = t.slice(0, MAX_ITEM_NOTE);
-    return {id: c.id, name: c.name.slice(0, MAX_NAME), description: typeof c.description === 'string' ? c.description.slice(0, MAX_DESC) : '',
-      keys, done: cleanKeys(c.done).filter(k => inList.has(k)), notes, created: Number(c.created) || Date.now(), public: c.public === true};
-  });
+    return {id: c.id.slice(0, MAX_ID), name: c.name.slice(0, MAX_NAME), description: typeof c.description === 'string' ? c.description.slice(0, MAX_DESC) : '',
+      keys, done: cleanKeys(c.done).filter(k => inList.has(k)), notes, created: Number(c.created) || Date.now(), public: c.public === true,
+      parent: typeof c.parent === 'string' ? c.parent.slice(0, MAX_ID) : ''};
+  }));
 }
 const readLocal = () => new Set(cleanKeys(parse(store.get(LOCAL_KEY), [])));
 const readLocalCollections = () => cleanCollections(parse(store.get(COLL_KEY), []));
@@ -119,6 +124,13 @@ export function createProgress({startHref, validKeys, onChange}) {
   async function change(apply, failText = 'Couldn’t save that. Try again.') {
     const before = {done: new Set(done), collections: structuredClone(collections), revisit: {...revisit}};
     const result = apply();
+    const size = docBytes(done, collections, revisit);
+    // Only edits that grow the document are refused, so deleting and removing always work.
+    if (size > MAX_DOC_BYTES && size > docBytes(before.done, before.collections, before.revisit)) {
+      done = before.done; collections = before.collections; revisit = before.revisit;
+      setStatus('Your saved problems and collections are nearly at the storage limit (about 1 MB per account). Remove some collections or problems first.');
+      emit(); return undefined;
+    }
     emit();
     try { await save(); return result; }
     catch (e) { console.error(e); done = before.done; collections = before.collections; revisit = before.revisit; setStatus(failText); return undefined; }
@@ -162,7 +174,7 @@ export function createProgress({startHref, validKeys, onChange}) {
     const before = done.size, ids = new Set(collections.map(c => c.id));
     for (const k of localDone) done.add(k);
     const extra = localColls.filter(c => !ids.has(c.id));
-    collections = [...collections, ...extra].slice(0, MAX_COLLECTIONS);
+    collections = cleanParents([...collections, ...extra].slice(0, MAX_COLLECTIONS));
     const newRevisit = Object.keys(localRevisit).filter(k => !revisit[k]);
     for (const k of newRevisit) revisit[k] = localRevisit[k];
     if (done.size !== before || extra.length || newRevisit.length) {
@@ -249,11 +261,13 @@ export function createProgress({startHref, validKeys, onChange}) {
     collections: () => [...collections].sort((a, b) => b.created - a.created),
     collection: id => find(id) || null,
     inCollection: (id, key) => !!find(id)?.keys.includes(key),
-    createCollection(name, description = '') {
+    // parent: the collection to put the new one inside ('' = top level); see collection-tree.mjs.
+    createCollection(name, description = '', parent = '') {
       name = String(name || '').trim().slice(0, MAX_NAME);
       if (!name) { setStatus('Give the collection a name.'); return Promise.resolve(undefined); }
       if (collections.length >= MAX_COLLECTIONS) { setStatus(`You can have up to ${MAX_COLLECTIONS} collections.`); return Promise.resolve(undefined); }
-      const c = {id: newId(), name, description: String(description || '').trim().slice(0, MAX_DESC), keys: [], done: [], notes: {}, created: Date.now(), public: false};
+      const c = {id: newId(), name, description: String(description || '').trim().slice(0, MAX_DESC), keys: [], done: [], notes: {}, created: Date.now(), public: false,
+        parent: canAddInside(collections, parent) ? parent : ''};
       return change(() => { collections.push(c); return c.id; });
     },
     async updateCollection(id, {name, description}) {
@@ -268,7 +282,15 @@ export function createProgress({startHref, validKeys, onChange}) {
       if (find(id)?.public && user) {
         try { await fb.deleteDoc(sharedRef(id)); } catch (e) { console.error(e); setStatus('Couldn’t remove the public copy, so the collection was kept. Try again.'); return; }
       }
-      await change(() => { collections = collections.filter(c => c.id !== id); });
+      // Whatever was inside moves up to the deleted collection's own parent.
+      const up = find(id)?.parent || '';
+      await change(() => { collections = collections.filter(c => c.id !== id).map(c => c.parent === id ? {...c, parent: up} : c); });
+    },
+    // Put a collection (and everything inside it) inside another one, or back at the top level with ''.
+    async moveCollection(id, parent) {
+      if (!find(id) || find(id).parent === parent || !canNest(collections, id, parent)) return false;
+      await change(() => { collections = collections.map(c => c.id === id ? {...c, parent} : c); });
+      return true;
     },
     async setInCollection(id, key, on) {
       await change(() => {

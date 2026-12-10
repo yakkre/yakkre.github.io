@@ -1,8 +1,9 @@
-import {normalize, parseTagInput, selectProblems, validTagIds, validContests, problemName, withDifficulty, withImo, imoLabel, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261209-iran';
-import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261209-iran';
-import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261209-iran';
+import {normalize, parseTagInput, selectProblems, validTagIds, validContests, problemName, withDifficulty, withImo, imoLabel, parseProblemList, arrangeByTopic, randomSet, islNumber, TOPICS} from './catalogue-core.mjs?v=20261209-nest';
+import {renderStatement, typesetMath, loadStatementSources, statementElement} from './statement-view.mjs?v=20261209-nest';
+import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261209-nest';
 import {withStatementOnlyProblems, collectionOptions, catalogueTotals} from './statement-catalogue.mjs?v=20261207-summary';
 import {createGridPicker} from './grid-picker.mjs?v=20261207-summary';
+import {treeRows, ancestors, moveTargets, canAddInside} from './collection-tree.mjs?v=20261209-nest';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
 
 const START_HREF = location.href; // before render() rewrites the URL: a sign-in link's code is in it
@@ -528,7 +529,10 @@ function renderBulkMenu(m) {
   const done = (n, c) => { selectNote = n == null ? '' : `Added ${n} to “${c}”${n < keys.length ? ` (${keys.length - n} already there)` : ''}.`; closeCollectMenu(); render(); };
   const list = progress.collections();
   if (!list.length) items.push(node('p', 'help', 'No collections yet. Make one below.'));
-  for (const c of list) items.push(button('collect-pick', c.name, async () => done(await progress.addManyToCollection(c.id, keys), c.name)));
+  for (const {c, depth} of treeRows(list)) {
+    const b = button('collect-pick', c.name, async () => done(await progress.addManyToCollection(c.id, keys), c.name));
+    b.style.paddingLeft = `${8 + depth * 14}px`; items.push(b);
+  }
   const form = node('form', 'collect-new'), input = node('input');
   input.placeholder = 'New collection name'; input.maxLength = 80; input.value = menuDraft; input.setAttribute('aria-label', 'New collection name');
   input.addEventListener('input', () => { menuDraft = input.value; });
@@ -561,8 +565,9 @@ function renderCollectMenu() {
   } else items.push(node('p', 'collect-title', `Add ${displayName(p, sourceHidden(p))} to:`));
   const list = progress.collections();
   if (!list.length) items.push(node('p', 'help', 'No collections yet. Make one below.'));
-  for (const c of list) {
+  for (const {c, depth} of treeRows(list)) {
     const label = node('label', 'collect-item'), cb = node('input');
+    label.style.paddingLeft = `${depth * 14}px`;
     cb.type = 'checkbox'; cb.checked = c.keys.includes(p.key);
     cb.addEventListener('change', () => progress.setInCollection(c.id, p.key, cb.checked));
     label.append(cb, node('span', null, c.name)); items.push(label);
@@ -644,7 +649,7 @@ function setupNotes() {
 const isSection = k => typeof k === 'string' && k.startsWith('§');
 const sectionTitle = k => k.slice(k.indexOf('|') + 1);
 let randomDraft = {count: 20, topics: ['A', 'C', 'G', 'N'], contests: ['isl'], min: 1, max: 5, skipDone: true, open: false, note: ''};
-let collDraft = {name: '', description: ''}, editing = null, collMatch = null, noteEditing = '', addNote = '', addText = '';
+let collDraft = {name: '', description: '', parent: ''}, editing = null, collMatch = null, noteEditing = '', addNote = '', addText = '';
 // Keys of a collection that pass the sidebar filters (sections always stay); doneIn(key) decides "Your progress".
 function filterCollection(keys, doneIn) {
   return keys.filter(k => isSection(k) || ((!collMatch || collMatch.has(k)) && passesProgress(k, doneIn)));
@@ -928,6 +933,32 @@ function randomSetForm(byKey) {
   if (r.note) box.append(node('p', 'help', r.note));
   return box;
 }
+// Collections inside collections: which ones are folded shut in the sidebar (kept in this browser).
+const FOLD_KEY = 'raindrops.foldedCollections';
+let folded = new Set((() => { try { return JSON.parse(localStorage.getItem(FOLD_KEY)) || []; } catch { return []; } })());
+function toggleFold(id) {
+  folded = folded.has(id) ? new Set([...folded].filter(x => x !== id)) : new Set([...folded, id]);
+  try { localStorage.setItem(FOLD_KEY, JSON.stringify([...folded])); } catch {}
+  render();
+}
+function openCollection(id) {
+  // Unfold the branch it sits in, so its row shows in the sidebar.
+  const up = new Set(ancestors(progress.collections(), id).map(c => c.id));
+  if ([...folded].some(f => up.has(f))) { folded = new Set([...folded].filter(f => !up.has(f))); try { localStorage.setItem(FOLD_KEY, JSON.stringify([...folded])); } catch {} }
+  currentColl = id; editing = null; noteEditing = ''; addNote = ''; addText = ''; render();
+}
+// A <select> of places a collection can go: the top level, then each allowed collection indented by its level.
+function placeSelect(label, targets, value) {
+  const sel = node('select'); sel.setAttribute('aria-label', label);
+  sel.append(new Option('Top level', '', false, !value));
+  for (const t of targets) sel.append(new Option(`${'\u2003'.repeat(t.level - 1)}${t.name}`, t.id, false, t.id === value));
+  return sel;
+}
+function collectionCount(c, byKey) {
+  const keys = c.keys.filter(k => byKey.has(k)), d = keys.filter(k => progress.isDoneIn(c.id, k)).length;
+  return {keys, d};
+}
+
 function renderCollections() {
   const box = $('collections-view');
   if (!progress) { box.classList.add('single'); box.replaceChildren(node('p', 'empty', 'Collections couldn’t load. Try reloading the page.')); return; }
@@ -947,23 +978,35 @@ function renderCollections() {
   name.addEventListener('input', () => { collDraft.name = name.value; });
   desc.addEventListener('input', () => { collDraft.description = desc.value; });
   const create = node('button', null, 'New collection'); create.type = 'submit';
-  form.append(name, desc, create);
+  const homes = list.filter(c => canAddInside(list, c.id)).map(c => ({id: c.id, name: c.name, level: ancestors(list, c.id).length + 1}));
+  const ordered = treeRows(list).map(r => homes.find(h => h.id === r.c.id)).filter(Boolean);
+  const inside = placeSelect('Put the new collection inside', ordered, collDraft.parent);
+  inside.addEventListener('change', () => { collDraft.parent = inside.value; });
+  const insideL = node('label', 'coll-inside', 'Inside'); insideL.append(inside);
+  form.append(name, desc, ...(list.length ? [insideL] : []), create);
   form.addEventListener('submit', async e => {
     e.preventDefault(); if (!name.value.trim()) { name.focus(); return; }
-    const draft = collDraft; collDraft = {name: '', description: ''};
-    const id = await progress.createCollection(draft.name, draft.description);
-    if (id) { currentColl = id; render(); } else { collDraft = draft; render(); }
+    const draft = collDraft; collDraft = {name: '', description: '', parent: draft.parent};
+    const id = await progress.createCollection(draft.name, draft.description, draft.parent);
+    if (id) openCollection(id); else { collDraft = draft; render(); }
   });
   side.append(form, randomSetForm(byKey));
   if (!progress.user) side.append(node('p', 'help', 'Saved in this browser. Sign in (top right) to keep your collections on every device.'));
   if (progress.status) side.append(node('p', 'help', progress.status));
   const ul = node('ul', 'coll-list');
-  for (const c of list) {
-    const keys = c.keys.filter(k => byKey.has(k)), d = keys.filter(k => progress.isDoneIn(c.id, k)).length;
-    const li = node('li'), b = button(`coll-pick${c.id === currentColl ? ' on' : ''}`, null, () => { currentColl = c.id; editing = null; noteEditing = ''; addNote = ''; addText = ''; render(); });
+  for (const {c, depth, children, open} of treeRows(list, folded)) {
+    const {keys, d} = collectionCount(c, byKey);
+    const li = node('li', 'coll-row'), b = button(`coll-pick${c.id === currentColl ? ' on' : ''}`, null, () => openCollection(c.id));
+    li.style.setProperty('--depth', depth);
     b.setAttribute('aria-current', String(c.id === currentColl));
-    b.append(node('span', 'coll-name', c.name), node('span', 'sub', `${keys.length} problem${keys.length === 1 ? '' : 's'} · ${d} done here${c.public ? ' · public' : ''}`));
+    const inside = children ? ` · ${children} inside` : '';
+    b.append(node('span', 'coll-name', c.name), node('span', 'sub', `${keys.length} problem${keys.length === 1 ? '' : 's'} · ${d} done here${inside}${c.public ? ' · public' : ''}`));
     if (keys.length) { const bar = node('span', 'coll-progress'); bar.style.setProperty('--pct', `${Math.round(100 * d / keys.length)}%`); bar.setAttribute('aria-hidden', 'true'); b.append(bar); }
+    if (children) {
+      const t = button('coll-fold', open ? '▾' : '▸', () => toggleFold(c.id), `${open ? 'Hide' : 'Show'} the ${children} collection${children === 1 ? '' : 's'} inside ${c.name}`);
+      t.setAttribute('aria-expanded', String(open)); t.setAttribute('aria-label', `${open ? 'Hide' : 'Show'} what’s inside ${c.name}`);
+      li.append(t);
+    } else li.append(node('span', 'coll-fold-gap'));
     li.append(b); ul.append(li);
   }
   if (list.length) side.append(ul);
@@ -980,13 +1023,27 @@ function renderCollections() {
     const save = node('button', null, 'Save'); save.type = 'submit';
     const cancel = button(null, 'Cancel', () => { editing = null; render(); });
     const actions = node('div', 'coll-actions'); actions.append(save, cancel);
-    f.append(n, t, actions);
-    f.addEventListener('submit', async e => { e.preventDefault(); editing = null; await progress.updateCollection(c.id, {name: n.value, description: t.value}); render(); });
+    const targets = moveTargets(list, c.id), order = treeRows(list).map(r => r.c.id);
+    const where = placeSelect('Put this collection inside', [...targets].sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id)), c.parent);
+    const whereL = node('label', 'coll-inside', 'Inside'); whereL.append(where);
+    f.append(n, t, whereL, actions);
+    f.addEventListener('submit', async e => {
+      e.preventDefault(); editing = null;
+      await progress.updateCollection(c.id, {name: n.value, description: t.value});
+      if (where.value !== c.parent) await progress.moveCollection(c.id, where.value);
+      render();
+    });
     main.append(f);
   } else {
     const items = c.keys.filter(k => byKey.has(k) || isSection(k)), keys = items.filter(k => byKey.has(k));
     const head = node('div', 'coll-head');
-    const titles = node('div'); titles.append(node('h2', null, c.name));
+    const titles = node('div'), path = ancestors(list, c.id);
+    if (path.length) {
+      const crumbs = node('nav', 'coll-path'); crumbs.setAttribute('aria-label', 'Collections this one is inside');
+      path.forEach((a, i) => crumbs.append(...(i ? [' › '] : []), button('link-button', a.name, () => openCollection(a.id))));
+      titles.append(crumbs);
+    }
+    titles.append(node('h2', null, c.name));
     if (c.description) titles.append(node('p', 'coll-desc', c.description));
     const actions = node('div', 'coll-actions');
     const practise = button('primary', 'Practice', () => startPractice(c, byKey), 'Work through this collection one problem at a time: statement first, method hints on request, with a timer');
@@ -1011,8 +1068,21 @@ function renderCollections() {
         button(null, 'Copy link', e => copyUrl(shareUrl(c.id), e.currentTarget)));
     } else share.append(node('span', 'help', progress.user ? 'Only you can see this collection.' : 'Only you can see this. Sign in to make it public.'));
     main.append(share);
+    const kids = list.filter(x => x.parent === c.id);
+    if (kids.length) {
+      const box2 = node('section', 'coll-kids'); box2.setAttribute('aria-label', 'Collections inside this one');
+      box2.append(node('p', 'collect-sub', `Inside this collection (${kids.length})`));
+      const kl = node('ul');
+      for (const k of kids) {
+        const {keys: kk, d: kd} = collectionCount(k, byKey), more = list.filter(x => x.parent === k.id).length;
+        const li = node('li'), b = button('link-button', k.name, () => openCollection(k.id));
+        li.append(b, node('span', 'sub', ` ${kk.length} problem${kk.length === 1 ? '' : 's'} · ${kd} done here${more ? ` · ${more} inside` : ''}`));
+        kl.append(li);
+      }
+      box2.append(kl); main.append(box2);
+    }
     collectionTools(c, byKey, main);
-    if (!keys.length) main.append(node('p', 'empty', 'No problems yet. Add them by name above, with Select in Problem lookup or on the Progress grid, or from a grid square’s menu.'));
+    if (!keys.length && !kids.length) main.append(node('p', 'empty', 'No problems yet. Add them by name above, with Select in Problem lookup or on the Progress grid, or from a grid square’s menu.'));
     if (items.length) {
       const d = keys.filter(k => progress.isDone(k)).length;
       const here = keys.filter(k => progress.isDoneIn(c.id, k)).length;
@@ -1300,7 +1370,7 @@ function setupProblemView() {
 
 async function setupProgress() {
   try {
-    const {createProgress} = await import('./progress.mjs?v=20261202-chinatst');
+    const {createProgress} = await import('./progress.mjs?v=20261209-nest2');
     progress = createProgress({startHref: START_HREF, validKeys: new Set(data.problems.map(p => p.key)), onChange: () => { renderProgress(); render(); notebook?.refresh(); }});
     $('signin-form').addEventListener('submit', async e => {
       e.preventDefault(); const b = e.submitter || e.target.querySelector('button'); b.disabled = true;
@@ -1383,7 +1453,7 @@ async function start() {
     });
     await setupProgress();
     try {
-      const {createNotebook} = await import('./notebook.mjs?v=20261209-iran');
+      const {createNotebook} = await import('./notebook.mjs?v=20261209-nest');
       const keys = new Set(data.problems.map(p => p.key)), byKey = new Map(data.problems.map(p => [p.key, p]));
       notebook = createNotebook({store: progress, has: k => keys.has(k), hrefFor: k => entryUrl(byKey.get(k)), open: k => openProblem(byKey.get(k))});
     } catch (error) { console.error('Notebook unavailable:', error); }

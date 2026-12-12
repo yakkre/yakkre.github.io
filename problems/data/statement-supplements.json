@@ -24855,6 +24855,158 @@
       "sourceLabel": "Solution notes published by Evan Chen; statement only collected",
       "sourceSha256": "b609f1d555b3dcf2f87e5fd05827ec32fc3b035c4200295474599afea0a33710",
       "verified": "2026-12-11"
+    },
+    "cmo:2021:4": {
+      "text": "A function $f$ from the positive integers to the positive integers is called Canadian if it satisfies\n\n\\[\\gcd\\bigl(f(f(x)),f(x+y)\\bigr)=\\gcd(x,y)\\]\n\nfor all pairs of positive integers $x$ and $y$. Find all positive integers $m$ such that $f(m)=m$ for all Canadian functions $f$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2021/04/CMO-2021-questions-en-4.pdf",
+      "sourceYear": 2021,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2021/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "68125ff29e797dae624dd74d0ea00514100ba85c5fa02b7b8ca748ed7aa1a272",
+      "verified": "2026-12-12"
+    },
+    "cmo:2021:5": {
+      "text": "Nina and Tadashi play the following game. Initially, a triple $(a,b,c)$ of nonnegative integers with $a+b+c=2021$ is written on a blackboard. Nina and Tadashi then take moves in turn, with Nina first. A player making a move chooses a positive integer $k$ and one of the three entries on the board; then the player increases the chosen entry by $k$ and decreases the other two entries by $k$. A player loses if, on their turn, some entry on the board becomes negative.\n\nFind the number of initial triples $(a,b,c)$ for which Tadashi has a winning strategy.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2021/04/CMO-2021-questions-en-4.pdf",
+      "sourceYear": 2021,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2021/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "68125ff29e797dae624dd74d0ea00514100ba85c5fa02b7b8ca748ed7aa1a272",
+      "verified": "2026-12-12"
+    },
+    "cmo:2020:5": {
+      "text": "There are $19{,}998$ people on a social media platform, where any pair of them may or may not be friends. For any group of $9{,}999$ people, there are at least $9{,}999$ pairs of them that are friends. What is the least number of friendships, that is, the least number of pairs of people that are friends, that must be among the $19{,}998$ people?",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2024/03/exam2020.pdf",
+      "sourceYear": 2020,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2020/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "f8e61921c93476d57c457b4ea4b091274a717d4ac625dedf76bade1ed3f7eea8",
+      "verified": "2026-12-12"
+    },
+    "cmo:2019:3": {
+      "text": "Let $m$ and $n$ be positive integers. A $2m\\times 2n$ grid of squares is coloured in the usual chessboard fashion. Find the number of ways of placing $mn$ counters on the white squares, at most one counter per square, so that no two counters are on white squares that are diagonally adjacent. An example of a way to place the counters when $m=2$ and $n=3$ is shown below.\n\n![Example placement of six counters on a four-by-six chessboard](figures/cmo-2019-3.png)",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2024/03/exam2019.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2019/3",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "9bddfb37a1a67f7523f04139954c50d2473e83b918ce9dfc143a04c588e34b4e",
+      "verified": "2026-12-12",
+      "figures": [
+        {
+          "src": "figures/cmo-2019-3.png",
+          "sourceUrl": "https://cms.math.ca/wp-content/uploads/2024/03/exam2019.pdf",
+          "sourcePage": 1,
+          "sourceSha256": "9bddfb37a1a67f7523f04139954c50d2473e83b918ce9dfc143a04c588e34b4e",
+          "cropped": "2026-12-12"
+        }
+      ]
+    },
+    "cmo:2019:5": {
+      "text": "David and Jacob are playing a game of connecting $n\\ge 3$ points drawn in a plane. No three of the points are collinear. On each player’s turn, he chooses two points to connect by a new line segment. The first player to complete a cycle consisting of an odd number of line segments loses the game. (Both endpoints of each line segment in the cycle must be among the $n$ given points, not points which arise later as intersections of segments.) Assuming David goes first, determine all $n$ for which he has a winning strategy.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2024/03/exam2019.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2019/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "9bddfb37a1a67f7523f04139954c50d2473e83b918ce9dfc143a04c588e34b4e",
+      "verified": "2026-12-12"
+    },
+    "cmo:2018:1": {
+      "text": "Consider an arrangement of tokens in the plane, not necessarily at distinct points. We are allowed to apply a sequence of moves of the following kind: Select a pair of tokens at points $A$ and $B$ and move both of them to the midpoint of $A$ and $B$.\n\nWe say that an arrangement of $n$ tokens is collapsible if it is possible to end up with all $n$ tokens at the same point after a finite number of moves. Prove that every arrangement of $n$ tokens is collapsible if and only if $n$ is a power of 2.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2024/03/exam2018.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2018/1",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 3,
+      "sourceSha256": "3695d273d3915b162004fc23e6a1b526579bc7f08815103aa78b3f028d9657ba",
+      "verified": "2026-12-12"
+    },
+    "cmo:2018:3": {
+      "text": "Two positive integers $a$ and $b$ are prime-related if $a=pb$ or $b=pa$ for some prime $p$. Find all positive integers $n$, such that $n$ has at least three divisors, and all the divisors can be arranged without repetition in a circle so that any two adjacent divisors are prime-related.\n\nNote that $1$ and $n$ are included as divisors.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2024/03/exam2018.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2018/3",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 7,
+      "sourceSha256": "3695d273d3915b162004fc23e6a1b526579bc7f08815103aa78b3f028d9657ba",
+      "verified": "2026-12-12"
+    },
+    "cmo:2015:4": {
+      "text": "Let $ABC$ be an acute-angled triangle with circumcenter $O$. Let $\\Gamma$ be a circle with centre on the altitude from $A$ in $ABC$, passing through vertex $A$ and points $P$ and $Q$ on sides $AB$ and $AC$. Assume that $BP\\cdot CQ=AP\\cdot AQ$. Prove that $\\Gamma$ is tangent to the circumcircle of triangle $BOC$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2015.pdf",
+      "sourceYear": 2015,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2015/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "065345428c3f74bc4af5f03615fb9f31555d5a054dfbb128b3f91cbb71c63daa",
+      "verified": "2026-12-12"
+    },
+    "cmo:2009:2": {
+      "text": "Two circles of different radii are cut out of cardboard. Each circle is subdivided into 200 equal sectors. On each circle 100 sectors are painted white and the other 100 are painted black. The smaller circle is then placed on top of the larger circle, so that their centers coincide. Show that one can rotate the small circle so that the sectors on the two circles line up and at least 100 sectors on the small circle lie over sectors of the same color on the big circle.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2009.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2009/2",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "4c795bfe698be617d09479a24ee38c1e7d292508850712789d71b00ab57cdd15",
+      "verified": "2026-12-12"
+    },
+    "cmo:2006:4": {
+      "text": "Consider a round-robin tournament with $2n+1$ teams, where each team plays each other team exactly once. We say that three teams $X$, $Y$ and $Z$, form a cycle triplet if $X$ beats $Y$, $Y$ beats $Z$, and $Z$ beats $X$. There are no ties.\n\n(a) Determine the minimum number of cycle triplets possible.\n\n(b) Determine the maximum number of cycle triplets possible.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2006.pdf",
+      "sourceYear": 2006,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2006/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "557a0698875f1138484ffb745eaa3d7b6f31ae6a95fa835b8a8322f837c68d97",
+      "verified": "2026-12-12"
+    },
+    "cmo:1999:4": {
+      "text": "Suppose $a_1,a_2,\\ldots,a_8$ are eight distinct integers from $\\{1,2,\\ldots,16,17\\}$. Show that there is an integer $k>0$ such that the equation $a_i-a_j=k$ has at least three different solutions. Also, find a specific set of 7 distinct integers from $\\{1,2,\\ldots,16,17\\}$ such that the equation $a_i-a_j=k$ does not have three distinct solutions for any $k>0$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam1999.pdf",
+      "sourceYear": 1999,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 1999/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "90d1fea6979dc0ec93586fa0b420e8273a6b321c367714a52050365e4482c181",
+      "verified": "2026-12-12"
     }
   }
 }

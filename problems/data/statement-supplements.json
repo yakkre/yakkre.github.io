@@ -25007,6 +25007,161 @@
       "sourcePage": 1,
       "sourceSha256": "90d1fea6979dc0ec93586fa0b420e8273a6b321c367714a52050365e4482c181",
       "verified": "2026-12-12"
+    },
+    "bamo:2022:4": {
+      "text": "Ten birds land on a 10-meter-long wire, each at a random point chosen uniformly along the wire. (That is, if we pick out any $x$-meter portion of the wire, there is an $\\frac{x}{10}$ probability that a given bird will land there.)\n\nWhat is the probability that every bird sits more than one meter away from its closest neighbor?",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2022examsol.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2022/4",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 5,
+      "sourceSha256": "29855cc38172b01d9aa7cb7280d3ee4a9982e286cb6392c4f40893aced4b3787",
+      "verified": "2026-12-12"
+    },
+    "bamo:2020:4": {
+      "text": "Consider $\\triangle ABC$. Choose a point $M$ on its side $BC$ and let $O$ be the center of the circle passing through the vertices of $\\triangle ABM$. Let $k$ be the circle that passes through $A$ and $M$ and whose center lies on line $BC$. Let line $MO$ intersect $k$ again in point $K$. Prove that the line $BK$ is the same for any choice of point $M$ on segment $BC$, so long as all of these constructions are well-defined.",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2020examsol.pdf",
+      "sourceYear": 2020,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2020/4",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 6,
+      "sourceSha256": "f5caf39ffd75d4ad532d33b9e8630cdd05e09f7706edfe72cebd50667c78e80e",
+      "verified": "2026-12-12"
+    },
+    "bamo:2019:5": {
+      "text": "Every positive integer is either nice or naughty, and the Oracle of Numbers knows which are which. However, the Oracle will not directly tell you whether a number is nice or naughty. The only questions the Oracle will answer are questions of the form “What is the sum of all nice divisors of $n$?,” where $n$ is a number of the questioner’s choice. For instance, suppose (just for this example) that 2 and 3 are nice, while 1 and 6 are naughty. In that case, if you asked the Oracle, “What is the sum of all nice divisors of 6?,” the Oracle’s answer would be 5.\n\nShow that for any given positive integer $n$ less than 1 million, you can determine whether $n$ is nice or naughty by asking the Oracle at most four questions.",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2019examsol.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2019/5",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 6,
+      "sourceSha256": "c5be39616886c0b4fff7b216cfc7a0751040ee625d0d5b2b059ab3559a98186c",
+      "verified": "2026-12-12"
+    },
+    "bamo:2018:4": {
+      "text": "(a) Find two quadruples of positive integers $(a,b,c,n)$, each with a different value of $n$ greater than 3, such that $\\frac ab+\\frac bc+\\frac ca=n$.\n\n(b) Show that if $a,b,c$ are nonzero integers such that $\\frac ab+\\frac bc+\\frac ca$ is an integer, then $abc$ is a perfect cube. (A perfect cube is a number of the form $n^3$, where $n$ is an integer.)",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/BAMO2018ProblemsAndSolutions.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2018/4",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 4,
+      "sourceSha256": "f99bc295bb079b9293a1e18b5dc8d4d5f163696686d256893b4d531881b6d81f",
+      "verified": "2026-12-12"
+    },
+    "bamo:2017:3": {
+      "text": "Consider the $n\\times n$ “multiplication table” below. The numbers in the first column multiplied by the numbers in the first row give the remaining numbers in the table.\n\n![General n-by-n multiplication table](figures/bamo-2017-3-table.png)\n\nWe create a path from the upper-left square to the lower-right square by always moving one cell either to the right or down. For example, in the case $n=5$, here is one such possible path, with all the numbers along the path circled:\n\n![Example path through a five-by-five multiplication table](figures/bamo-2017-3-path.png)\n\nIf we add up the circled numbers in the example above (including the start and end squares), we get 93. Considering all such possible paths on the $n\\times n$ grid:\n\n(a) What is the smallest sum we can possibly get when we add up the numbers along such a path? Express your answer in terms of $n$, and prove that it is correct.\n\n(b) What is the largest sum we can possibly get when we add up the numbers along such a path? Express your answer in terms of $n$, and prove that it is correct.",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2017examsol.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2017/3",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 2,
+      "sourceSha256": "dd0fafebfffefba602c801b9209f6dc6816017908d5212f94ed033b22f9f00c1",
+      "verified": "2026-12-12",
+      "figures": [
+        {
+          "src": "figures/bamo-2017-3-table.png",
+          "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2017examsol.pdf",
+          "sourcePage": 2,
+          "sourceSha256": "dd0fafebfffefba602c801b9209f6dc6816017908d5212f94ed033b22f9f00c1",
+          "cropped": "2026-12-12"
+        },
+        {
+          "src": "figures/bamo-2017-3-path.png",
+          "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2017examsol.pdf",
+          "sourcePage": 3,
+          "sourceSha256": "dd0fafebfffefba602c801b9209f6dc6816017908d5212f94ed033b22f9f00c1",
+          "cropped": "2026-12-12"
+        }
+      ]
+    },
+    "bamo:2017:4": {
+      "text": "Consider a convex $n$-gon $A_1A_2\\cdots A_n$. (Note: In a convex polygon, all interior angles are less than $180^\\circ$.) Let $h$ be a positive number. Using the sides of the polygon as bases, we draw $n$ rectangles, each of height $h$, so that each rectangle is either entirely inside the $n$-gon or partially overlaps the inside of the $n$-gon.\n\nAs an example, the left figure below shows a pentagon with a correct configuration of rectangles, while the right figure shows an incorrect configuration of rectangles (since some of the rectangles do not overlap with the pentagon):\n\n![Correct and incorrect configurations of rectangles on a pentagon](figures/bamo-2017-4.png)\n\nProve that it is always possible to choose the number $h$ so that the rectangles completely cover the interior of the $n$-gon and the total area of the rectangles is no more than twice the area of the $n$-gon.",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2017examsol.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2017/4",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 3,
+      "sourceSha256": "dd0fafebfffefba602c801b9209f6dc6816017908d5212f94ed033b22f9f00c1",
+      "verified": "2026-12-12",
+      "figures": [
+        {
+          "src": "figures/bamo-2017-4.png",
+          "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2017examsol.pdf",
+          "sourcePage": 3,
+          "sourceSha256": "dd0fafebfffefba602c801b9209f6dc6816017908d5212f94ed033b22f9f00c1",
+          "cropped": "2026-12-12"
+        }
+      ]
+    },
+    "bamo:2016:3": {
+      "text": "For $n>1$, consider an $n\\times n$ chessboard and place pieces at the centers of different squares.\n\n(a) With $2n$ chess pieces on the board, show that there are 4 pieces among them that form the vertices of a parallelogram.\n\n(b) Show that there is a way to place $(2n-1)$ chess pieces so that no 4 of them form the vertices of a parallelogram.",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/BAMO2016ProblemsAndSolutions.pdf",
+      "sourceYear": 2016,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2016/3",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 4,
+      "sourceSha256": "7ff97bb0b8fa4606b15af555a5f7c9646d9297b74794be1930170f2699a7e072",
+      "verified": "2026-12-12"
+    },
+    "bamo:2014:5": {
+      "text": "A chess tournament took place between $2n+1$ players. Every player played every other player once, with no draws. In addition, each player had a numerical rating before the tournament began, with no two players having equal ratings.\n\nIt turns out there were exactly $k$ games in which the lower-rated player beat the higher-rated player. Prove that there is some player who won no less than $n-\\sqrt{2k}$ and no more than $n+\\sqrt{2k}$ games.",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2014-problems-and-solutions.pdf",
+      "sourceYear": 2014,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2014/5",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 4,
+      "sourceSha256": "e2140967c72a6c587c5ded6e3ab83ddbe01492a096f922cb017342100f4e4872",
+      "verified": "2026-12-12"
+    },
+    "bamo:2005:4": {
+      "text": "There are 1000 cities in the country of Euleria, and some pairs of cities are linked by dirt roads. It is possible to get from any city to any other city by traveling along these roads. Prove that the government of Euleria may pave some of the roads so that every city will have an odd number of paved roads leading out of it.",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2005examsol.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2005/4",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 3,
+      "sourceSha256": "fc86d7213a29799434feb9a7935ddfd2c37aafb4322782f8f5e2fece95fe2837",
+      "verified": "2026-12-12"
+    },
+    "bamo:2004:4": {
+      "text": "Suppose one is given $n$ real numbers, not all zero, but such that their sum is zero. Prove that one can label these numbers $a_1,a_2,\\ldots,a_n$ in such a manner that\n\n\\[a_1a_2+a_2a_3+\\cdots+a_{n-1}a_n+a_na_1<0.\\]",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2004examsol.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2004/4",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 4,
+      "sourceSha256": "80532ba72a0e570f86776c10dedf6eaf31d7c1319e742690fb54dba87c0c55e6",
+      "verified": "2026-12-12"
     }
   }
 }

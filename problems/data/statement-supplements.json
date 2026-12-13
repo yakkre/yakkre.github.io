@@ -25162,6 +25162,47 @@
       "sourcePage": 4,
       "sourceSha256": "80532ba72a0e570f86776c10dedf6eaf31d7c1319e742690fb54dba87c0c55e6",
       "verified": "2026-12-12"
+    },
+    "putnam:1968:A1": {
+      "text": "Prove\n\n\\[\\frac{22}{7}-\\pi=\\int_0^1 \\frac{x^4(1-x)^4}{1+x^2}\\,dx.\\]",
+      "kind": "official",
+      "sourceUrl": "https://assets.cambridge.org/97808838/54631/excerpt/9780883854631_excerpt.pdf",
+      "sourceYear": 1968,
+      "sourceProblem": "A1",
+      "sourceFormat": "pdf",
+      "sourceSection": "Putnam 1968/A1",
+      "sourceLabel": "MAA collected Putnam competition papers, 1965–1984 (Cambridge University Press excerpt)",
+      "sourcePage": 8,
+      "sourceSha256": "065ebcf0a549cf174321325087cbd7935931fa1341f672ce14d2b97254064f7d",
+      "verified": "2026-12-13"
+    },
+    "pumac:2016:Finals A3": {
+      "text": "On a cyclic quadrilateral $ABCD$, $M$ is the midpoint of $AB$ and $N$ is the midpoint of $CD$. Let $E$ be the projection of $C$ onto $AB$ and $F$ the reflection of $N$ about the midpoint of $DE$. If $F$ is inside quadrilateral $ABCD$, show that $\\angle BMF=\\angle CBD$.",
+      "kind": "official",
+      "sourceUrl": "https://pumac.princeton.edu/s/PUMaC2016_FinalsA.pdf",
+      "sourceYear": 2016,
+      "sourceProblem": "Finals A3",
+      "sourceFormat": "pdf",
+      "sourceSection": "PUMaC 2016/Finals A3",
+      "sourceLabel": "Official Princeton University Mathematics Competition, Individual Finals A",
+      "sourcePage": 1,
+      "sourceSha256": "3b336defee4b2be0eca1db57cb4c67e28e6a88185b63e4ae0592bac8f7c30490",
+      "verified": "2026-12-13",
+      "type": "olympiad"
+    },
+    "pumac:2019:Finals A1": {
+      "text": "Given the graph $G$ and cycle $C$ in it, we can perform the following operation: add another vertex $v$ to the graph, connect it to all vertices in $C$ and erase all the edges from $C$. Prove that we cannot perform the operation indefinitely on a given graph.",
+      "kind": "official",
+      "sourceUrl": "https://pumac.princeton.edu/s/2019Indiv_Finals_A.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "Finals A1",
+      "sourceFormat": "pdf",
+      "sourceSection": "PUMaC 2019/Finals A1",
+      "sourceLabel": "Official Princeton University Mathematics Competition, Individual Finals A",
+      "sourcePage": 1,
+      "sourceSha256": "706ea4b80137709ed53c966ad08c1461f4987c270d46a1f2a10bf742b79f099b",
+      "verified": "2026-12-13",
+      "type": "olympiad"
     }
   }
 }

@@ -25203,6 +25203,71 @@
       "sourceSha256": "706ea4b80137709ed53c966ad08c1461f4987c270d46a1f2a10bf742b79f099b",
       "verified": "2026-12-13",
       "type": "olympiad"
+    },
+    "tot:2000:Fall S-A5": {
+      "text": "The little squares of an $m$ by $n$ table are painted in two colours. It is known that if a rook is placed on any square, it will attack fewer squares of the same colour with the square it is placed on than squares of the other colour. (A rook attacks all the squares in the row and in the column it is placed on, including the one it is placed on.) Prove that in each row and in each column the number of squares of one colour is the same as that of the other one.",
+      "kind": "official",
+      "sourceUrl": "https://www.math.toronto.edu/oz/turgor/archives/TT2000F_SAproblems.pdf",
+      "sourceYear": 2000,
+      "sourceProblem": "Fall S-A5",
+      "sourceFormat": "pdf",
+      "sourceSection": "Tournament of Towns 2000/Fall S-A5",
+      "sourceLabel": "Official Tournament of Towns English paper from the Toronto organizer’s archive",
+      "sourcePage": 2,
+      "sourceSha256": "978259e9487f4686a4d33e4cf139565c059b722ebc1abb8c21d7885be5390687",
+      "verified": "2026-12-14"
+    },
+    "tot:2004:Spring S-A5": {
+      "text": "The parabola $y=x^2$ intersects a circle at exactly two points $A$ and $B$. If their tangents at $A$ coincide, must their tangents at $B$ also coincide?",
+      "kind": "official",
+      "sourceUrl": "https://www.math.toronto.edu/oz/turgor/archives/TT2004S_SAproblems.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "Spring S-A5",
+      "sourceFormat": "pdf",
+      "sourceSection": "Tournament of Towns 2004/Spring S-A5",
+      "sourceLabel": "Official Tournament of Towns English paper from the Toronto organizer’s archive",
+      "sourcePage": 1,
+      "sourceSha256": "33e96999494c78876df5132077f43d0901815f1e804c7b5c58993af96cc0f0d5",
+      "verified": "2026-12-14"
+    },
+    "tot:2009:Spring S-A6": {
+      "text": "An integer $n>1$ is given. Two players in turns mark points on a circle. First Player uses red color while Second Player uses blue color. The game is over when each player marks $n$ points. Then each player finds the arc of maximal length with ends of his color, which does not contain any other marked points. A player wins if his arc is longer (if the lengths are equal, or both players have no such arcs, the game ends in a draw). Which player has a winning strategy?",
+      "kind": "official",
+      "sourceUrl": "https://www.math.toronto.edu/oz/turgor/archives/TT2009S_SAproblems.pdf",
+      "sourceYear": 2009,
+      "sourceProblem": "Spring S-A6",
+      "sourceFormat": "pdf",
+      "sourceSection": "Tournament of Towns 2009/Spring S-A6",
+      "sourceLabel": "Official Tournament of Towns English paper from the Toronto organizer’s archive",
+      "sourcePage": 1,
+      "sourceSha256": "1e4e48fc53d3bbdfac2d5f3056815a8d8116751cb2ffa483bf17717fd71d6503",
+      "verified": "2026-12-14"
+    },
+    "tot:2016:Fall S-A6": {
+      "text": "Alice and Bob play the following game: Alice chooses a polynomial $P(x)$ with integer coefficients. At each his move, Bob pays 1 dollar to Alice and reports her some integer $a$. He cannot choose the same integer $a$ twice. Alice responds by returning the number of integer solutions of the equation $P(x)=a$. Bob wins when Alice repeats the number already reported by her (not necessarily at the preceding move). Determine the minimal amount of cash sufficient for Bob to win the game regardless of the polynomial chosen by Alice.\n\nProposed by Anant Mungal (India).",
+      "kind": "official",
+      "sourceUrl": "https://www.turgor.ru/en/problems/38/fall-38-A-eng-auth.pdf",
+      "sourceYear": 2016,
+      "sourceProblem": "Fall S-A6",
+      "sourceFormat": "pdf",
+      "sourceSection": "Tournament of Towns 2016/Fall S-A6",
+      "sourceLabel": "Official Tournament of Towns English A-level paper",
+      "sourcePage": 2,
+      "sourceSha256": "f61e67e1cf93e59adeb5b1fe463881b45d918661dbd11cf55630f05ad85cca02",
+      "verified": "2026-12-14"
+    },
+    "tot:2018:Spring J-A4": {
+      "text": "Let $O$ be the center of the circumscribed circle of the triangle $ABC$. Let $AH$ be the altitude in this triangle, and let $P$ be the base of the perpendicular drawn from point $A$ to the line $CO$. Prove that the line $HP$ passes through the midpoint of the side $AB$.\n\nProposed by Egor Bakaev.",
+      "kind": "official",
+      "sourceUrl": "https://www.turgor.ru/en/problems/39/spring-39-A-eng-auth.pdf",
+      "sourceYear": 2018,
+      "sourceProblem": "Spring J-A4",
+      "sourceFormat": "pdf",
+      "sourceSection": "Tournament of Towns 2018/Spring J-A4",
+      "sourceLabel": "Official Tournament of Towns English A-level paper",
+      "sourcePage": 1,
+      "sourceSha256": "10a75f8ceb467d75e4179daa63c7b15ba3b424bebfc8668f28f571162633bf96",
+      "verified": "2026-12-14"
     }
   }
 }

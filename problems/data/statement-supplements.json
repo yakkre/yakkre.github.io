@@ -25268,6 +25268,97 @@
       "sourcePage": 1,
       "sourceSha256": "10a75f8ceb467d75e4179daa63c7b15ba3b424bebfc8668f28f571162633bf96",
       "verified": "2026-12-14"
+    },
+    "elmosl:2010:A5": {
+      "text": "Given a prime $p$, let $d(a,b)$ be the number of integers $c$ such that $1\\le c<p$, and the remainders when $ac$ and $bc$ are divided by $p$ are both at most $\\frac{p}{3}$. Determine the maximum value of\n\n\\[\\sqrt{\\sum_{a=1}^{p-1}\\sum_{b=1}^{p-1} d(a,b)(x_a+1)(x_b+1)} - \\sqrt{\\sum_{a=1}^{p-1}\\sum_{b=1}^{p-1} d(a,b)x_ax_b}\\]\n\nover all $(p-1)$-tuples $(x_1,x_2,\\ldots,x_{p-1})$ of real numbers.\n\nProposed by Brian Hamrick.",
+      "kind": "official",
+      "sourceUrl": "https://services.artofproblemsolving.com/download.php?id=YXR0YWNobWVudHMvOC85L2MwYzkwNTQxOGU5ODJhMmZlMDJhZTQ1NzAxNTU5Mzc2NTBlYTlj&rn=MjAxMCBFTE1PIFNob3J0bGlzdC5wZGY%3D",
+      "sourceYear": 2010,
+      "sourceProblem": "A5",
+      "sourceFormat": "pdf",
+      "sourceSection": "ELMO Shortlist 2010/A5",
+      "sourceLabel": "Official ELMO Shortlist booklet linked by the ELMO organizers",
+      "sourcePage": 1,
+      "sourceSha256": "cc8c978247b049d2e0a47e230bc02ab39a9fa35ce4d529d1cbcd791782987c74",
+      "verified": "2026-12-15"
+    },
+    "elmosl:2012:A5": {
+      "text": "Let $a,b,c\\ge 0$. Show that\n\n\\[(a^2+2bc)^{2012}+(b^2+2ca)^{2012}+(c^2+2ab)^{2012}\\le (a^2+b^2+c^2)^{2012}+2(ab+bc+ca)^{2012}.\\]\n\nProposed by Calvin Deng.",
+      "kind": "official",
+      "sourceUrl": "https://services.aops.com/download.php?id=YXR0YWNobWVudHMvNy9kLzhlOTkzZDEzZTAwZDhmYzY3N2MxMDUwZWQyNTM5YjM4M2M1MGU0&rn=MjAxMiBFTE1PIFNob3J0bGlzdC5wZGY%3D",
+      "sourceYear": 2012,
+      "sourceProblem": "A5",
+      "sourceFormat": "pdf",
+      "sourceSection": "ELMO Shortlist 2012/A5",
+      "sourceLabel": "Official ELMO Shortlist booklet linked by the ELMO organizers",
+      "sourcePage": 3,
+      "sourceSha256": "25e46517090cc88e8e57a478b65758ac122a478456f55c8bd3e46726debdffa3",
+      "verified": "2026-12-15"
+    },
+    "elmosl:2013:C2": {
+      "text": "Let $n$ be a fixed positive integer. Initially, $n$ 1’s are written on a blackboard. Every minute, David picks two numbers $x$ and $y$ written on the blackboard, erases them, and writes the number $(x+y)^4$ on the blackboard. Show that after $n-1$ minutes, the number written on the blackboard is at least $2^{\\frac{4n^2-4}{3}}$.\n\nProposed by Calvin Deng.",
+      "kind": "official",
+      "sourceUrl": "https://services.aops.com/download.php?id=YXR0YWNobWVudHMvMi8zLzMwYTE5ZWVkZGYxNTJjNDc3NmY5NDQ5ZWFhY2JmNTNmZGE2Zjk2&rn=c2hvcnRsaXN0X2lzbDIwMTEucGRm",
+      "sourceYear": 2013,
+      "sourceProblem": "C2",
+      "sourceFormat": "pdf",
+      "sourceSection": "ELMO Shortlist 2013/C2",
+      "sourceLabel": "Official ELMO Shortlist booklet linked by the ELMO organizers",
+      "sourcePage": 9,
+      "sourceSha256": "12947d337116b212dd4e2e16c423a99c53418312971b1e8b3200cf5e4f40a72c",
+      "verified": "2026-12-15"
+    },
+    "elmosl:2017:C1": {
+      "text": "Let $m$ and $n$ be fixed distinct positive integers. A wren is on an infinite chessboard indexed by $\\mathbb{Z}^2$, and from a square $(x,y)$ may move to any of the eight squares $(x\\pm m,y\\pm n)$ or $(x\\pm n,y\\pm m)$. For each $\\{m,n\\}$, determine the smallest number $k$ of moves required for the wren to travel from $(0,0)$ to $(1,0)$, or prove that no such $k$ exists.\n\nProposed by Michael Ren.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2017-SL.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "C1",
+      "sourceFormat": "pdf",
+      "sourceSection": "ELMO Shortlist 2017/C1",
+      "sourceLabel": "Official ELMO Shortlist booklet linked by the ELMO organizers",
+      "sourcePage": 3,
+      "sourceSha256": "c890e77b244bd2902af3c26cedb43bd05591c9a7b0fc64c78fee9af57980904f",
+      "verified": "2026-12-15"
+    },
+    "elmosl:2017:N3": {
+      "text": "For each integer $C>1$, decide whether there exists pairwise distinct positive integers $a_1,a_2,a_3,\\ldots$ such that for every $k\\ge 1$,\n\n\\[a_{k+1}^{k}\\text{ divides }C^ka_1a_2\\cdots a_k.\\]\n\nProposed by Daniel Liu.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2017-SL.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "N3",
+      "sourceFormat": "pdf",
+      "sourceSection": "ELMO Shortlist 2017/N3",
+      "sourceLabel": "Official ELMO Shortlist booklet linked by the ELMO organizers",
+      "sourcePage": 4,
+      "sourceSha256": "c890e77b244bd2902af3c26cedb43bd05591c9a7b0fc64c78fee9af57980904f",
+      "verified": "2026-12-15"
+    },
+    "elmosl:2019:C1": {
+      "text": "Let $n\\ge 3$ be fixed positive integer. Elmo is playing a game with his clone. Initially, $n\\ge 3$ points are given on a circle. On a player’s turn, that player must draw a triangle using three unused points as vertices, without creating any crossing edges. The first player who cannot move loses. If Elmo’s clone goes first and players alternate turns, which player wins for each $n$?\n\nProposed by Milan Haiman.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2019-SL.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "C1",
+      "sourceFormat": "pdf",
+      "sourceSection": "ELMO Shortlist 2019/C1",
+      "sourceLabel": "Official ELMO Shortlist booklet linked by the ELMO organizers",
+      "sourcePage": 5,
+      "sourceSha256": "a77e280cef4546bdf194fe055eea73b00770945a58f98c60f4322698a45658c7",
+      "verified": "2026-12-15"
+    },
+    "elmosl:2019:G3": {
+      "text": "Let $\\triangle ABC$ be an acute triangle with incenter $I$ and circumcenter $O$. The incircle touches sides $BC$, $CA$, and $AB$ at $D$, $E$, and $F$ respectively, and $A^\\prime$ is the reflection of $A$ over $O$. The circumcircles of $ABC$ and $A^\\prime EF$ meet at $G$, and the circumcircles of $AMG$ and $A^\\prime EF$ meet at a point $H\\ne G$, where $M$ is the midpoint of $EF$. Prove that if $GH$ and $EF$ meet at $T$, then $DT\\perp EF$.\n\nProposed by Ankit Bisain.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2019-SL.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "G3",
+      "sourceFormat": "pdf",
+      "sourceSection": "ELMO Shortlist 2019/G3",
+      "sourceLabel": "Official ELMO Shortlist booklet linked by the ELMO organizers",
+      "sourcePage": 6,
+      "sourceSha256": "a77e280cef4546bdf194fe055eea73b00770945a58f98c60f4322698a45658c7",
+      "verified": "2026-12-15"
     }
   }
 }

@@ -14,6 +14,7 @@ export function problemName(problem) {
     : problem.contest === 'usamo' ? 'USAMO'
     : problem.contest === 'elmo' ? 'ELMO'
     : problem.contest === 'chinatst' ? 'China TST'
+    : problem.contest === 'egmo' ? 'EGMO'
     : problem.contestName || problem.contest;
   const displayId = rmmShortlist ? String(problem.id).replace(/^SL\s+/i, '') : problem.id;
   return `${problem.year} ${collection} ${displayId}`;
@@ -89,7 +90,7 @@ export function withDifficulty(problems, mohs) {
     if (p.difficulty != null || p.contest === 'isl') return p;
     const r = ratings[p.key];
     if (r && Number.isFinite(r.mohs)) return {...p, difficulty: mohsToDifficulty(r.mohs), difficultyBasis: `MOHS rating ${r.mohs}M by Evan Chen, mapped to ${mohsToDifficulty(r.mohs)}/5.`};
-    if (!['usamo', 'usatst', 'usatstst', 'rmm', 'elmo'].includes(p.contest) || (p.contest === 'rmm' && p.section === 'Shortlist')) return p;
+    if (!['usamo', 'usatst', 'usatstst', 'rmm', 'elmo', 'egmo'].includes(p.contest) || (p.contest === 'rmm' && p.section === 'Shortlist')) return p;
     const est = positionEstimate(p, 3);
     // Only papers laid out as days of three problems (6 or 9 per year).
     return est && [6, 9].includes(perYear.get(`${p.contest}:${p.year}`)) ? {...p, ...est} : p;

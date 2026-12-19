@@ -54,7 +54,7 @@ export function tabsToMigrate(remote, local) {
 // "RMM 2017/6", "RMM 2017 #6", "RMM 2017 P6", "2017 RMM 6", "USA TST 2026/5", "2026 USA TST 5", "TST 2026 #5",
 // "USA TSTST 2025/9", "TSTST 2025 #9", "2025 TSTST 9", "USAMO 2025/6", "USAMO 2025 #6", "2025 USAMO 6",
 // "ELMO 2026/4", "ELMO 2026 #4", "2026 ELMO 4", "China TST 2026 T1 P2", "China TST 2026/2", "2026 China TST P2",
-// "EGMO 2026/3", "EGMO 2026 #3", "2026 EGMO 3".
+// "EGMO 2026/3", "EGMO 2026 #3", "2026 EGMO 3", "APMO 2026/2", "APMO 2026 #2", "2026 APMO 2".
 // A match becomes a link only if the problem exists.
 const NAME = new RegExp([
   String.raw`\b(?<y1>(?:19|20)\d\d)\s+(?:ISL\s+)?(?<s1>[ACGNPS]\d{1,2})\b`,
@@ -74,6 +74,8 @@ const NAME = new RegExp([
   String.raw`\b(?<y15>(?:19|20)\d\d)\s+China\s+TST\s*(?:T(?<t15>\d)\s*P|\/|#|P|problem\s+)?\s*(?<s15>\d{1,2})\b`,
   String.raw`\bEGMO\s+(?<y16>(?:19|20)\d\d)\s*(?:\/|#|P|problem\s+)?\s*(?<s16>\d)\b`,
   String.raw`\b(?<y17>(?:19|20)\d\d)\s+EGMO\s*(?:\/|#|P|problem\s+)?\s*(?<s17>\d)\b`,
+  String.raw`\bAPMO\s+(?<y18>(?:19|20)\d\d)\s*(?:\/|#|P|problem\s+)?\s*(?<s18>\d)\b`,
+  String.raw`\b(?<y19>(?:19|20)\d\d)\s+APMO\s*(?:\/|#|P|problem\s+)?\s*(?<s19>\d)\b`,
 ].join('|'), 'gi');
 // Math spans ($$…$$, $…$, \[…\], \(…\)) are left alone so links never split a formula.
 const MATH = /\$\$[\s\S]*?\$\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$(?:\\.|[^$\\])+?\$/g;
@@ -87,6 +89,7 @@ function candidates(m) {
   if (g.y10 || g.y11) return [`usamo:${g.y10 || g.y11}:${g.s10 || g.s11}`];
   if (g.y12 || g.y13) return [`elmo:${g.y12 || g.y13}:${g.s12 || g.s13}`];
   if (g.y16 || g.y17) return [`egmo:${g.y16 || g.y17}:${g.s16 || g.s17}`];
+  if (g.y18 || g.y19) return [`apmo:${g.y18 || g.y19}:${g.s18 || g.s19}`];
   if (g.y14 || g.y15) {
     const y = g.y14 || g.y15, t = g.t14 || g.t15, n = g.s14 || g.s15;
     return t ? [`chinatst:${y}:T${t} P${n}`] : [1, 2, 3, 4].map(k => `chinatst:${y}:T${k} P${n}`);

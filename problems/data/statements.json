@@ -26051,7 +26051,7 @@
       "verified": "2026-12-01"
     },
     "egmo:2017:5": {
-      "text": "Let $n\\geq2$ be an integer. An $n$-tuple $(a_1,a_2,\\ldots,a_n)$ of not necessarily different positive integers is expensive if there exists a positive integer $k$ such that\n\n\\[(a_1+a_2)(a_2+a_3)\\cdots(a_{n-1}+a_n)(a_n+a_1)=2^{2^k-1}.\\]\n\n(a) Find all integers $n\\geq2$ for which there exists an expensive $n$-tuple.\n\n(b) Prove that for every odd positive integer $m$ there exists an integer $n\\geq2$ such that $m$ belongs to an expensive $n$-tuple.\n\nThere are exactly $n$ factors in the product on the left hand side.",
+      "text": "Let $n\\geq2$ be an integer. An $n$-tuple $(a_1,a_2,\\ldots,a_n)$ of not necessarily different positive integers is expensive if there exists a positive integer $k$ such that\n\n\\[(a_1+a_2)(a_2+a_3)\\cdots(a_{n-1}+a_n)(a_n+a_1)=2^{2k-1}.\\]\n\n(a) Find all integers $n\\geq2$ for which there exists an expensive $n$-tuple.\n\n(b) Prove that for every odd positive integer $m$ there exists an integer $n\\geq2$ such that $m$ belongs to an expensive $n$-tuple.\n\nThere are exactly $n$ factors in the product on the left hand side.",
       "kind": "official",
       "sourceUrl": "https://www.egmo.org/egmos/egmo6/paper-day2-English.pdf",
       "sourceYear": 2017,
@@ -26061,7 +26061,7 @@
       "sourceSection": "EGMO 2017/5",
       "sourceLabel": "Official EGMO English contest paper",
       "sourceSha256": "e8177effe127b773cbc247f83983121815ad837b5e287ff66ceadbd01ffa179b",
-      "verified": "2026-12-01"
+      "verified": "2026-12-20"
     }
   },
   "pendingKeys": [

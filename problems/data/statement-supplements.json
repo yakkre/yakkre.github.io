@@ -8531,7 +8531,7 @@
       "verified": "2026-12-01"
     },
     "egmo:2017:5": {
-      "text": "Let $n\\geq2$ be an integer. An $n$-tuple $(a_1,a_2,\\ldots,a_n)$ of not necessarily different positive integers is expensive if there exists a positive integer $k$ such that\n\n\\[(a_1+a_2)(a_2+a_3)\\cdots(a_{n-1}+a_n)(a_n+a_1)=2^{2^k-1}.\\]\n\n(a) Find all integers $n\\geq2$ for which there exists an expensive $n$-tuple.\n\n(b) Prove that for every odd positive integer $m$ there exists an integer $n\\geq2$ such that $m$ belongs to an expensive $n$-tuple.\n\nThere are exactly $n$ factors in the product on the left hand side.",
+      "text": "Let $n\\geq2$ be an integer. An $n$-tuple $(a_1,a_2,\\ldots,a_n)$ of not necessarily different positive integers is expensive if there exists a positive integer $k$ such that\n\n\\[(a_1+a_2)(a_2+a_3)\\cdots(a_{n-1}+a_n)(a_n+a_1)=2^{2k-1}.\\]\n\n(a) Find all integers $n\\geq2$ for which there exists an expensive $n$-tuple.\n\n(b) Prove that for every odd positive integer $m$ there exists an integer $n\\geq2$ such that $m$ belongs to an expensive $n$-tuple.\n\nThere are exactly $n$ factors in the product on the left hand side.",
       "kind": "official",
       "sourceUrl": "https://www.egmo.org/egmos/egmo6/paper-day2-English.pdf",
       "sourceYear": 2017,
@@ -8541,7 +8541,7 @@
       "sourceSection": "EGMO 2017/5",
       "sourceLabel": "Official EGMO English contest paper",
       "sourceSha256": "e8177effe127b773cbc247f83983121815ad837b5e287ff66ceadbd01ffa179b",
-      "verified": "2026-12-01"
+      "verified": "2026-12-20"
     },
     "egmo:2017:6": {
       "text": "Let $ABC$ be an acute-angled triangle in which no two sides have the same length. The reflections of the centroid $G$ and the circumcentre $O$ of $ABC$ in its sides $BC,CA,AB$ are denoted by $G_1,G_2,G_3,$ and $O_1,O_2,O_3$, respectively. Show that the circumcircles of the triangles $G_1G_2C$, $G_1G_3B$, $G_2G_3A$, $O_1O_2C$, $O_1O_3B$, $O_2O_3A$ and $ABC$ have a common point.\n\nThe centroid of a triangle is the intersection point of the three medians. A median is a line connecting a vertex of the triangle to the midpoint of the opposite side.",
@@ -25841,6 +25841,94 @@
       "sourceSha256": "5c205fc30c362d3bcadbf854be6062abe137c9e046a6b69fae777cfe560f7848",
       "verified": "2026-12-19",
       "contestName": "Balkan Mathematical Olympiad"
+    },
+    "other:2019:PRIMES M5": {
+      "text": "Exhibit a function $s:\\mathbb{Z}_{>0}\\to\\mathbb{Z}$ with the following property: if $a$ and $b$ are positive integers such that $p=a^2+b^2$ is an odd prime, then\n\n\\[s(a)\\equiv a^{\\frac{p-1}{2}}\\pmod p.\\]\n\nThe right-hand side is known as the Jacobi symbol $\\left(\\frac{a}{p}\\right)$.",
+      "kind": "official",
+      "sourceUrl": "https://math.mit.edu/research/highschool/primes/materials/2019/entpro19.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "PRIMES M5",
+      "sourceFormat": "pdf",
+      "sourceSection": "MIT PRIMES Entrance Problems 2019/Advanced Math M5",
+      "sourceLabel": "Official MIT PRIMES Entrance Problems 2019 application problem set",
+      "sourcePage": 4,
+      "sourceSha256": "ca76b1a580e2b1d96a56a242d45137a445868a3dc3a6ac748c115dc01296f526",
+      "verified": "2026-12-20",
+      "contestName": "MIT PRIMES Entrance Problems"
+    },
+    "other:2019:PRIMES M4": {
+      "text": "Let $n$ be a fixed positive integer. We choose positive integers $t_1,\\ldots,t_n$ (not necessarily distinct) and for each integer $r$, we let $a_r$ denote the number of subsets $I\\subseteq\\{1,\\ldots,n\\}$ for which $\\sum_{i\\in I}t_i=r$ (this includes $I=\\emptyset$ when $r=0$). Consider the sum\n\n\\[\\sum_{r\\in\\mathbb{Z}}a_r^2.\\]\n\n(a) Find the minimum possible value of this sum over all choices of $(t_1,\\ldots,t_n)$, as a function of $n$.\n\n(b) Find the maximum possible value of this sum over all choices of $(t_1,\\ldots,t_n)$, as a function of $n$.",
+      "kind": "official",
+      "sourceUrl": "https://math.mit.edu/research/highschool/primes/materials/2019/entpro19.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "PRIMES M4",
+      "sourceFormat": "pdf",
+      "sourceSection": "MIT PRIMES Entrance Problems 2019/Advanced Math M4",
+      "sourceLabel": "Official MIT PRIMES Entrance Problems 2019 application problem set",
+      "sourcePage": 3,
+      "sourceSha256": "ca76b1a580e2b1d96a56a242d45137a445868a3dc3a6ac748c115dc01296f526",
+      "verified": "2026-12-20",
+      "contestName": "MIT PRIMES Entrance Problems"
+    },
+    "other:2020:BMT Calculus 10": {
+      "text": "The integral\n\n\\[\\int_0^{\\frac{\\pi}{2}}\\frac{x}{\\tan(x)}\\,dx\\]\n\ncan be written in the form $a^b\\pi\\ln c$, where $a$, $b$, and $c$ are integers such that $c$ is as small as possible. Compute $a+b+c$.",
+      "kind": "official",
+      "sourceUrl": "https://berkeley.mt/archives/bmt-2020/calculus-problems.pdf",
+      "sourceYear": 2020,
+      "sourceProblem": "BMT Calculus 10",
+      "sourceFormat": "pdf",
+      "sourceSection": "Berkeley Math Tournament 2020/Calculus 10",
+      "sourceLabel": "Official Berkeley Math Tournament 2020 Calculus test",
+      "sourcePage": 2,
+      "sourceSha256": "b3286d6a77e0f2fb6639316e9a1c0aea84f0aabfa932d0a47932f6612a65c5b6",
+      "verified": "2026-12-20",
+      "contestName": "Berkeley Math Tournament",
+      "type": "computational"
+    },
+    "other:2022:BMT Calculus 9": {
+      "text": "Compute\n\n\\[\\int_0^{\\frac{\\pi}{2}}\\cot(x)\\ln(\\cos(x))\\,dx,\\]\n\nwhere $\\ln$ denotes the natural logarithm.",
+      "kind": "official",
+      "sourceUrl": "https://berkeley.mt/archives/bmt-2022/calculus-problems.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "BMT Calculus 9",
+      "sourceFormat": "pdf",
+      "sourceSection": "Berkeley Math Tournament 2022/Calculus 9",
+      "sourceLabel": "Official Berkeley Math Tournament 2022 Calculus test",
+      "sourcePage": 1,
+      "sourceSha256": "59770a1f379c6009155d595379c9dd3e89f47ea450ae45efcbc9f3bc89af0858",
+      "verified": "2026-12-20",
+      "contestName": "Berkeley Math Tournament",
+      "type": "computational"
+    },
+    "other:2019:SMT Calculus 10": {
+      "text": "Compute\n\n\\[\\int_0^2\\frac{\\ln(1+x)}{x^2-x+1}\\,dx.\\]",
+      "kind": "official",
+      "sourceUrl": "https://sumo.stanford.edu/pdfs/smt2019/calculus-exam.pdf",
+      "sourceYear": 2019,
+      "sourceProblem": "SMT Calculus 10",
+      "sourceFormat": "pdf",
+      "sourceSection": "Stanford Math Tournament 2019/Calculus 10",
+      "sourceLabel": "Official Stanford Math Tournament 2019 Calculus test",
+      "sourcePage": 1,
+      "sourceSha256": "7a6ed4258d3d348fc502694c810e4ab6943f6728ae6606e82b1e0da403407e95",
+      "verified": "2026-12-20",
+      "contestName": "Stanford Math Tournament",
+      "type": "computational"
+    },
+    "other:2011:SMT Calculus 10": {
+      "text": "Compute the integral\n\n\\[\\int_0^\\pi\\ln(1-2a\\cos x+a^2)\\,dx\\]\n\nfor $a>1$.",
+      "kind": "official",
+      "sourceUrl": "https://www.stanfordmathtournament.org/pdfs/smt2011/calculus-problems.pdf",
+      "sourceYear": 2011,
+      "sourceProblem": "SMT Calculus 10",
+      "sourceFormat": "pdf",
+      "sourceSection": "Stanford Math Tournament 2011/Calculus 10",
+      "sourceLabel": "Official Stanford Math Tournament 2011 Calculus test",
+      "sourcePage": 1,
+      "sourceSha256": "d50eb3e87ade3bb450690cfe6259ca082f4fd61675cd0d70367fa570334f83a8",
+      "verified": "2026-12-20",
+      "contestName": "Stanford Math Tournament",
+      "type": "computational"
     }
   }
 }

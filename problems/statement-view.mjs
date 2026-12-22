@@ -1,4 +1,4 @@
-import {statementHeading} from './blind-core.mjs?v=20261218-apmo';
+import {statementHeading} from './blind-core.mjs?v=20261221-balkansl';
 
 let statementsPromise, mathPromise, currentKey, currentTitle;
 export function loadStatementSources() {

@@ -16,6 +16,7 @@ export function problemName(problem) {
     : problem.contest === 'chinatst' ? 'China TST'
     : problem.contest === 'egmo' ? 'EGMO'
     : problem.contest === 'apmo' ? 'APMO'
+    : problem.contest === 'balkansl' ? 'Balkan MO SL'
     : problem.contestName || problem.contest;
   const displayId = rmmShortlist ? String(problem.id).replace(/^SL\s+/i, '') : problem.id;
   return `${problem.year} ${collection} ${displayId}`;

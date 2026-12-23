@@ -27195,7 +27195,7 @@
       "sourceLabel": "AoPS first post; label checked against the shortlist collection"
     },
     "balkansl:2021:G4": {
-      "text": "Let $ABC$ be a right-angled triangle with $\\angle BAC=90^{\\circ}$. Let the height from $A$ cut its side $BC$ at $D$. Let $I,I_B,I_C$ be the incenters of triangles $ABC,ABD,ACD$ respectively. Let also $EB,EC$ be the excenters of $ABC$ with respect to vertices $B$ and $C$ respectively. If $K$ is the point of intersection of the circumcircles of $E_CIB_I$ and $E_BIC_I$, show that $KI$ passes through the midpoint $M$ of side $BC$.",
+      "text": "Let $ABC$ be a right-angled triangle with $\\angle BAC=90^{\\circ}$. Let the height from $A$ cut its side $BC$ at $D$. Let $I,I_B,I_C$ be the incenters of triangles $ABC,ABD,ACD$ respectively. Let also $E_B,E_C$ be the excenters of $ABC$ with respect to vertices $B$ and $C$ respectively. If $K$ is the point of intersection of the circumcircles of $E_CII_B$ and $E_BII_C$, show that $KI$ passes through the midpoint $M$ of side $BC$.",
       "kind": "forum",
       "sourceUrl": "https://artofproblemsolving.com/community/c6h2840851p25162433",
       "post": 1,
@@ -27206,7 +27206,7 @@
       "sourceProblem": "G4",
       "sourceSection": "Balkan MO Shortlist 2021/G4",
       "sourceLabel": "AoPS first post; label checked against the shortlist collection",
-      "sourceCaveat": "The first post prints EB and EC for the excenters, then writes E_CIB_I and E_BIC_I for the circumcircles. The mixed subscript notation is preserved."
+      "sourceCaveat": "The AoPS first post prints EB and EC and E_CIB_I and E_BIC_I. Displayed notation corrected to E_B, E_C, E_CII_B and E_BII_C in accordance with the complete thread solutions (worker review, 2026-12-22); source URL and first-post metadata retained."
     },
     "balkansl:2021:G5": {
       "text": "Let $ABC$ be an acute triangle with $AC>AB$ and circumcircle $\\Gamma$. The tangent from $A$ to $\\Gamma$ intersects $BC$ at $T$. Let $M$ be the midpoint of $BC$ and let $R$ be the reflection of $A$ in $B$. Let $S$ be a point so that $SABT$ is a parallelogram and finally let $P$ be a point on line $SB$ such that $MP$ is parallel to $AB$.\n\nGiven that $P$ lies on $\\Gamma$, prove that the circumcircle of $\\triangle STR$ is tangent to line $AC$.\n\nProposed by Sam Bealing, United Kingdom.",

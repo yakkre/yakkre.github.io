@@ -11,7 +11,7 @@ const $ = id => document.getElementById(id);
 const PAGE_SIZE = 50;
 const SUBJECTS = {A:'Algebra', C:'Combinatorics', N:'Number theory', G:'Geometry'};
 const STATUS = {live:'Live forum checked', archive:'Archived forum checked', pending:'Forum check pending'};
-const CONTESTS = {isl:'IMO Shortlist', rmm:'RMM', usatst:'USA TST', usatstst:'USA TSTST', usamo:'USAMO', elmo:'ELMO', chinatst:'China TST', egmo:'EGMO', apmo:'APMO', balkansl:'Balkan MO Shortlist', other:'Other contests'};
+const CONTESTS = {isl:'IMO Shortlist', rmm:'RMM', usatst:'USA TST', usatstst:'USA TSTST', usamo:'USAMO', elmo:'ELMO', chinatst:'China TST', egmo:'EGMO', apmo:'APMO', balkansl:'Balkan MO Shortlist', balticway:'Baltic Way', other:'Other contests'};
 const TYPES = {olympiad:'Olympiad', computational:'Computational'};
 const FIELDS = [['search','query'],['subject','subject'],['type','type'],['evidence','evidence'],['difficulty','difficulty'],['done','done'],['from-year','from'],['to-year','to']];
 const DONE = {yes:'Marked done', no:'Not done yet', due:'Due to revisit'};
@@ -1428,7 +1428,7 @@ function setupProblemView() {
 
 async function setupProgress() {
   try {
-    const {createProgress} = await import('./progress.mjs?v=20261221-balkansl');
+    const {createProgress} = await import('./progress.mjs?v=20261224-balticway');
     progress = createProgress({startHref: START_HREF, validKeys: new Set(data.problems.map(p => p.key)), onChange: () => { renderProgress(); render(); notebook?.refresh(); }});
     $('signin-form').addEventListener('submit', async e => {
       e.preventDefault(); const b = e.submitter || e.target.querySelector('button'); b.disabled = true;
@@ -1513,7 +1513,7 @@ async function start() {
     });
     await setupProgress();
     try {
-      const {createNotebook} = await import('./notebook.mjs?v=20261221-balkansl');
+      const {createNotebook} = await import('./notebook.mjs?v=20261224-balticway');
       const keys = new Set(data.problems.map(p => p.key)), byKey = new Map(data.problems.map(p => [p.key, p]));
       notebook = createNotebook({store: progress, has: k => keys.has(k), hrefFor: k => entryUrl(byKey.get(k)), open: k => openProblem(byKey.get(k))});
     } catch (error) { console.error('Notebook unavailable:', error); }

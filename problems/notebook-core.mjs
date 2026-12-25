@@ -55,7 +55,8 @@ export function tabsToMigrate(remote, local) {
 // "USA TSTST 2025/9", "TSTST 2025 #9", "2025 TSTST 9", "USAMO 2025/6", "USAMO 2025 #6", "2025 USAMO 6",
 // "ELMO 2026/4", "ELMO 2026 #4", "2026 ELMO 4", "China TST 2026 T1 P2", "China TST 2026/2", "2026 China TST P2",
 // "EGMO 2026/3", "EGMO 2026 #3", "2026 EGMO 3", "APMO 2026/2", "APMO 2026 #2", "2026 APMO 2",
-// "Balkan MO SL 2025 A1", "Balkan SL 2025/A1", "2025 Balkan MO SL A1", "2025 Balkan Shortlist C3".
+// "Balkan MO SL 2025 A1", "Balkan SL 2025/A1", "2025 Balkan MO SL A1", "2025 Balkan Shortlist C3",
+// "Baltic Way 2026/3", "Baltic Way 2026 #3", "Baltic Way 2026 P3", "2026 Baltic Way 17".
 // A match becomes a link only if the problem exists.
 const NAME = new RegExp([
   String.raw`\b(?<y1>(?:19|20)\d\d)\s+(?:ISL\s+)?(?<s1>[ACGNPS]\d{1,2})\b`,
@@ -79,6 +80,8 @@ const NAME = new RegExp([
   String.raw`\b(?<y19>(?:19|20)\d\d)\s+APMO\s*(?:\/|#|P|problem\s+)?\s*(?<s19>\d)\b`,
   String.raw`\bBalkan\s+(?:MO\s+)?(?:SL|Shortlist)\s+(?<y20>(?:19|20)\d\d)\s*(?:\/|#)?\s*(?<s20>[ACGN]\d{1,2})\b`,
   String.raw`\b(?<y21>(?:19|20)\d\d)\s+Balkan\s+(?:MO\s+)?(?:SL|Shortlist)\s+(?<s21>[ACGN]\d{1,2})\b`,
+  String.raw`\bBaltic\s+Way\s+(?<y22>(?:19|20)\d\d)\s*(?:\/|#|P|problem\s+)?\s*(?<s22>\d{1,2})\b`,
+  String.raw`\b(?<y23>(?:19|20)\d\d)\s+Baltic\s+Way\s*(?:\/|#|P|problem\s+)?\s*(?<s23>\d{1,2})\b`,
 ].join('|'), 'gi');
 // Math spans ($$…$$, $…$, \[…\], \(…\)) are left alone so links never split a formula.
 const MATH = /\$\$[\s\S]*?\$\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$(?:\\.|[^$\\])+?\$/g;
@@ -94,6 +97,7 @@ function candidates(m) {
   if (g.y16 || g.y17) return [`egmo:${g.y16 || g.y17}:${g.s16 || g.s17}`];
   if (g.y18 || g.y19) return [`apmo:${g.y18 || g.y19}:${g.s18 || g.s19}`];
   if (g.y20 || g.y21) return [`balkansl:${g.y20 || g.y21}:${(g.s20 || g.s21).toUpperCase()}`];
+  if (g.y22 || g.y23) return [`balticway:${g.y22 || g.y23}:${g.s22 || g.s23}`];
   if (g.y14 || g.y15) {
     const y = g.y14 || g.y15, t = g.t14 || g.t15, n = g.s14 || g.s15;
     return t ? [`chinatst:${y}:T${t} P${n}`] : [1, 2, 3, 4].map(k => `chinatst:${y}:T${k} P${n}`);

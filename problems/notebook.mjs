@@ -7,7 +7,7 @@
 // Design adapted from the user's <book-widget> reference; built in the light DOM so MathJax can render notes.
 import {parseNote, renderNote} from './notes-view.mjs?v=20261117-latex';
 import {typesetMath} from './statement-view.mjs?v=20261221-balkansl';
-import {cleanTabs, moveTab, nextOrder, newTabId, linkProblems, readLocalTabs, writeLocalTabs, tabName, MAX_TABS, MAX_TITLE, MAX_TEXT, DEFAULT_TITLE} from './notebook-core.mjs?v=20261221-balkansl';
+import {cleanTabs, moveTab, nextOrder, newTabId, linkProblems, readLocalTabs, writeLocalTabs, tabName, MAX_TABS, MAX_TITLE, MAX_TEXT, DEFAULT_TITLE} from './notebook-core.mjs?v=20261224-balticway';
 
 const UI_KEY = 'raindrops-notebook-ui-v2';
 const EDGE = 8, DRAG_THRESHOLD = 4, CORNER_OFFSET = 24, FRAME = 8;

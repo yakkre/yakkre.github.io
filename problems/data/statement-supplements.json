@@ -14015,7 +14015,7 @@
       "verified": "2026-12-01"
     },
     "balticway:2014:9": {
-      "text": "What is the least posssible number of cells that can be marked on an $n\\times n$ board such that for each $m>\\frac n2$ both diagonals of any $m\\times m$ sub-board contain a marked cell?",
+      "text": "What is the least possible number of cells that can be marked on an $n\\times n$ board such that for each $m>\\frac n2$ both diagonals of any $m\\times m$ sub-board contain a marked cell?",
       "kind": "official",
       "sourceUrl": "https://math.olympiaadid.ut.ee/eng/archive/bw/bw14eng.pdf",
       "sourceYear": 2014,

@@ -26742,6 +26742,34 @@
       "sourceSha256": "006de6ebd1a9dedf4e4fdc013a16574621dd941998edaa65a0fe18b708f72ea8",
       "verified": "2026-12-24",
       "contestName": "USA Mathematical Talent Search"
+    },
+    "putnam:1990:A6": {
+      "text": "If $X$ is a finite set, let $|X|$ denote the number of elements in $X$.\n\nCall an ordered pair $(S,T)$ of subsets of $\\{1,2,\\cdots,n\\}$ admissible if $s>|T|$ for each $s\\in S$, and $t>|S|$ for each $t\\in T$.\n\nHow many admissible ordered pairs of subsets $\\{1,2,\\cdots,10\\}$ are there? Prove your answer.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h543332p3137046",
+      "post": 1,
+      "author": "ahaanomegas",
+      "postDate": "2013-07-11",
+      "retrieved": "2026-12-24",
+      "sourceCaveat": "The opening post writes X for both the set and its cardinality. Restored the cardinality bars in the definition, as in the contest paper."
+    },
+    "putnam:1979:A4": {
+      "text": "Let $A$ be a set of $2n$ points in the plane, no three of which are collinear. Suppose that $n$ of them are colored red and the remaining $n$ blue. Prove or disprove: there are $n$ closed straight line segments, no two with a point in common, such that the endpoints of each segment are points of $A$ having different colors.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2819437p24909968",
+      "post": 1,
+      "author": "ZETA_in_olympiad",
+      "postDate": "2022-04-08",
+      "retrieved": "2026-12-24"
+    },
+    "putnam:1963:B3": {
+      "text": "Find every twice-differentiable function $f:\\mathbb{R}\\rightarrow\\mathbb{R}$ that satisfies the functional equation\n\n\\[f(x)^2-f(y)^2=f(x+y)f(x-y)\\]\n\nfor all $x,y\\in\\mathbb{R}$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c7h2836103p25106469",
+      "post": 1,
+      "author": "sqrtX",
+      "postDate": "2022-05-01",
+      "retrieved": "2026-12-24"
     }
   }
 }

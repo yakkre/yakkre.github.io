@@ -27739,6 +27739,69 @@
       "sourcePage": 3,
       "sourceSha256": "1700f5ded975726a7c4650b9e47fd6b66d14566e37e264e33a40d09a5a538ea0",
       "verified": "2026-12-26"
+    },
+    "irantst:2011:T1 P1": {
+      "text": "In acute triangle $ABC$ angle $B$ is greater than $C$. Let $M$ is midpoint of $BC$. $D$ and $E$ are the feet of the altitude from $C$ and $B$ respectively. $K$ and $L$ are midpoint of $ME$ and $MD$ respectively. If $KL$ intersect the line through $A$ parallel to $BC$ in $T$, prove that $TA=TM$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h405937p2266382",
+      "post": 1,
+      "author": "goldeneagle",
+      "postDate": "2011-05-10",
+      "retrieved": "2026-12-26"
+    },
+    "irantst:2010:T1 P7": {
+      "text": "Without lifting pen from paper, we draw a polygon in such away that from every two adjacent sides one of them is vertical.\n\nIn addition, while drawing the polygon all vertical sides have been drawn from up to down. Prove that this polygon has cut itself.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h348661p1871433",
+      "post": 1,
+      "author": "Omid Hatami",
+      "postDate": "2010-05-10",
+      "retrieved": "2026-12-26"
+    },
+    "irantst:2009:T1 P2": {
+      "text": "Let $a$ be a fix natural number. Prove that the set of prime divisors of $2^{2^{n}} + a$ for $n = 1,2,\\cdots$ is infinite",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h275813p1492629",
+      "post": 1,
+      "author": "khashi70",
+      "postDate": "2009-05-09",
+      "retrieved": "2026-12-26"
+    },
+    "irantst:2009:T1 P9": {
+      "text": "In triangle $ABC$, $D$, $E$ and $F$ are the points of tangency of incircle with the center of $I$ to $BC$, $CA$ and $AB$ respectively. Let $M$ be the foot of the perpendicular from $D$ to $EF$. $P$ is on $DM$ such that $DP = MP$. If $H$ is the orthocenter of $BIC$, prove that $PH$ bisects $EF$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h277108p1499412",
+      "post": 1,
+      "author": "khashi70",
+      "postDate": "2009-05-16",
+      "retrieved": "2026-12-26"
+    },
+    "irantst:2008:T1 P8": {
+      "text": "Find all polynomials $p$ of one variable with integer coefficients such that if $a$ and $b$ are natural numbers such that $a + b$ is a perfect square, then $p\\left(a\\right) + p\\left(b\\right)$ is also a perfect square.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h206652p1136982",
+      "post": 1,
+      "author": "Omid Hatami",
+      "postDate": "2008-05-25",
+      "retrieved": "2026-12-26"
+    },
+    "irantst:2008:T1 P3": {
+      "text": "Suppose that $T$ is a tree with $k$ edges. Prove that the $k$-dimensional cube can be partitioned to graphs isomorphic to $T$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h205787p1132693",
+      "post": 1,
+      "author": "Omid Hatami",
+      "postDate": "2008-05-20",
+      "retrieved": "2026-12-26"
+    },
+    "irantst:2008:T1 P6": {
+      "text": "Prove that in a tournament with 799 teams, there exist 14 teams, that can be partitioned into groups in a way that all of the teams in the first group have won all of the teams in the second group.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h206628p1136962",
+      "post": 1,
+      "author": "Omid Hatami",
+      "postDate": "2008-05-25",
+      "retrieved": "2026-12-26"
     }
   }
 }

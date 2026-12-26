@@ -27444,6 +27444,58 @@
       "author": "micliva",
       "postDate": "2013-04-18",
       "retrieved": "2026-12-25"
+    },
+    "cmo:2023:5": {
+      "text": "A country with $n$ cities has some two-way roads connecting certain pairs of cities. Someone notices that if the country is split into two parts in any way, then there would be at most $kn$ roads between the two parts (where $k$ is a fixed positive integer). What is the largest integer $m$ (in terms of $n$ and $k$) such that there is guaranteed to be a set of $m$ cities, no two of which are directly connected by a road?",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2023/03/2023CMO-exam-en.pdf",
+      "sourceYear": 2023,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2023/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "204e0d1c83080a88edfe7d7e03225be0f3f27c2ce35fea48274b783cde803d91",
+      "verified": "2026-12-25"
+    },
+    "cmo:2012:4": {
+      "text": "A number of robots are placed on the squares of a finite, rectangular grid of squares. A square can hold any number of robots. Every edge of the grid is classified as either passable or impassable. All edges on the boundary of the grid are impassable.\n\nYou can give any of the commands up, down, left, or right. All of the robots then simultaneously try to move in the specified direction. If the edge adjacent to a robot in that direction is passable, the robot moves across the edge and into the next square. Otherwise, the robot remains on its current square. You can then give another command of up, down, left, or right, then another, for as long as you want.\n\nSuppose that for any individual robot, and any square on the grid, there is a finite sequence of commands that will move that robot to that square. Prove that you can also give a finite sequence of commands such that all of the robots end up on the same square at the same time.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2012.pdf",
+      "sourceYear": 2012,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2012/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "32a8cf8bbff3c02e73d5de1d24cb2ee13ad3d3f7420124664215783b4b1fc024",
+      "verified": "2026-12-25"
+    },
+    "cmo:1996:1": {
+      "text": "If $\\alpha,\\beta,\\gamma$ are the roots of $x^3-x-1=0$, compute\n\n\\[\\frac{1+\\alpha}{1-\\alpha}+\\frac{1+\\beta}{1-\\beta}+\\frac{1+\\gamma}{1-\\gamma}.\\]",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam1996.pdf",
+      "sourceYear": 1996,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 1996/1",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "cf14488f30cea673c01d70eefdac08efa52b0075917dc26380a8d6f673ff6bac",
+      "verified": "2026-12-25"
+    },
+    "cmo:1987:4": {
+      "text": "On a large, flat field $n$ people are positioned so that for each person the distances to all the other people are different. Each person holds a water pistol and at a given signal fires and hits the person who is closest. When $n$ is odd show that there is at least one person left dry. Is this always true when $n$ is even?",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam1987.pdf",
+      "sourceYear": 1987,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 1987/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "61240f9f7ceaf4548ba516d8cfba95200771e1185a1da47848f8a930cdf3b547",
+      "verified": "2026-12-25"
     }
   }
 }

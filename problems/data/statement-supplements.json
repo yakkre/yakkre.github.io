@@ -27569,6 +27569,176 @@
           "cropped": "2026-12-25"
         }
       ]
+    },
+    "inmo:2022:1": {
+      "text": "Let $D$ be an interior point on the side $BC$ of an acute-angled triangle $ABC$. Let the circumcircle of triangle $ADB$ intersect $AC$ again at $E(\\ne A)$ and the circumcircle of triangle $ADC$ intersect $AB$ again at $F(\\ne A)$. Let $AD$, $BE$ and $CF$ intersect the circumcircle of triangle $ABC$ again at $D_1(\\ne A)$, $E_1(\\ne B)$ and $F_1(\\ne C)$, respectively. Let $I$ and $I_1$ be the incentres of triangles $DEF$ and $D_1E_1F_1$, respectively. Prove that $E$, $F$, $I$, $I_1$ are concyclic.",
+      "kind": "official",
+      "sourceUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/Part_B_2022_Solutions_revised.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "IOQM 2022 Part B/1",
+      "sourceLabel": "HBCSE official IOQM 2022 Part B solutions, problem statement only",
+      "sourcePage": 1,
+      "sourceSha256": "df9ce7e988b7c0bedc01ee735fb0e579f550f1409e0c9b7d8a6e2d1866ac2167",
+      "verified": "2026-12-26",
+      "sourceCaveat": "HBCSE titles this paper IOQM 2022 Part B. It occupies the 2022 India National Olympiad slot in the contest collection."
+    },
+    "romtst:2010:T5 P3": {
+      "text": "Let $p$ be a prime number, let $n_1, n_2, \\ldots, n_p$ be positive integer numbers, and let $d$ be the greatest common divisor of the numbers $n_1, n_2, \\ldots, n_p$. Prove that the polynomial\n\n\\[\\dfrac{X^{n_1} + X^{n_2} + \\cdots + X^{n_p} - p}{X^d - 1}\\]\n\nis irreducible in $\\mathbb{Q}[X]$.\n\nProposed by Beniamin Bogosel.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h495636p2782755",
+      "post": 1,
+      "author": "mavropnevma",
+      "postDate": "2012-08-25",
+      "retrieved": "2026-12-26"
+    },
+    "romtst:2008:T3 P3": {
+      "text": "Let $m,\\ n \\geq 3$ be positive odd integers. Prove that $2^{m}-1$ doesn't divide $3^{n}-1$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h208565p1148144",
+      "post": 1,
+      "author": "pohoatza",
+      "postDate": "2008-06-07",
+      "retrieved": "2026-12-26"
+    },
+    "romtst:2008:T3 P4": {
+      "text": "Let $n$ be a nonzero positive integer. A set of persons is called a $n$-balanced set if in any subset of $3$ persons there exists at least two which know each other and in each subset of $n$ persons there are two which don't know each other. Prove that a $n$-balanced set has at most $(n - 1)(n + 2)/2$ persons.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h208567p1148155",
+      "post": 1,
+      "author": "pohoatza",
+      "postDate": "2008-06-07",
+      "retrieved": "2026-12-26"
+    },
+    "romtst:2008:T2 P4": {
+      "text": "Let $G$ be a connected graph with $n$ vertices and $m$ edges such that each edge is contained in at least one triangle. Find the minimum value of $m$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h208558p1148103",
+      "post": 1,
+      "author": "pohoatza",
+      "postDate": "2008-06-07",
+      "retrieved": "2026-12-26"
+    },
+    "romtst:2006:T1 P2": {
+      "text": "Let $p$ a prime number, $p\\geq 5$. Find the number of polynomials of the form\n\n\\[x^p + px^k + p x^l + 1, \\quad k > l, \\quad k, l \\in \\left\\{1,2,\\dots,p-1\\right\\},\\]\n\nwhich are irreducible in $\\mathbb{Z}[X]$.\n\nProposed by Valentin Vornicu.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h84391p488980",
+      "post": 1,
+      "author": "Valentin Vornicu",
+      "postDate": "2006-04-19",
+      "retrieved": "2026-12-26"
+    },
+    "romtst:2004:T2 P2": {
+      "text": "Let $a,b$ be two positive integers, such that $ab\\neq 1$. Find all the integer values that $f(a,b)$ can take, where\n\n\\[f(a,b) = \\frac { a^2+ab+b^2} { ab- 1} .\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h5453p17641",
+      "post": 1,
+      "author": "Valentin Vornicu",
+      "postDate": "2004-05-01",
+      "retrieved": "2026-12-26",
+      "sourceCaveat": "Test 2 starts at printed problem 5. Its problem 2 is numbered 6 in the collection."
+    },
+    "romtst:2003:T2 P2": {
+      "text": "Let $f\\in\\mathbb{Z}[X]$ be an irreducible polynomial over the ring of integer polynomials, such that $|f(0)|$ is not a perfect square. Prove that if the leading coefficient of $f$ is 1 (the coefficient of the term having the highest degree in $f$) then $f(X^2)$ is also irreducible in the ring of integer polynomials.\n\nProposed by Mihai Piticari.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h53271p334363",
+      "post": 1,
+      "author": "Valentin Vornicu",
+      "postDate": "2005-09-24",
+      "retrieved": "2026-12-26",
+      "sourceCaveat": "Test 2 starts at printed problem 4. Its problem 2 is numbered 5 in the collection."
+    },
+    "romtst:2001:T1 P2": {
+      "text": "(a) Let $f,g:\\mathbb{Z}\\rightarrow\\mathbb{Z}$ be one to one maps. Show that the function $h:\\mathbb{Z}\\rightarrow\\mathbb{Z}$ defined by $h(x)=f(x)g(x)$, for all $x\\in\\mathbb{Z}$, cannot be a surjective function.\n\n(b) Let $f:\\mathbb{Z}\\rightarrow\\mathbb{Z}$ be a surjective function. Show that there exist surjective functions $g,h:\\mathbb{Z}\\rightarrow\\mathbb{Z}$ such that $f(x)=g(x)h(x)$, for all $x\\in\\mathbb{Z}$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h386858p2148422",
+      "post": 1,
+      "author": "WakeUp",
+      "postDate": "2011-01-16",
+      "retrieved": "2026-12-26"
+    },
+    "romtst:2000:T3 P3": {
+      "text": "Let $S$ be the set of interior points of a sphere and $C$ be the set of interior points of a circle. Find, with proof, whether there exists a function $f:S\\rightarrow C$ such that $d(A,B)\\le d(f(A),f(B))$ for any two points $A,B\\in S$ where $d(X,Y)$ denotes the distance between the points $X$ and $Y$.\n\nProposed by Marius Cavachi.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h310915p1677575",
+      "post": 1,
+      "author": "Agr_94_Math",
+      "postDate": "2009-11-09",
+      "retrieved": "2026-12-26"
+    },
+    "romtst:1999:T1 P4": {
+      "text": "Show that for all positive real numbers $x_1,x_2,\\ldots,x_n$ with product 1, the following inequality holds\n\n\\[\\frac 1{n-1+x_1 } +\\frac 1{n-1+x_2} + \\cdots + \\frac 1{n-1+x_n} \\leq 1.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h27900p173016",
+      "post": 1,
+      "author": "Celeborn",
+      "postDate": "2005-02-24",
+      "retrieved": "2026-12-26",
+      "sourceCaveat": "The citation specifies Test 1 Problem 4. The collection labels it 4 under Day 1. Its fifth day begins at 15, with no thread numbered 14."
+    },
+    "romtst:1996:T3 P3": {
+      "text": "Find all primes $p,q$ such that $\\alpha^{3pq} -\\alpha \\equiv 0 \\pmod {3pq}$ for all integers $\\alpha$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h53564p335786",
+      "post": 1,
+      "author": "Valentin Vornicu",
+      "postDate": "2005-09-26",
+      "retrieved": "2026-12-26",
+      "sourceCaveat": "Test 3 starts at printed problem 9. Its problem 3 is numbered 11 in the collection."
+    },
+    "elmosl:2017:A1": {
+      "text": "Let $0<k<\\frac{1}{2}$ be a real number and let $a_0$ and $b_0$ be arbitrary real numbers in $(0,1)$. The sequences $(a_n)_{n\\geq 0}$ and $(b_n)_{n\\geq 0}$ are then defined recursively by\n\n\\[a_{n+1}=\\frac{a_n+1}{2}\\qquad\\text{and}\\qquad b_{n+1}=b_n^k\\]\n\nfor $n\\geq 0$. Prove that $a_n<b_n$ for all sufficiently large $n$.\n\nProposed by Michael Ma.",
+      "kind": "official",
+      "sourceUrl": "https://web.evanchen.cc/exams/ELMO-2017-SL.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "A1",
+      "sourceFormat": "pdf",
+      "sourceSection": "ELMO Shortlist 2017/A1",
+      "sourceLabel": "Official ELMO Shortlist booklet linked by the ELMO organizers",
+      "sourcePage": 3,
+      "sourceSha256": "c890e77b244bd2902af3c26cedb43bd05591c9a7b0fc64c78fee9af57980904f",
+      "verified": "2026-12-26"
+    },
+    "elmosl:2013:A3": {
+      "text": "Find all $f:\\mathbb{R}\\to\\mathbb{R}$ such that for all $x,y\\in\\mathbb{R}$, $f(x)+f(y)=f(x+y)$ and $f(x^{2013})=f(x)^{2013}$.\n\nProposed by Calvin Deng.",
+      "kind": "official",
+      "sourceUrl": "https://services.aops.com/download.php?id=YXR0YWNobWVudHMvMi8zLzMwYTE5ZWVkZGYxNTJjNDc3NmY5NDQ5ZWFhY2JmNTNmZGE2Zjk2&rn=c2hvcnRsaXN0X2lzbDIwMTEucGRm",
+      "sourceYear": 2013,
+      "sourceProblem": "A3",
+      "sourceFormat": "pdf",
+      "sourceSection": "ELMO Shortlist 2013/A3",
+      "sourceLabel": "Official ELMO Shortlist booklet linked by the ELMO organizers",
+      "sourcePage": 7,
+      "sourceSha256": "12947d337116b212dd4e2e16c423a99c53418312971b1e8b3200cf5e4f40a72c",
+      "verified": "2026-12-26"
+    },
+    "elmosl:2013:N4": {
+      "text": "Find all triples $(a,b,c)$ of positive integers such that if $n$ is not divisible by any integer less than $2013$, then $n+c$ divides $a^n+b^n+n$.\n\nProposed by Evan Chen.",
+      "kind": "official",
+      "sourceUrl": "https://services.aops.com/download.php?id=YXR0YWNobWVudHMvMi8zLzMwYTE5ZWVkZGYxNTJjNDc3NmY5NDQ5ZWFhY2JmNTNmZGE2Zjk2&rn=c2hvcnRsaXN0X2lzbDIwMTEucGRm",
+      "sourceYear": 2013,
+      "sourceProblem": "N4",
+      "sourceFormat": "pdf",
+      "sourceSection": "ELMO Shortlist 2013/N4",
+      "sourceLabel": "Official ELMO Shortlist booklet linked by the ELMO organizers",
+      "sourcePage": 15,
+      "sourceSha256": "12947d337116b212dd4e2e16c423a99c53418312971b1e8b3200cf5e4f40a72c",
+      "verified": "2026-12-26",
+      "sourceCaveat": "The booklet says “any integer less than 2013.” This includes 1, so no positive n satisfies the premise as printed. The first post of AoPS topic c6h599357 instead says “any prime less than 2014.” The printed wording is retained here."
+    },
+    "elmosl:2011:G4": {
+      "text": "Prove that any convex pentagon has exactly one pair of isogonal conjugates.\n\nProposed by Calvin Deng.",
+      "kind": "official",
+      "sourceUrl": "https://services.aops.com/download.php?id=YXR0YWNobWVudHMvYy80L2E4YzE5MzY4NGM5OTZkOWNlMmZiOTQ3ZjczNDQ0ZmRmOTFlOTdl&rn=RUxNT3Nob3J0bGlzdC5wZGY=",
+      "sourceYear": 2011,
+      "sourceProblem": "G4",
+      "sourceFormat": "pdf",
+      "sourceSection": "ELMO Shortlist 2011/G4",
+      "sourceLabel": "Official ELMO Shortlist booklet linked by the ELMO organizers",
+      "sourcePage": 3,
+      "sourceSha256": "1700f5ded975726a7c4650b9e47fd6b66d14566e37e264e33a40d09a5a538ea0",
+      "verified": "2026-12-26"
     }
   }
 }

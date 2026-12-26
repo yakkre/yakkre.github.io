@@ -27496,6 +27496,79 @@
       "sourcePage": 1,
       "sourceSha256": "61240f9f7ceaf4548ba516d8cfba95200771e1185a1da47848f8a930cdf3b547",
       "verified": "2026-12-25"
+    },
+    "bamo:2023:4": {
+      "text": "Zaineb makes a large necklace from beads labeled $290,291,292,\\ldots,2023$. She uses each bead exactly once, arranging the beads in the necklace any order she likes. Prove that no matter how the beads are arranged, there must be three beads in a row whose labels are the side lengths of a triangle.",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2023-examsol-230323.pdf",
+      "sourceYear": 2023,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2023/4",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 5,
+      "sourceSha256": "2b8bc5ca6bd2499081bff98f0318adf849fde4f347cf684378ad949df9b6bbfe",
+      "verified": "2026-12-25"
+    },
+    "bamo:2013:4": {
+      "text": "Consider a rectangular array of single digits $d_{i,j}$ with 10 rows and 7 columns, such that $d_{i+1,j}-d_{i,j}$ is always $1$ or $-9$ for all $1\\leq i\\leq 9$ and all $1\\leq j\\leq 7$, as in the example below. For $1\\leq i\\leq 10$, let $m_i$ be the median of $d_{i,1},\\ldots,d_{i,7}$. Determine the least and greatest possible values of the mean of $m_1,m_2,\\ldots,m_{10}$.\n\nExample:\n\n![Ten rows of seven digits, with each row’s median at right](figures/bamo-2013-4.png)",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2013examsol.pdf",
+      "sourceYear": 2013,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2013/4",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 6,
+      "sourceSha256": "4445c49603cbb2b6f589a01d4b63a563012776c98f5c8751c0c623ef333e1d39",
+      "verified": "2026-12-25",
+      "sourceCaveat": "BAMO-12 problem 4 is printed as problem 6 in the combined booklet. Senior problems 1 and 2 are the last two shared junior questions.",
+      "figures": [
+        {
+          "src": "figures/bamo-2013-4.png",
+          "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2013examsol.pdf",
+          "sourcePage": 6,
+          "sourceSha256": "4445c49603cbb2b6f589a01d4b63a563012776c98f5c8751c0c623ef333e1d39",
+          "cropped": "2026-12-25"
+        }
+      ]
+    },
+    "bamo:2013:5": {
+      "text": "Let $F_1,F_2,F_3\\ldots$ be the Fibonacci sequence, the sequence of positive integers with $F_1=F_2=1$ and $F_{n+2}=F_{n+1}+F_n$ for all $n\\geq 1$. A Fibonacci number is by definition a number appearing in this sequence.\n\nLet $P_1,P_2,P_3,\\ldots$ be the sequence consisting of all the integers that are products of two Fibonacci numbers (not necessarily distinct), in increasing order. The first few terms are\n\n\\[1,2,3,4,5,6,8,9,10,13,\\ldots\\]\n\nsince, for example $3=1\\cdot 3$, $4=2\\cdot 2$, and $10=2\\cdot 5$.\n\nConsider the sequence $D_n$ of successive differences of the $P_n$ sequence, where $D_n=P_{n+1}-P_n$ for $n\\geq 1$. The first few terms of $D_n$ are\n\n\\[1,1,1,1,1,2,1,1,3,\\ldots.\\]\n\nProve that every number in $D_n$ is a Fibonacci number.",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2013examsol.pdf",
+      "sourceYear": 2013,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2013/5",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 7,
+      "sourceSha256": "4445c49603cbb2b6f589a01d4b63a563012776c98f5c8751c0c623ef333e1d39",
+      "verified": "2026-12-25",
+      "sourceCaveat": "BAMO-12 problem 5 is printed as problem 7 in the combined booklet. Senior problems 1 and 2 are the last two shared junior questions."
+    },
+    "bamo:2011:5": {
+      "text": "Does there exist a row of Pascal’s Triangle containing four distinct elements $a,b,c$ and $d$ such that $b=2a$ and $d=2c$?\n\nNote that the values must be distinct, so $a,b,c,d$ must be four different numbers.\n\nRecall that Pascal’s triangle is the pattern of numbers that begins as follows\n\n![First six rows of Pascal’s triangle with arrows to the next row](figures/bamo-2011-5.png)\n\nwhere the elements of each row are the sums of pairs of adjacent elements of the prior row. For example, $10=4+6$. Also note that the last row displayed above contains the four elements $a=5,b=10,d=10,c=5$, satisfying $b=2a$ and $d=2c$, but these four elements are NOT distinct.",
+      "kind": "official",
+      "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2011examsol.pdf",
+      "sourceYear": 2011,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "BAMO 2011/5",
+      "sourceLabel": "Official Bay Area Mathematical Olympiad problem and solution booklet",
+      "sourcePage": 7,
+      "sourceSha256": "31e602347c306b15699786d14d6ad75a475bf61aa278b5e5762225a879b330f2",
+      "verified": "2026-12-25",
+      "sourceCaveat": "BAMO-12 problem 5 is printed as problem 7 in the combined booklet. Senior problems 1 and 2 are the last two shared junior questions.",
+      "figures": [
+        {
+          "src": "figures/bamo-2011-5.png",
+          "sourceUrl": "https://www.bamo.org/archives/examfiles/bamo2011examsol.pdf",
+          "sourcePage": 7,
+          "sourceSha256": "31e602347c306b15699786d14d6ad75a475bf61aa278b5e5762225a879b330f2",
+          "cropped": "2026-12-25"
+        }
+      ]
     }
   }
 }

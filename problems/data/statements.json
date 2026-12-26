@@ -31313,6 +31313,16 @@
       "sourceLabel": "Official Baltic Way English contest paper",
       "sourceSha256": "2d89750798ef5702a7421818d21d1a944f2aa1badd86cdb53b795ecbc2ea4475",
       "verified": "2026-12-01"
+    },
+    "balkansl:2008:G5": {
+      "text": "The circle $k_a$ touches the extensions of sides $AB$ and $AC$, as well as the circumscribed circle of the triangle $ABC$ (from the outside). We denote the intersection of $k_a$ with the circumscribed circle of the triangle $ABC$ by $A'$. Analogously, we define points $B'$ and $C'$. Prove that the lines $AA',BB'$ and $CC'$ intersect in one point.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2053511",
+      "post": 1,
+      "author": "parmenides51",
+      "postDate": "2020-04-06",
+      "retrieved": "2026-12-25",
+      "sourceCaveat": "The first post says AB and BC. The A-mixtilinear excircle touches the extensions of AB and AC, the two sides through A. This correction follows the construction in post #2 and the cyclic definitions of the other two circles."
     }
   },
   "pendingKeys": [
@@ -31996,7 +32006,6 @@
     "balkansl:2008:G2",
     "balkansl:2008:G3",
     "balkansl:2008:G4",
-    "balkansl:2008:G5",
     "balkansl:2008:G6",
     "balkansl:2008:G7",
     "balkansl:2008:N1",

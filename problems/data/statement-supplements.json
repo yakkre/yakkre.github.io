@@ -27875,6 +27875,60 @@
       "author": "red3",
       "postDate": "2011-08-05",
       "retrieved": "2026-12-27"
+    },
+    "chinamo:2017:3": {
+      "text": "Consider a rectangle $R$ partitioned into $2016$ smaller rectangles such that the sides of each smaller rectangle is parallel to one of the sides of the original rectangle. Call the corners of each rectangle a vertex. For any segment joining two vertices, call it basic if no other vertex lie on it. (The segments must be part of the partitioning.) Find the maximum/minimum possible number of basic segments over all possible partitions of $R$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1343297p7303346",
+      "post": 1,
+      "author": "fattypiggy123",
+      "postDate": "2016-11-22",
+      "retrieved": "2026-12-27"
+    },
+    "chinamo:2009:2": {
+      "text": "Find all the pairs of prime numbers $(p,q)$ such that $pq|5^p+5^q.$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h250256p1371288",
+      "post": 1,
+      "author": "Fang-jh",
+      "postDate": "2009-01-10",
+      "retrieved": "2026-12-27"
+    },
+    "chinamo:2005:6": {
+      "text": "Find all nonnegative integer solutions $(x,y,z,w)$ of the equation\n\n\\[2^x\\cdot3^y-5^z\\cdot7^w=1.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h24692p155821",
+      "post": 1,
+      "author": "orl",
+      "postDate": "2005-01-25",
+      "retrieved": "2026-12-27"
+    },
+    "chinamo:1996:1": {
+      "text": "Let $\\triangle{ABC}$ be a triangle with orthocentre $H$. The tangent lines from $A$ to the circle with diameter $BC$ touch this circle at $P$ and $Q$. Prove that $H,P$ and $Q$ are collinear.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h359386p1964606",
+      "post": 1,
+      "author": "vladimir92",
+      "postDate": "2010-07-29",
+      "retrieved": "2026-12-27"
+    },
+    "chinamo:1991:3": {
+      "text": "There are $10$ birds on the ground. For any $5$ of them, there are at least $4$ birds on a circle. Determine the least possible number of birds on the circle with the most birds.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h557421p3240229",
+      "post": 1,
+      "author": "jred",
+      "postDate": "2013-10-07",
+      "retrieved": "2026-12-27"
+    },
+    "chinamo:1986:3": {
+      "text": "Let $Z_1,Z_2,\\cdots ,Z_n$ be complex numbers satisfying $|Z_1|+|Z_2|+\\cdots +|Z_n|=1$. Show that there exist some among the $n$ complex numbers such that the modulus of the sum of these complex numbers is not less than $1/6$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h571571p3358211",
+      "post": 1,
+      "author": "jred",
+      "postDate": "2014-01-16",
+      "retrieved": "2026-12-27"
     }
   }
 }

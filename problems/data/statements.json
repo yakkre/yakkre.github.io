@@ -33040,6 +33040,15 @@
       "sourceLabel": "Official Baltic Way English contest paper",
       "sourceSha256": "7189e1ce1a57fe2aacaa783588e16a8b0707c4a5b106ae688d3cb26ea2a16739",
       "verified": "2026-12-01"
+    },
+    "balkansl:2024:A4": {
+      "text": "Let $a \\geq b \\geq c \\geq 0$ be real numbers such that $ab + bc + ca = 3$.\n\nProve that:\n\n\\[3 + (2 - \\sqrt{3}) \\cdot \\frac{(b-c)^2}{b+(\\sqrt{3}-1)c} \\leq a+b+c\\]\n\nand determine all the cases when the equality occurs.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h3556993p34676135",
+      "post": 1,
+      "author": "MuradSafarli",
+      "postDate": "2025-04-27",
+      "retrieved": "2026-12-27"
     }
   },
   "pendingKeys": [
@@ -33747,7 +33756,6 @@
     "balkansl:2007:N1",
     "balkansl:2007:N3",
     "balkansl:2007:N4",
-    "balkansl:2007:N5",
-    "balkansl:2024:A4"
+    "balkansl:2007:N5"
   ]
 }

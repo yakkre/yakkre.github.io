@@ -27306,7 +27306,7 @@
       "retrieved": "2026-12-25"
     },
     "allrussia:2014:10.7": {
-      "text": "In a country, mathematicians chose an $\\alpha> 2$ and issued coins in denominations of 1 ruble, as well as $\\alpha ^k$ rubles for each positive integer k. $\\alpha$ was chosen so that the value of each coins, except the smallest, was irrational. Is it possible that any natural number of rubles can be formed with at most 6 of each denomination of coins?",
+      "text": "In a country, mathematicians chose an $\\alpha> 2$ and issued coins in denominations of 1 ruble, as well as $\\alpha ^k$ rubles for each positive integer $k$. $\\alpha$ was chosen so that the value of each coins, except the smallest, was irrational. Is it possible that any natural number of rubles can be formed with at most 6 of each denomination of coins?",
       "kind": "forum",
       "sourceUrl": "https://artofproblemsolving.com/community/c6h589935p3493451",
       "post": 1,
@@ -27370,7 +27370,8 @@
       "post": 1,
       "author": "Ovchinnikov Denis",
       "postDate": "2010-09-09",
-      "retrieved": "2026-12-25"
+      "retrieved": "2026-12-25",
+      "sourceCaveat": "The English first post uses “any flight connected towns from other regions” to mean that every direct flight joins towns in different regions. No flight joins two towns in the same region."
     },
     "allrussia:2005:10.2": {
       "text": "In a $2\\times n$ array we have positive reals s.t. the sum of the numbers in each of the $n$ columns is $1$. Show that we can select a number in each column s.t. the sum of the selected numbers in each row is at most $\\frac{n+1}4$.",
@@ -27802,6 +27803,78 @@
       "author": "Omid Hatami",
       "postDate": "2008-05-25",
       "retrieved": "2026-12-26"
+    },
+    "cgmo:2017:5": {
+      "text": "Let $0=x_0<x_1<\\cdots<x_n=1$. Find the largest real number $C$ such that for any positive integer $n$, we have\n\n\\[\\sum_{k=1}^n x^2_k (x_k - x_{k-1})>C\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1495452p8798020",
+      "post": 1,
+      "author": "sqing",
+      "postDate": "2017-08-14",
+      "retrieved": "2026-12-27"
+    },
+    "cgmo:2013:3": {
+      "text": "In a group of $m$ girls and $n$ boys, any two persons either know each other or do not know each other. For any two boys and any two girls, there are at least one boy and one girl among them,who do not know each other. Prove that the number of unordered pairs of (boy, girl) who know each other does not exceed $m+\\frac{n(n-1)}{2}$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h548684p3181694",
+      "post": 1,
+      "author": "sqing",
+      "postDate": "2013-08-13",
+      "retrieved": "2026-12-27"
+    },
+    "cgmo:2012:1": {
+      "text": "Let $ a_1, a_2,\\ldots, a_n$ be non-negative real numbers. Prove that\n\n\\[\\frac{1}{1+ a_1}+\\frac{ a_1}{(1+ a_1)(1+ a_2)}+\\frac{ a_1 a_2}{(1+ a_1)(1+ a_2)(1+ a_3)}+\\cdots+\\frac{ a_1 a_2\\cdots a_{n-1}}{(1+ a_1)(1+ a_2)\\cdots (1+ a_n)} \\le 1.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h493227p2766512",
+      "post": 1,
+      "author": "sqing",
+      "postDate": "2012-08-10",
+      "retrieved": "2026-12-27"
+    },
+    "cgmo:2012:3": {
+      "text": "Find all pairs $(a,b)$ of integers satisfying: there exists an integer $d \\ge 2$ such that $a^n + b^n +1$ is divisible by $d$ for all positive integers $n$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h493641p2769663",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2012-08-13",
+      "retrieved": "2026-12-27"
+    },
+    "cgmo:2012:4": {
+      "text": "There is a stone at each vertex of a given regular $13$-gon, and the color of each stone is black or white. Prove that we may exchange the position of two stones such that the coloring of these stones are symmetric with respect to some symmetric axis of the $13$-gon.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h493642p2769665",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2012-08-13",
+      "retrieved": "2026-12-27"
+    },
+    "cgmo:2012:6": {
+      "text": "There are $n$ cities, $2$ airline companies in a country. Between any two cities, there is exactly one $2$-way flight connecting them which is operated by one of the two companies. A female mathematician plans a travel route, so that it starts and ends at the same city, passes through at least two other cities, and each city in the route is visited once. She finds out that wherever she starts and whatever route she chooses, she must take flights of both companies. Find the maximum value of $n$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h493655p2769878",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2012-08-13",
+      "retrieved": "2026-12-27"
+    },
+    "cgmo:2012:8": {
+      "text": "Find the number of integers $k$ in the set $\\{0, 1, 2, \\dots, 2012\\}$ such that $\\binom{2012}{k}$ is a multiple of $2012$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h493657p2769889",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2012-08-13",
+      "retrieved": "2026-12-27"
+    },
+    "cgmo:2011:3": {
+      "text": "The positive reals $a,b,c,d$ satisfy $abcd=1$. Prove that $\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} + \\frac{9}{{a + b + c + d}} \\geqslant \\frac{{25}}{4}$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h422665p2389389",
+      "post": 1,
+      "author": "red3",
+      "postDate": "2011-08-05",
+      "retrieved": "2026-12-27"
     }
   }
 }

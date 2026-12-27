@@ -3,7 +3,7 @@ import {renderStatement, typesetMath, loadStatementSources, statementElement} fr
 import {readBlindFlag, sourceHiddenFor, toggleShown, displayName, scrambleKey, unscrambleKey} from './blind-core.mjs?v=20261221-balkansl';
 import {withStatementOnlyProblems, collectionOptions, catalogueTotals, withProblemType} from './statement-catalogue.mjs?v=20261210-contests2';
 import {createGridPicker} from './grid-picker.mjs?v=20261210-contests2';
-import {treeRows, ancestors, moveTargets, canAddInside, withInside, practiceItems} from './collection-tree.mjs?v=20261210-practice';
+import {treeRows, ancestors, moveTargets, canAddInside, withInside, branchState, practiceItems} from './collection-tree.mjs?v=20261226-branch';
 import {parseNote, renderNote, noteExcerpt} from './notes-view.mjs?v=20261117-latex';
 
 const START_HREF = location.href; // before render() rewrites the URL: a sign-in link's code is in it
@@ -479,17 +479,18 @@ function openProblem(p) {
 // ---- "+ Collection" menu on a problem
 let notebook = null;
 let menuProblem = null, menuDraft = '', menuActions = false;
+let branchAsk = '';   // the collection whose "all inside" question is open in a problem's menu
 // actions: also offer "mark done" and "open problem" (used by the progress grid).
 function openCollectMenu(p, anchor, actions = false) {
   if (menuProblem === p.key) { closeCollectMenu(); return; }
-  menuProblem = p.key; menuDraft = ''; menuActions = actions;
+  menuProblem = p.key; menuDraft = ''; menuActions = actions; branchAsk = '';
   const r = anchor.getBoundingClientRect(), m = $('collect-menu');
   m.style.top = `${r.bottom + scrollY + 4}px`;
   m.style.left = `${Math.max(8, Math.min(r.left + scrollX, scrollX + document.documentElement.clientWidth - 288))}px`;
   renderCollectMenu();
   (m.querySelector('.menu-actions button') || m.querySelector('input'))?.focus();
 }
-function closeCollectMenu() { menuProblem = null; menuBulk = false; $('collect-menu').hidden = true; }
+function closeCollectMenu() { menuProblem = null; menuBulk = false; branchAsk = ''; $('collect-menu').hidden = true; }
 
 // ---- Select mode (Problem lookup and Progress grid): pick problems, then mark them done or add them to a collection
 let menuBulk = false, bulkPick = new Set();
@@ -581,6 +582,29 @@ function renderBulkMenu(m) {
   items.push(form);
   m.replaceChildren(...items);
 }
+// The link beside a collection with others inside it. It never saves by itself: it opens the question below the row.
+// When some of the ones inside have the problem it says how many, even if this collection doesn't have it.
+function branchLink(c, {missing, inside, insideHaving}) {
+  const text = !missing.length ? 'none inside' : insideHaving ? `in ${insideHaving} of ${inside} inside` : 'all inside';
+  const link = button('link-button collect-all', text, e => { e.stopPropagation(); setBranchAsk(branchAsk === c.id ? '' : c.id, c.id); },
+    `Add to or remove from ${c.name} and every collection inside it (asks first)`);
+  link.dataset.pick = `inall:${c.id}`; link.setAttribute('aria-expanded', String(branchAsk === c.id));
+  return link;
+}
+function setBranchAsk(id, focusId) {
+  branchAsk = id; renderCollectMenu();
+  (id && document.querySelector('.collect-ask button') || document.querySelector(`[data-pick="inall:${CSS.escape(focusId)}"]`))?.focus();
+}
+function branchQuestion(c, {having, missing}, key) {
+  const box = node('div', 'collect-ask'), count = ids => `${ids.length} collection${ids.length === 1 ? '' : 's'}`;
+  box.setAttribute('role', 'group'); box.setAttribute('aria-label', `${c.name} and everything inside it`);
+  const save = (ids, on) => async e => { e.stopPropagation(); await progress.setInCollections(ids, key, on); if (menuProblem === key && branchAsk === c.id) setBranchAsk('', c.id); };
+  box.append(node('p', null, `${c.name} and everything inside it:`));
+  if (missing.length) box.append(button(null, `Add to ${count(missing)}`, save(missing, true)));
+  if (having.length) box.append(button(null, `Remove from ${count(having)}`, save(having, false)), node('p', 'collect-warn', 'Removing also clears its “done here” marks and notes there.'));
+  box.append(button('link-button', 'Cancel', e => { e.stopPropagation(); setBranchAsk('', c.id); }));
+  return box;
+}
 function renderCollectMenu() {
   const m = $('collect-menu');
   if (menuBulk) { if (!progress || view === 'collections' || !selecting || !selected.size) { closeCollectMenu(); return; } m.hidden = false; renderBulkMenu(m); return; }
@@ -605,13 +629,9 @@ function renderCollectMenu() {
     cb.type = 'checkbox'; cb.checked = c.keys.includes(p.key); cb.dataset.pick = `in:${c.id}`;
     cb.addEventListener('change', () => { const pick = cb.dataset.pick; progress.setInCollection(c.id, p.key, cb.checked).then(() => document.querySelector(`[data-pick="${CSS.escape(pick)}"]`)?.focus()); });
     label.append(cb, node('span', null, c.name));
-    const ids = withInside(list, c.id), allIn = ids.every(x => progress.inCollection(x, p.key));
-    const all = button('link-button collect-all', allIn ? 'none inside' : 'all inside', e => {
-      e.stopPropagation(); progress.setInCollections(ids, p.key, !allIn).then(() => document.querySelector(`[data-pick="inall:${CSS.escape(c.id)}"]`)?.focus());
-    },
-      allIn ? `Remove from ${c.name} and every collection inside it` : `Add to ${c.name} and every collection inside it`);
-    all.dataset.pick = `inall:${c.id}`;
-    items.push(pickerRow(row, label, all));
+    const state = branchState(list, c.id, p.key);
+    items.push(pickerRow(row, label, branchLink(c, state)));
+    if (branchAsk === c.id && state.inside) items.push(branchQuestion(c, state, p.key));
   }
   const form = node('form', 'collect-new'), input = node('input');
   input.placeholder = 'New collection name'; input.maxLength = 80; input.value = menuDraft;
@@ -1428,7 +1448,7 @@ function setupProblemView() {
 
 async function setupProgress() {
   try {
-    const {createProgress} = await import('./progress.mjs?v=20261224-balticway');
+    const {createProgress} = await import('./progress.mjs?v=20261226-branch');
     progress = createProgress({startHref: START_HREF, validKeys: new Set(data.problems.map(p => p.key)), onChange: () => { renderProgress(); render(); notebook?.refresh(); }});
     $('signin-form').addEventListener('submit', async e => {
       e.preventDefault(); const b = e.submitter || e.target.querySelector('button'); b.disabled = true;

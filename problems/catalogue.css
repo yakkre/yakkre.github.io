@@ -202,6 +202,10 @@ a.grid-cell{text-decoration:none}
 .collect-row{display:flex;align-items:center;gap:2px;margin:0 0 2px}
 .collect-row .collect-item{flex:1;min-width:0;margin:0}
 .collect-all{flex:none;font-size:11px;margin-left:6px;white-space:nowrap}
+.collect-ask{margin:2px 0 8px 20px;padding:8px;border:1px solid var(--line);border-radius:4px;background:var(--soft);font-size:13px}
+.collect-ask p{margin:0 0 6px}
+.collect-ask .collect-warn{font-size:12px;color:var(--muted)}
+.collect-ask button:not(.link-button){border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:4px 10px;margin:0 6px 6px 0;font-size:13px}
 .collect-go{display:block;width:100%;margin:6px 0 4px;padding:5px 8px;border-radius:4px}
 .collect-go.primary{border:1px solid var(--accent);background:var(--accent);color:#fff}
 .collect-go:disabled{background:var(--soft);color:var(--muted);border-color:var(--line)}

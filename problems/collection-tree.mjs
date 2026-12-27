@@ -91,6 +91,14 @@ export function withInside(list, id) {
   return out;
 }
 
+// Which collections of a branch (`id` and everything inside it) have a problem and which don't, plus how many are
+// inside `id` and how many of those have it: the top one can lack a problem that the ones inside still have.
+export function branchState(list, id, key) {
+  const m = byId(list), ids = withInside(list, id);
+  const having = ids.filter(x => m.get(x)?.keys?.includes(key)), missing = ids.filter(x => !having.includes(x));
+  return {having, missing, inside: ids.length - 1, insideHaving: having.filter(x => x !== id).length};
+}
+
 // Practising a collection: its own problems, then those of each collection inside it (tree order), each problem
 // once, with the collection it came from (where "done here" is marked). isProblem filters out sections and keys
 // that aren't on the site.

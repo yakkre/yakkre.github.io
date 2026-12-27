@@ -27929,6 +27929,64 @@
       "author": "jred",
       "postDate": "2014-01-16",
       "retrieved": "2026-12-27"
+    },
+    "jbmo:2020:4": {
+      "text": "Find all prime numbers $p$ and $q$ such that\n\n\\[1+\\frac{p^q-q^p}{p+q}\\]\n\nis a prime number.",
+      "kind": "official",
+      "sourceUrl": "https://www.hms.gr/24jbmo2020/probl.pdf",
+      "sourceYear": 2020,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "Junior Balkan MO 2020/4",
+      "sourceLabel": "Hellenic Mathematical Society, 24th Junior Balkan Mathematical Olympiad, English paper",
+      "sourcePage": 1,
+      "sourceSha256": "6d8de4f93eadf0ca8783f2f88a0bd10c8495b36e64159efd6aa029337c0a75bd",
+      "verified": "2026-12-27"
+    },
+    "jbmo:2022:3": {
+      "text": "Find all quadruples of positive integers $(p, q, a, b)$, where $p$ and $q$ are prime numbers and $a > 1$, such that\n\n\\[p^a = 1 + 5q^b.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2874609p25539695",
+      "post": 1,
+      "author": "sarjinius",
+      "postDate": "2022-06-30",
+      "retrieved": "2026-12-27"
+    },
+    "jbmo:2018:SL C3": {
+      "text": "The cells of a $8 \\times 8$ table are initially white. Alice and Bob play a game. First Alice paints $n$ of the fields in red. Then Bob chooses $4$ rows and $4$ columns from the table and paints all fields in them in black. Alice wins if there is at least one red field left. Find the least value of $n$ such that Alice can win the game no matter how Bob plays.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1879823p12786342",
+      "post": 1,
+      "author": "parmenides51",
+      "postDate": "2019-07-21",
+      "retrieved": "2026-12-27"
+    },
+    "jbmo:2016:SL A4": {
+      "text": "If the non-negative reals $x,y,z$ satisfy $x^2+y^2+z^2=x+y+z$. Prove that\n\n\\[\\displaystyle\\frac{x+1}{\\sqrt{x^5+x+1}}+\\frac{y+1}{\\sqrt{y^5+y+1}}+\\frac{z+1}{\\sqrt{z^5+z+1}}\\geq 3.\\]\n\nWhen does the equality occur?\n\nProposed by Dorlir Ahmeti, Albania",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1467770p8505001",
+      "post": 1,
+      "author": "knm2608",
+      "postDate": "2017-06-25",
+      "retrieved": "2026-12-27"
+    },
+    "jbmo:2011:SL A7": {
+      "text": "Let $a,b,c$ be positive reals such that $abc=1$. Prove the inequality $\\sum\\frac{2a^2+\\frac{1}{a}}{b+\\frac{1}{a}+1}\\geq 3$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1242716p6355424",
+      "post": 1,
+      "author": "tenplusten",
+      "postDate": "2016-05-15",
+      "retrieved": "2026-12-27"
+    },
+    "jbmo:2004:4": {
+      "text": "Consider a convex polygon having $n$ vertices, $n\\geq 4$. We arbitrarily decompose the polygon into triangles having all the vertices among the vertices of the polygon, such that no two of the triangles have interior points in common. We paint in black the triangles that have two sides that are also sides of the polygon, in red if only one side of the triangle is also a side of the polygon and in white those triangles that have no sides that are sides of the polygon.\n\nProve that there are two more black triangles that white ones.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h14341p101573",
+      "post": 1,
+      "author": "pbornsztein",
+      "postDate": "2004-07-20",
+      "retrieved": "2026-12-27"
     }
   }
 }

@@ -28228,6 +28228,132 @@
       "sourceSha256": "ef52235fd71ed1b21bdafd9e85e2632bff65611cc92f6f6c2476c6ce96f5debd",
       "verified": "2026-12-28",
       "contestName": "International Zhautykov Olympiad"
+    },
+    "other:2018:PAMO 1": {
+      "text": "Find all functions $f : \\mathbb Z \\to \\mathbb Z$ such that\n\n\\[(f(x + y))^2 = f(x^2) + f(y^2)\\]\n\nfor all $x, y \\in \\mathbb Z$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1666457p10590267",
+      "post": 1,
+      "author": "Tunisian",
+      "postDate": "2018-06-30",
+      "retrieved": "2026-12-28",
+      "contestName": "Pan African Mathematics Olympiad"
+    },
+    "other:2011:Mexico 2": {
+      "text": "Let $ABC$ be an acute triangle and $\\Gamma$ its circumcircle. Let $l$ be the line tangent to $\\Gamma$ at $A$. Let $D$ and $E$ be the intersections of the circumference with center $B$ and radius $AB$ with lines $l$ and $AC$, respectively. Prove the orthocenter of $ABC$ lies on line $DE$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h594716p3528023",
+      "post": 1,
+      "author": "juckter",
+      "postDate": "2014-06-22",
+      "retrieved": "2026-12-28",
+      "contestName": "Mexican Mathematical Olympiad"
+    },
+    "other:2012:KJMO 1": {
+      "text": "Prove the following inequality where positive reals $a$, $b$, $c$ satisfies $ab+bc+ca=1$.\n\n\\[\\frac{a+b}{\\sqrt{ab(1-ab)}} + \\frac{b+c}{\\sqrt{bc(1-bc)}} + \\frac{c+a}{\\sqrt{ca(1-ca)}} \\le \\frac{\\sqrt{2}}{abc}\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1516493p9035261",
+      "post": 1,
+      "author": "seoneo",
+      "postDate": "2017-09-21",
+      "retrieved": "2026-12-28",
+      "contestName": "Korea Junior Mathematics Olympiad"
+    },
+    "other:2013:BMO 4": {
+      "text": "In a mathematical competition, some competitors are friends; friendship is mutual, that is, when $A$ is a friend of $B$, then $B$ is also a friend of $A$.\n\nWe say that $n \\geq 3$ different competitors $A_1, A_2, \\ldots, A_n$ form a weakly-friendly cycle if $A_i$ is not a friend of $A_{i+1}$ for $1 \\leq i \\leq n$ (where $A_{n+1} = A_1$), and there are no other pairs of non-friends among the components of the cycle.\n\nThe following property is satisfied:\n\n\"for every competitor $C$ and every weakly-friendly cycle $\\mathcal{S}$ of competitors not including $C$, the set of competitors $D$ in $\\mathcal{S}$ which are not friends of $C$ has at most one element\"\n\nProve that all competitors of this mathematical competition can be arranged into three rooms, such that every two competitors in the same room are friends.\n\n(Serbia)",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h541455p3120007",
+      "post": 1,
+      "author": "mavropnevma",
+      "postDate": "2013-06-30",
+      "retrieved": "2026-12-28",
+      "contestName": "Balkan Mathematical Olympiad"
+    },
+    "other:2019:India TST 2": {
+      "text": "Show that there do not exist natural numbers $a_1, a_2, \\dots, a_{2018}$ such that the numbers\n\n\\[(a_1)^{2018}+a_2, (a_2)^{2018}+a_3, \\dots, (a_{2018})^{2018}+a_1\\]\n\nare all powers of $5$\n\nProposed by Tejaswi Navilarekallu",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1876788p12752910",
+      "post": 1,
+      "author": "Kayak",
+      "postDate": "2019-07-17",
+      "retrieved": "2026-12-28",
+      "contestName": "India IMO Team Selection Test"
+    },
+    "other:2019:India TST 8": {
+      "text": "Let $ABC$ be an acute-angled scalene triangle with circumcircle $\\Gamma$ and circumcenter $O$. Suppose $AB < AC$. Let $H$ be the orthocenter and $I$ be the incenter of triangle $ABC$. Let $F$ be the midpoint of the arc $BC$ of the circumcircle of triangle $BHC$, containing $H$.\n\nLet $X$ be a point on the arc $AB$ of $\\Gamma$ not containing $C$, such that $\\angle AXH = \\angle AFH$. Let $K$ be the circumcenter of triangle $XIA$. Prove that the lines $AO$ and $KI$ meet on $\\Gamma$.\n\nProposed by Anant Mudgal",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1876792p12752930",
+      "post": 1,
+      "author": "Kayak",
+      "postDate": "2019-07-17",
+      "retrieved": "2026-12-28",
+      "contestName": "India IMO Team Selection Test"
+    },
+    "other:2022:AMC12A 10": {
+      "text": "What is the number of ways the numbers from $1$ to $14$ can be split into $7$ pairs such that for each pair, the greater number is at least $2$ times the smaller number?\n\n\\[\\textbf{(A) }108\\qquad\\textbf{(B) }120\\qquad\\textbf{(C) }126\\qquad\\textbf{(D) }132\\qquad\\textbf{(E) }144\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h2958360p26495198",
+      "post": 1,
+      "author": "mannshah1211",
+      "postDate": "2022-11-11",
+      "retrieved": "2026-12-28",
+      "contestName": "AMC 12",
+      "type": "computational"
+    },
+    "other:2022:AMC12A 24": {
+      "text": "How many strings of length $5$ formed from the digits $0$,$1$,$2$,$3$,$4$ are there such that for each $j\\in\\{1,2,3,4\\}$, at least $j$ of the digits are less than $j$? (For example, $02214$ satisfies the condition because it contains at least $1$ digit less than $1$, at least $2$ digits less than $2$, at least $3$ digits less than $3$, and at least $4$ digits less than $4$. The string $23404$ does not satisfy the condition because it does not contain at least $2$ digits less than $2$.)\n\n\\[\\textbf{(A) }500\\qquad\\textbf{(B) }625\\qquad\\textbf{(C) }1089\\qquad\\textbf{(D) }1199\\qquad\\textbf{(E) }1296\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h2958431p26495778",
+      "post": 1,
+      "author": "DottedCaculator",
+      "postDate": "2022-11-11",
+      "retrieved": "2026-12-28",
+      "contestName": "AMC 12",
+      "type": "computational"
+    },
+    "other:2022:AMC12B 21": {
+      "text": "Let $S$ be the set of circles in the coordinate plane that are tangent to each of the three circles with equations $x^{2}+y^{2}=4$, $x^{2}+y^{2}=64$, and $(x-5)^{2}+y^{2}=3$. What is the sum of the areas of all circles in $S$?\n\n\\[\\textbf{(A)}~48\\pi\\qquad\\textbf{(B)}~68\\pi\\qquad\\textbf{(C)}~96\\pi\\qquad\\textbf{(D)}~102\\pi\\qquad\\textbf{(E)}~136\\pi\\qquad\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h2962604p26535398",
+      "post": 1,
+      "author": "inventivedant",
+      "postDate": "2022-11-17",
+      "retrieved": "2026-12-28",
+      "contestName": "AMC 12",
+      "type": "computational"
+    },
+    "other:2022:AMC12B 23": {
+      "text": "Let $x_{0}$, $x_{1}$, $x_{2}$, $\\cdots$ be a sequence of numbers, where each $x_{k}$ is either $0$ or $1$. For each positive integer $n$, define\n\n\\[S_{n} = \\displaystyle\\sum^{n-1}_{k=0}{x_{k}2^{k}}\\]\n\nSuppose $7S_{n} \\equiv 1\\pmod {2^{n}}$ for all $n\\geq 1$. What is the value of the sum\n\n\\[x_{2019}+2x_{2020}+4x_{2021}+8x_{2022}?\\]\n\n\\[\\textbf{(A)}\\ 6 \\qquad \\textbf{(B)}\\ 7 \\qquad \\textbf{(C)}\\ 12 \\qquad \\textbf{(D)}\\ 14 \\qquad \\textbf{(E)}\\ 15\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h2962555p26534919",
+      "post": 1,
+      "author": "Spectator",
+      "postDate": "2022-11-17",
+      "retrieved": "2026-12-28",
+      "contestName": "AMC 12",
+      "type": "computational"
+    },
+    "other:2014:AMC10B 25": {
+      "text": "In a small pond there are eleven lily pads in a row labeled $0$ through $10$. A frog is sitting on pad $1$. When the frog is on pad $N$, $0<N<10$, it will jump to pad $N-1$ with probability $\\frac{N}{10}$ and to pad $N+1$ with probability $1-\\frac{N}{10}$. Each jump is independent of the previous jumps. If the frog reaches pad $0$ it will be eaten by a patiently waiting snake. If the frog reaches pad $10$ it will exit the pond, never to return. What is the probability that the frog will escape being eaten by the snake?\n\n\\[\\textbf {(A) } \\frac{32}{79} \\qquad \\textbf {(B) } \\frac{161}{384} \\qquad \\textbf {(C) } \\frac{63}{146} \\qquad \\textbf {(D) } \\frac{7}{16} \\qquad \\textbf {(E) } \\frac{1}{2}\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h577098p3402529",
+      "post": 1,
+      "author": "brandbest1",
+      "postDate": "2014-02-20",
+      "retrieved": "2026-12-28",
+      "contestName": "AMC 10",
+      "type": "computational"
+    },
+    "other:2010:AMC10A 24": {
+      "text": "The number obtained from the last two nonzero digits of $90!$ is equal to $n$. What is $n$?\n\n\\[\\textbf{(A)}\\ 12 \\qquad \\textbf{(B)}\\ 32 \\qquad \\textbf{(C)}\\ 48 \\qquad \\textbf{(D)}\\ 52 \\qquad \\textbf{(E)}\\ 68\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c5h330834p1770200",
+      "post": 1,
+      "author": "Smartguy",
+      "postDate": "2010-02-10",
+      "retrieved": "2026-12-28",
+      "contestName": "AMC 10",
+      "type": "computational"
     }
   }
 }

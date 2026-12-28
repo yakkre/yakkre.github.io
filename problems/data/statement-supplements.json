@@ -28059,6 +28059,175 @@
       "sourceLabel": "KöMaL English mathematics problems, September 2023, B. 5333",
       "sourceSha256": "376f7fd3a4235e53dcb31a389af392e75e01e69d0882fa7268bddafa5d2391a0",
       "verified": "2026-12-28"
+    },
+    "chinatst:1988:T2 P3": {
+      "text": "A polygon $\\prod$ is given in the $OXY$ plane and its area exceeds $n.$ Prove that there exist $n+1$ points $P_{1}(x_1, y_1), P_{2}(x_2, y_2), \\ldots, P_{n+1}(x_{n+1}, y_{n+1})$ in $\\prod$ such that $\\forall i,j \\in \\{1, 2, \\ldots, n+1\\}$, $x_j - x_i$ and $y_j - y_i$ are all integers.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h42531p269057",
+      "post": 1,
+      "author": "orl",
+      "postDate": "2005-06-27",
+      "retrieved": "2026-12-28"
+    },
+    "other:2015:OMO Fall 12": {
+      "text": "Let $a$, $b$, $c$ be the distinct roots of the polynomial $P(x) = x^3 - 10x^2 + x - 2015$.\n\nThe cubic polynomial $Q(x)$ is monic and has distinct roots $bc-a^2$, $ca-b^2$, $ab-c^2$.\n\nWhat is the sum of the coefficients of $Q$?\n\nProposed by Evan Chen",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c487h1164281p5556379",
+      "post": 1,
+      "author": "pi37",
+      "postDate": "2015-11-17",
+      "retrieved": "2026-12-28",
+      "contestName": "Online Math Open",
+      "type": "computational"
+    },
+    "other:2013:OMO Fall 20": {
+      "text": "A positive integer $n$ is called mythical if every divisor of $n$ is two less than a prime. Find the unique mythical number with the largest number of divisors.\n\nProposed by Evan Chen",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c487h560337p3261418",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2013-10-29",
+      "retrieved": "2026-12-28",
+      "contestName": "Online Math Open",
+      "type": "computational"
+    },
+    "other:2013:OMO Fall 22": {
+      "text": "Find the sum of all integers $m$ with $1 \\le m \\le 300$ such that for any integer $n$ with $n \\ge 2$, if $2013m$ divides $n^n-1$ then $2013m$ also divides $n-1$.\n\nProposed by Evan Chen",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c487h560339p3261423",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2013-10-29",
+      "retrieved": "2026-12-28",
+      "contestName": "Online Math Open",
+      "type": "computational"
+    },
+    "other:2013:OMO Fall 29": {
+      "text": "Kevin has $255$ cookies, each labeled with a unique nonempty subset of $\\{1,2,3,4,5,6,7,8\\}$. Each day, he chooses one cookie uniformly at random out of the cookies not yet eaten. Then, he eats that cookie, and all remaining cookies that are labeled with a subset of that cookie (for example, if he chooses the cookie labeled with $\\{1,2\\}$, he eats that cookie as well as the cookies with $\\{1\\}$ and $\\{2\\}$). The expected value of the number of days that Kevin eats a cookie before all cookies are gone can be expressed in the form $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$.\n\nProposed by Ray Li",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c487h560346p3261440",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2013-10-29",
+      "retrieved": "2026-12-28",
+      "contestName": "Online Math Open",
+      "type": "computational"
+    },
+    "other:2020:USA EGMO TST 4": {
+      "text": "Let $ABC$ be a triangle. Distinct points $D$, $E$, $F$ lie on sides $BC$, $AC$, and $AB$, respectively, such that quadrilaterals $ABDE$ and $ACDF$ are cyclic. Line $AD$ meets the circumcircle of $\\triangle ABC$ again at $P$. Let $Q$ denote the reflection of $P$ across $BC$. Show that $Q$ lies on the circumcircle of $\\triangle AEF$.\n\nProposed by Ankan Bhattacharya",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1994650p13913753",
+      "post": 1,
+      "author": "alifenix-",
+      "postDate": "2020-01-27",
+      "retrieved": "2026-12-28",
+      "contestName": "USA EGMO TST"
+    },
+    "other:2020:USA EGMO TST 5": {
+      "text": "Let $G = (V, E)$ be a finite simple graph on $n$ vertices. An edge $e$ of $G$ is called a bottleneck if one can partition $V$ into two disjoint sets $A$ and $B$ such that\n\nat most $100$ edges of $G$ have one endpoint in $A$ and one endpoint in $B$; and\nthe edge $e$ is one such edge (meaning the edge $e$ also has one endpoint in $A$ and one endpoint in $B$).\n\nProve that at most $100n$ edges of $G$ are bottlenecks.\n\nProposed by Yang Liu",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1994652p13913757",
+      "post": 1,
+      "author": "alifenix-",
+      "postDate": "2020-01-27",
+      "retrieved": "2026-12-28",
+      "contestName": "USA EGMO TST"
+    },
+    "other:2019:USMCA Premier 1": {
+      "text": "Kelvin the Frog and Alex the Kat are playing a game on an initially empty blackboard. Kelvin begins by writing a digit. Then, the players alternate inserting a digit anywhere into the number currently on the blackboard, including possibly a leading zero (e.g. $12$ can become $123$, $142$, $512$, $012$, etc.). Alex wins if the blackboard shows a perfect square at any time, and Kelvin's goal is prevent Alex from winning. Does Alex have a winning strategy?",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c833908h1834602p12296943",
+      "post": 1,
+      "author": "BOGTRO",
+      "postDate": "2019-05-06",
+      "retrieved": "2026-12-28",
+      "contestName": "US Math Competition Association"
+    },
+    "other:2019:USMCA Premier 4": {
+      "text": "Find all functions $f: \\mathbb R \\rightarrow \\mathbb R$ such that for all $x, y \\in \\mathbb R$,\n\n\\[f(f(x) + y)^2 = (x-y)(f(x) - f(y)) + 4f(x) f(y).\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c833908h1834605p12296960",
+      "post": 1,
+      "author": "BOGTRO",
+      "postDate": "2019-05-06",
+      "retrieved": "2026-12-28",
+      "contestName": "US Math Competition Association"
+    },
+    "other:2019:USMCA Premier 5": {
+      "text": "The number $2019$ is written on a blackboard. Every minute, if the number $a$ is written on the board, Evan erases it and replaces it with a number chosen from the set\n\n\\[\\left\\{ 0, 1, 2, \\ldots, \\left\\lceil 2.01 a \\right\\rceil \\right\\}\\]uniformly at random. Is there an integer $N$ such that the board reads $0$ after $N$ steps with at least $99\\%$ probability?",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c833908h1834606p12296962",
+      "post": 1,
+      "author": "BOGTRO",
+      "postDate": "2019-05-06",
+      "retrieved": "2026-12-28",
+      "contestName": "US Math Competition Association"
+    },
+    "other:2019:USMCA Premier 6": {
+      "text": "A mirrored polynomial is a polynomial $f$ of degree $100$ with real coefficients such that the $x^{50}$ coefficient of $f$ is $1$, and $f(x) = x^{100} f(1/x)$ holds for all real nonzero $x$. Find the smallest real constant $C$ such that any mirrored polynomial $f$ satisfying $f(1) \\ge C$ has a complex root $z$ obeying $|z| = 1$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c833908h1834607p12296964",
+      "post": 1,
+      "author": "BOGTRO",
+      "postDate": "2019-05-06",
+      "retrieved": "2026-12-28",
+      "contestName": "US Math Competition Association"
+    },
+    "other:2022:IZhO 6": {
+      "text": "Do there exist two bounded sequences $a_1,a_2,\\ldots$ and $b_1,b_2,\\ldots$ such that for each positive integers $n$ and $m>n$ at least one of the two inequalities $|a_m-a_n|>\\frac{1}{\\sqrt{n}}$, $|b_m-b_n|>\\frac{1}{\\sqrt{n}}$ holds?",
+      "kind": "official",
+      "sourceUrl": "https://izho.kz/wp-content/uploads/2022/02/Math.day_2.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "IZhO 6",
+      "sourceFormat": "pdf",
+      "sourceSection": "IZhO 2022/Day 2/6",
+      "sourceLabel": "Official IZhO 2022 mathematics, Day 2, English problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "1b872b358a8c66acf7b21ba7c66fdcdc10a97f1bdf8138d38c98734597fb35a1",
+      "verified": "2026-12-28",
+      "contestName": "International Zhautykov Olympiad"
+    },
+    "other:2021:IZhO 6": {
+      "text": "Let $P(x)$ be a nonconstant polynomial of degree $n$ with rational coefficients which can not be presented as a product of two nonconstant polynomials with rational coefficients. Prove that the number of polynomials $Q(x)$ of degree less than $n$ with rational coefficients such that $P(x)$ divides $P(Q(x))$\n\na) is finite;\n\nb) does not exceed $n$.",
+      "kind": "official",
+      "sourceUrl": "https://izho.kz/wp-content/uploads/2021/11/day_2_eng.pdf",
+      "sourceYear": 2021,
+      "sourceProblem": "IZhO 6",
+      "sourceFormat": "pdf",
+      "sourceSection": "IZhO 2021/Day 2/6",
+      "sourceLabel": "Official IZhO 2021 mathematics, Day 2, English problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "f8d5562cff889a517361d99c5040b7a35a353f22a58af177b85b56ed839d008c",
+      "verified": "2026-12-28",
+      "contestName": "International Zhautykov Olympiad"
+    },
+    "other:2020:IZhO 1": {
+      "text": "A positive integer $n$ does not divide $2^a3^b+1$ for any positive integers $a$ and $b$. Prove that $n$ does not divide $2^c+3^d$ for any positive integers $c$ and $d$.",
+      "kind": "official",
+      "sourceUrl": "https://izho.kz/wp-content/uploads/2020/01/day_1.pdf",
+      "sourceYear": 2020,
+      "sourceProblem": "IZhO 1",
+      "sourceFormat": "pdf",
+      "sourceSection": "IZhO 2020/Day 1/1",
+      "sourceLabel": "Official IZhO 2020 mathematics, Day 1, English problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "64d9877b86eb4d1efa996c84c9908032b4491e8fb3fbd8c5ec0ae90f142b6880",
+      "verified": "2026-12-28",
+      "contestName": "International Zhautykov Olympiad"
+    },
+    "other:2017:IZhO 2": {
+      "text": "Find all functions $f:\\mathbb{R}\\to\\mathbb{R}$ such that $(x+y^2)f(yf(x))=xyf(y^2+f(x))$ for all real $x,y$.",
+      "kind": "official",
+      "sourceUrl": "https://izho.kz/wp-content/uploads/2018/01/day1.sol_.engl_-1.pdf",
+      "sourceYear": 2017,
+      "sourceProblem": "IZhO 2",
+      "sourceFormat": "pdf",
+      "sourceSection": "IZhO 2017/Day 1/2",
+      "sourceLabel": "Official IZhO 2017 mathematics, Day 1, English statement from solution booklet",
+      "sourcePage": 1,
+      "sourceSha256": "ef52235fd71ed1b21bdafd9e85e2632bff65611cc92f6f6c2476c6ce96f5debd",
+      "verified": "2026-12-28",
+      "contestName": "International Zhautykov Olympiad"
     }
   }
 }

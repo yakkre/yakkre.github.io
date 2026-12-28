@@ -27987,6 +27987,78 @@
       "author": "pbornsztein",
       "postDate": "2004-07-20",
       "retrieved": "2026-12-27"
+    },
+    "other:2022:IMC 6": {
+      "text": "Let $p>2$ be a prime number. Prove that there is a permutation $(x_1,x_2,\\ldots,x_{p-1})$ of the numbers $(1,2,\\ldots,p-1)$ such that\n\n\\[x_1x_2+x_2x_3+\\ldots+x_{p-2}x_{p-1}\\equiv 2\\pmod p.\\]\n\nProposed by Giorgi Arabidze, Tbilisi Free University, Georgia.",
+      "kind": "official",
+      "sourceUrl": "https://www.imc-math.org.uk/archive/problems/2022/IMC_2022_Day_2_Solutions.pdf",
+      "sourceYear": 2022,
+      "sourceProblem": "IMC 6",
+      "sourceFormat": "pdf",
+      "sourceSection": "International Mathematics Competition for University Students 2022/Day 2/6",
+      "sourceLabel": "Official IMC 2022 Day 2 solutions booklet; complete statement and proposer credit only",
+      "sourcePage": 2,
+      "sourceSha256": "f690f372b84d0fbe0f11c9157dac77c01fc2a9e8072303b80397c24f83ce2024",
+      "verified": "2026-12-28",
+      "contestName": "International Mathematics Competition for University Students"
+    },
+    "other:2023:MITIB F1": {
+      "text": "\\[\\int_0^{\\frac{\\pi}{2}}\\frac{\\sqrt[3]{\\tan x}}{(\\sin x+\\cos x)^2}\\,dx\\]",
+      "kind": "official",
+      "sourceUrl": "https://math.mit.edu/~yyao1/pdf/2023_finals.pdf",
+      "sourceYear": 2023,
+      "sourceProblem": "MITIB F1",
+      "sourceFormat": "pdf",
+      "sourceSection": "MIT Integration Bee 2023/Finals Problem 1",
+      "sourceLabel": "MIT Integration Bee 2023, Finals Problem 1, question only",
+      "sourcePage": 2,
+      "sourceSha256": "5ed04baf6e27b75b8e821d9e5d2b4f931b82f23fced512ea177a5f543ca7fda5",
+      "verified": "2026-12-28",
+      "contestName": "MIT Integration Bee",
+      "type": "computational"
+    },
+    "other:2023:MITIB F5": {
+      "text": "\\[\\int_0^1\\left(\\sum_{n=1}^{\\infty}\\frac{\\lfloor 2^n x\\rfloor}{3^n}\\right)^2\\,dx\\]",
+      "kind": "official",
+      "sourceUrl": "https://math.mit.edu/~yyao1/pdf/2023_finals.pdf",
+      "sourceYear": 2023,
+      "sourceProblem": "MITIB F5",
+      "sourceFormat": "pdf",
+      "sourceSection": "MIT Integration Bee 2023/Finals Problem 5",
+      "sourceLabel": "MIT Integration Bee 2023, Finals Problem 5, question only",
+      "sourcePage": 10,
+      "sourceSha256": "5ed04baf6e27b75b8e821d9e5d2b4f931b82f23fced512ea177a5f543ca7fda5",
+      "verified": "2026-12-28",
+      "contestName": "MIT Integration Bee",
+      "type": "computational"
+    },
+    "other:2011:MITIB Q22": {
+      "text": "\\[\\int\\sin(101x)\\sin(x)^{99}\\,dx\\]",
+      "kind": "official",
+      "sourceUrl": "https://math.mit.edu/~yyao1/pdf/qualifying_round_2011_test.pdf",
+      "sourceYear": 2011,
+      "sourceProblem": "MITIB Q22",
+      "sourceFormat": "pdf",
+      "sourceSection": "MIT Integration Bee 2011/Qualifying Test Problem 22",
+      "sourceLabel": "MIT Integration Bee 2011, Qualifying Test Problem 22, question only",
+      "sourcePage": 9,
+      "sourceSha256": "b3bcc1f5f5efecb702459e2ab64da47cf48e8aa07b08717bdaaed0f847a69684",
+      "verified": "2026-12-28",
+      "contestName": "MIT Integration Bee",
+      "type": "computational"
+    },
+    "other:2023:KoMaL B5333": {
+      "text": "The foot of the altitude drawn from vertex $A$ of an acute-angled triangle $ABC$ is $T_A$. The ray drawn from vertex $A$ through the centre $O$ of the circumcircle intersects side $BC$ at point $R_A$. Denote the midpoint of line segment $AR_A$ by $F_A$. Starting from vertices $B$ and $C$, obtain the points $T_B$, $R_B$, $F_B$, $T_C$, $R_C$, $F_C$ in the same way. Show that the lines $T_AF_A$, $T_BF_B$ and $T_CF_C$ are concurrent.\n\nProposed by L. B. Simon, Budapest",
+      "kind": "official",
+      "contestName": "KöMaL",
+      "sourceUrl": "https://www.komal.hu/feladat?a=honap&h=202309&l=en&t=mat#B5333",
+      "sourceYear": 2023,
+      "sourceProblem": "KoMaL B5333",
+      "sourceFormat": "html",
+      "sourceSection": "KöMaL September 2023/B. 5333",
+      "sourceLabel": "KöMaL English mathematics problems, September 2023, B. 5333",
+      "sourceSha256": "376f7fd3a4235e53dcb31a389af392e75e01e69d0882fa7268bddafa5d2391a0",
+      "verified": "2026-12-28"
     }
   }
 }

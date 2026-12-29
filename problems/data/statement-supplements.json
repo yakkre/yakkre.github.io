@@ -28504,6 +28504,201 @@
       "postDate": "2025-05-01",
       "retrieved": "2026-12-29",
       "contestName": "Taiwan IMO Team Selection Test"
+    },
+    "tot:1999:Spring S-A1": {
+      "text": "A convex polyhedron is floating in a sea. Can it happen that $90\\%$ of its volume is below the water level, while more than half of its surface area is above the water level?\n\n(A Shapovalov)",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c893771h2097554p15168372",
+      "post": 1,
+      "author": "parmenides51",
+      "postDate": "2020-05-10",
+      "retrieved": "2026-12-29"
+    },
+    "tot:1999:Fall J-A6": {
+      "text": "Inside a rectangular piece of paper $n$ rectangular holes with sides parallel to the sides of the paper have been cut out. Into what minimal number of rectangular pieces (without holes) is it always possible to cut this piece of paper?\n\n(A Shapovalov)",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h3361818p31248053",
+      "post": 1,
+      "author": "parmenides51",
+      "postDate": "2024-07-19",
+      "retrieved": "2026-12-29"
+    },
+    "tot:2001:Spring J-O5": {
+      "text": "On a square board divided into $15 \\times 15$ little squares there are $15$ rooks that do not attack each other. Then each rook makes one move like that of a knight. Prove that after this is done a pair of rooks will necessarily attack each other.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h424952p2404843",
+      "post": 1,
+      "author": "bluecarneal",
+      "postDate": "2011-08-17",
+      "retrieved": "2026-12-29"
+    },
+    "tot:2002:Spring S-A6": {
+      "text": "The $52$ cards of a standard deck are placed in a $13\\times 4$ array. If every two adjacent cards, vertically or horizontally, have the same suit or have the same value, prove that all $13$ cards of the same suit are in the same row.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h589409p3490237",
+      "post": 1,
+      "author": "joybangla",
+      "postDate": "2014-05-14",
+      "retrieved": "2026-12-29"
+    },
+    "tot:2005:Fall S-A3": {
+      "text": "Originally, every square of $8 \\times 8$ chessboard contains a rook. One by one, rooks which attack an odd number of others are removed. Find the maximal number of rooks that can be removed. (A rook attacks another rook if they are on the same row or column and there are no other rooks between them.)",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1072113p4666502",
+      "post": 1,
+      "author": "bluecarneal",
+      "postDate": "2015-03-30",
+      "retrieved": "2026-12-29"
+    },
+    "other:2021:Serbia 1": {
+      "text": "Let $a>1$ and $c$ be natural numbers and let $b\\neq 0$ be an integer. Prove that there exists a natural number $n$ such that the number $a^n+b$ has a divisor of the form $cx+1$, $x\\in\\mathbb{N}$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2560868p21940054",
+      "post": 1,
+      "author": "NZP_IMOCOMP4",
+      "postDate": "2021-05-14",
+      "retrieved": "2026-12-29",
+      "contestName": "Serbian Mathematical Olympiad"
+    },
+    "other:2023:Ukraine 8.7": {
+      "text": "The country has $n \\ge 3$ airports, some pairs of which are connected by bidirectional flights. Every day, the government closes the airport with the strictly highest number of flights going out of it. What is the maximum number of days this can continue?\n\nProposed by Fedir Yudin",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h3046638p27443288",
+      "post": 1,
+      "author": "MS_Kekas",
+      "postDate": "2023-04-05",
+      "retrieved": "2026-12-29",
+      "contestName": "Ukrainian Mathematical Olympiad"
+    },
+    "other:2023:Ukraine 9.4": {
+      "text": "Find the smallest real number $C$, such that for any positive integers $x \\neq y$ holds the following:\n\n\\[\\min(\\{\\sqrt{x^2 + 2y}\\}, \\{\\sqrt{y^2 + 2x}\\})<C\\]\n\nHere $\\{x\\}$ denotes the fractional part of $x$. For example, $\\{3.14\\} = 0.14$.\n\nProposed by Anton Trygub",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h3046183p27437949",
+      "post": 1,
+      "author": "MS_Kekas",
+      "postDate": "2023-04-04",
+      "retrieved": "2026-12-29",
+      "contestName": "Ukrainian Mathematical Olympiad"
+    },
+    "other:2025:India EGMO TST 1": {
+      "text": "Let $n$ be a positive integer. Initially the sequence $0,0,\\cdots,0$ ($n$ times) is written on the board. In each round, Ananya choses an integer $t$ and a subset of the numbers written on the board and adds $t$ to all of them. What is the minimum number of rounds in which Ananya can make the sequence on the board strictly increasing?\n\nProposed by Shantanu Nene",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h3461365p33441912",
+      "post": 1,
+      "author": "taptya17",
+      "postDate": "2024-12-13",
+      "retrieved": "2026-12-29",
+      "contestName": "India EGMO Team Selection Test"
+    },
+    "other:2023:India EGMO TST 4": {
+      "text": "Let $f, g$ be functions $\\mathbb{R} \\rightarrow \\mathbb{R}$ such that for all reals $x,y$,\n\n\\[f(g(x) + y) = g(x + y)\\]\n\nProve that either $f$ is the identity function or $g$ is periodic.\n\nProposed by Pranjal Srivastava",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2975770p26673866",
+      "post": 1,
+      "author": "L567",
+      "postDate": "2022-12-10",
+      "retrieved": "2026-12-29",
+      "contestName": "India EGMO Team Selection Test"
+    },
+    "other:2023:Ibero 4": {
+      "text": "Let $B$ and $C$ be two fixed points in the plane. For each point $A$ of the plane, outside of the line $BC$, let $G$ be the barycenter of the triangle $ABC$. Determine the locus of points $A$ such that $\\angle BAC + \\angle BGC = 180^{\\circ}$.\n\nNote: The locus is the set of all points of the plane that satisfies the property.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h3152525p28638843",
+      "post": 1,
+      "author": "kraDracsO",
+      "postDate": "2023-09-09",
+      "retrieved": "2026-12-29",
+      "contestName": "Iberoamerican Mathematical Olympiad"
+    },
+    "other:2021:Ibero 5": {
+      "text": "For a finite set $C$ of integer numbers, we define $S(C)$ as the sum of the elements of $C$. Find two non-empty sets $A$ and $B$ whose intersection is empty, whose union is the set $\\{1,2,\\ldots, 2021\\}$ and such that the product $S(A)S(B)$ is a perfect square.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2699051p23437791",
+      "post": 1,
+      "author": "jbaca",
+      "postDate": "2021-10-20",
+      "retrieved": "2026-12-29",
+      "contestName": "Iberoamerican Mathematical Olympiad"
+    },
+    "other:2020:Ibero 2": {
+      "text": "Let $T_n$ denotes the least natural such that\n\n\\[n\\mid 1+2+3+\\cdots +T_n=\\sum_{i=1}^{T_n} i\\]\n\nFind all naturals $m$ such that $m\\ge T_m$.\n\nProposed by Nicolás De la Hoz",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2346200p18966950",
+      "post": 1,
+      "author": "Al3jandro0000",
+      "postDate": "2020-11-17",
+      "retrieved": "2026-12-29",
+      "contestName": "Iberoamerican Mathematical Olympiad"
+    },
+    "other:2019:Ibero 5": {
+      "text": "Don Miguel places a token in one of the $(n+1)^2$ vertices determined by an $n \\times n$ board. A move consists of moving the token from the vertex on which it is placed to an adjacent vertex which is at most $\\sqrt2$ away, as long as it stays on the board. A path is a sequence of moves such that the token was in each one of the $(n+1)^2$ vertices exactly once. What is the maximum number of diagonal moves (those of length $\\sqrt2$) that a path can have in total?",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1916693p13136470",
+      "post": 1,
+      "author": "Pathological",
+      "postDate": "2019-09-16",
+      "retrieved": "2026-12-29",
+      "contestName": "Iberoamerican Mathematical Olympiad"
+    },
+    "other:2001:Ibero 3": {
+      "text": "Let $S$ be a set of $n$ elements and $S_1,\\ S_2,\\dots,\\ S_k$ are subsets of $S$ ($k\\geq2$), such that every one of them has at least $r$ elements.\n\nShow that there exists $i$ and $j$, with $1\\leq{i}<j\\leq{k}$, such that the number of common elements of $S_i$ and $S_j$ is greater or equal to: $r-\\frac{nk}{4(k-1)}$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h83740p482610",
+      "post": 1,
+      "author": "carlosbr",
+      "postDate": "2006-04-14",
+      "retrieved": "2026-12-29",
+      "contestName": "Iberoamerican Mathematical Olympiad"
+    },
+    "other:2011:Cono Sur 6": {
+      "text": "Let $Q$ be a $(2n+1) \\times (2n+1)$ board. Some of its cells are colored black in such a way that every $2 \\times 2$ board of $Q$ has at most $2$ black cells. Find the maximum amount of black cells that the board may have.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h603541p3583778",
+      "post": 1,
+      "author": "Leicich",
+      "postDate": "2014-08-22",
+      "retrieved": "2026-12-29",
+      "contestName": "Southern Cone Mathematical Olympiad"
+    },
+    "other:2020:Centro 3": {
+      "text": "Find all the functions $f: \\mathbb{Z}\\to \\mathbb{Z}$ satisfying the following property: if $a$, $b$ and $c$ are integers such that $a+b+c=0$, then\n\n\\[f(a)+f(b)+f(c)=a^2+b^2+c^2.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2322280p18552165",
+      "post": 1,
+      "author": "Jutaro",
+      "postDate": "2020-10-28",
+      "retrieved": "2026-12-29",
+      "contestName": "Central American and Caribbean Mathematical Olympiad"
+    },
+    "other:2022:PAGMO 1": {
+      "text": "Leticia has a $9\\times 9$ board. She says that two squares are friends is they share a side, if they are at opposite ends of the same row or if they are at opposite ends of the same column. Every square has $4$ friends on the board. Leticia will paint every square one of three colors: green, blue or red. In each square a number will be written based on the following rules:\n\n• If the square is green, write the number of red friends plus twice the number of blue friends.\n\n• If the square is red, write the number of blue friends plus twice the number of green friends.\n\n• If the square is blue, write the number of green friends plus twice the number of red friends.\n\nConsidering that Leticia can choose the coloring of the squares on the board, find the maximum possible value she can obtain when she sums the numbers in all the squares.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2949016p26404362",
+      "post": 1,
+      "author": "JuanDelPan",
+      "postDate": "2022-10-27",
+      "retrieved": "2026-12-29",
+      "contestName": "Pan-American Girls’ Mathematical Olympiad"
+    },
+    "other:2021:PAGMO 4": {
+      "text": "Lucía multiplies some positive one-digit numbers (not necessarily distinct) and obtains a number $n$ greater than 10. Then, she multiplies all the digits of $n$ and obtains an odd number. Find all possible values of the units digit of $n$.\n\nProposed by Pablo Serrano, Ecuador",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2687948p23322888",
+      "post": 1,
+      "author": "JuanDelPan",
+      "postDate": "2021-10-06",
+      "retrieved": "2026-12-29",
+      "contestName": "Pan-American Girls’ Mathematical Olympiad"
+    },
+    "other:2021:PAGMO 5": {
+      "text": "Celeste has an unlimited amount of each type of $n$ types of candy, numerated type 1, type 2, ... type n. Initially she takes $m>0$ candy pieces and places them in a row on a table. Then, she chooses one of the following operations (if available) and executes it:\n\n1. She eats a candy of type $k$, and in its position in the row she places one candy type $k-1$ followed by one candy type $k+1$ (we consider type $n+1$ to be type 1, and type 0 to be type $n$).\n\n2. She chooses two consecutive candies which are the same type, and eats them.\n\nFind all positive integers $n$ for which Celeste can leave the table empty for any value of $m$ and any configuration of candies on the table.\n\nProposed by Federico Bach and Santiago Rodriguez, Colombia",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2687954p23322931",
+      "post": 1,
+      "author": "JuanDelPan",
+      "postDate": "2021-10-06",
+      "retrieved": "2026-12-29",
+      "contestName": "Pan-American Girls’ Mathematical Olympiad"
     }
   }
 }

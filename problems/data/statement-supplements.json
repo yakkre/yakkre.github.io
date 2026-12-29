@@ -28354,6 +28354,156 @@
       "retrieved": "2026-12-28",
       "contestName": "AMC 10",
       "type": "computational"
+    },
+    "other:2020:Serbia JBMO TST 3": {
+      "text": "Given are real numbers $a_1, a_2,...,a_{101}$ from the interval $[-2,10]$ such that their sum is $0$. Prove that the sum of their squares is smaller than $2020$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2260721p17495598",
+      "post": 1,
+      "author": "VicKmath7",
+      "postDate": "2020-09-04",
+      "retrieved": "2026-12-29",
+      "contestName": "Serbia Junior Balkan MO Team Selection Test"
+    },
+    "other:2024:VMO 5": {
+      "text": "For each polynomial $P(x)$, define\n\n\\[P_1(x)=P(x), \\forall x \\in \\mathbb{R},\\]\n\n\\[P_2(x)=P(P_1(x)), \\forall x \\in \\mathbb{R},\\]\n\n\\[...\\]\n\n\\[P_{2024}(x)=P(P_{2023}(x)), \\forall x \\in \\mathbb{R}.\\]\n\nLet $a>2$ be a real number. Is there a polynomial $P$ with real coefficients such that for all $t \\in (-a, a)$, the equation $P_{2024}(x)=t$ has $2^{2024}$ distinct real roots?",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h3228590p29568974",
+      "post": 1,
+      "author": "wassupevery1",
+      "postDate": "2024-01-05",
+      "retrieved": "2026-12-29",
+      "contestName": "Vietnam Mathematical Olympiad"
+    },
+    "other:2020:VMO 7": {
+      "text": "Given a positive integer $n>1$. Denote $T$ a set that contains all ordered sets $(x;y;z)$ such that $x,y,z$ are all distinct positive integers and $1\\leq x,y,z\\leq 2n$. Also, a set $A$ containing ordered sets $(u;v)$ is called \"connected\" with $T$ if for every $(x;y;z)\\in T$ then $\\{(x;y),(x;z),(y;z)\\} \\cap A \\neq \\varnothing$.\n\na) Find the number of elements of set $T$.\n\nb) Prove that there exists a set \"connected\" with $T$ that has exactly $2n(n-1)$ elements.\n\nc) Prove that every set \"connected\" with $T$ has at least $2n(n-1)$ elements.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1976798p13719880",
+      "post": 1,
+      "author": "DoThinh2001",
+      "postDate": "2019-12-28",
+      "retrieved": "2026-12-29",
+      "contestName": "Vietnam Mathematical Olympiad"
+    },
+    "other:2018:Turkey TST 2": {
+      "text": "Find all $f:\\mathbb{R}\\to\\mathbb{R}$ surjective functions such that\n\n\\[f(xf(y)+y^2)=f((x+y)^2)-xf(x)\\]\n\nfor all real numbers $x,y$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1615350p10097009",
+      "post": 1,
+      "author": "CinarArslan",
+      "postDate": "2018-03-26",
+      "retrieved": "2026-12-29",
+      "contestName": "Turkey IMO Team Selection Test"
+    },
+    "other:2022:Vietnam TST 5": {
+      "text": "A fractional number $x$ is called pretty if it has finite expression in base$-b$ numeral system, $b$ is a positive integer in $[2;2022]$. Prove that there exists finite positive integers $n\\geq 4$ that with every $m$ in $(\\frac{2n}{3}; n)$ then there is at least one pretty number between $\\frac{m}{n-m}$ and $\\frac{n-m}{m}$",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2832984p25073464",
+      "post": 1,
+      "author": "IMOStarter",
+      "postDate": "2022-04-27",
+      "retrieved": "2026-12-29",
+      "contestName": "Vietnam IMO Team Selection Test"
+    },
+    "other:2018:Tuymaada J6": {
+      "text": "The numbers $1, 2, 3, \\dots, 1024$ are written on a blackboard. They are divided into pairs. Then each pair is wiped off the board and non-negative difference of its numbers is written on the board instead. $512$ numbers obtained in this way are divided into pairs and so on. One number remains on the blackboard after ten such operations. Determine all its possible values.\n\nProposed by A. Golovanov",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1676931p10683748",
+      "post": 1,
+      "author": "ACGNmath",
+      "postDate": "2018-07-20",
+      "retrieved": "2026-12-29",
+      "contestName": "Tuymaada Olympiad"
+    },
+    "other:2022:Tuymaada J6": {
+      "text": "The city of Neverreturn has $N$ bus stops numbered $1, 2, \\cdots , N.$ Each bus route is one-way and has only two stops, the beginning and the end. The route network is such that departing from any stop one cannot return to it using city buses. When the mayor notices a route going from a stop with a greater number to a stop with a lesser number, he orders to exchange the number plates of its beginning and its end. Can the plate changing go on infinitely?\n\n(K. Ivanov)",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2921997p26120308",
+      "post": 1,
+      "author": "M11100111001Y1R",
+      "postDate": "2022-09-12",
+      "retrieved": "2026-12-29",
+      "contestName": "Tuymaada Olympiad"
+    },
+    "other:2014:Taiwan TST 1J 1": {
+      "text": "Prove that for positive reals $a$, $b$, $c$ we have\n\n\\[3(a+b+c) \\ge 8\\sqrt[3]{abc} + \\sqrt[3]{\\frac{a^3+b^3+c^3}{3}}.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h598549p3551887",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2014-07-18",
+      "retrieved": "2026-12-29",
+      "contestName": "Taiwan IMO Team Selection Test"
+    },
+    "other:2014:Taiwan TST 1J 3": {
+      "text": "Find all increasing functions $f$ from the nonnegative integers to the integers satisfying $f(2)=7$ and\n\n\\[f(mn) = f(m) + f(n) + f(m)f(n)\\]\n\nfor all nonnegative integers $m$ and $n$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h598553p3551895",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2014-07-18",
+      "retrieved": "2026-12-29",
+      "contestName": "Taiwan IMO Team Selection Test"
+    },
+    "other:2014:Taiwan TST 1J 4": {
+      "text": "A triangle has side lengths $a$, $b$, $c$, and the altitudes have lengths $h_a$, $h_b$, $h_c$. Prove that\n\n\\[\\left( \\frac{a}{h_a} \\right)^2\n+ \\left( \\frac{b}{h_b} \\right)^2\n+ \\left( \\frac{c}{h_c} \\right)^2 \\ge 4.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h598552p3551894",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2014-07-18",
+      "retrieved": "2026-12-29",
+      "contestName": "Taiwan IMO Team Selection Test"
+    },
+    "other:2014:Taiwan TST 3J 1": {
+      "text": "Consider a $6 \\times 6$ grid. Define a diagonal to be the six squares whose coordinates $(i,j)$ ($1 \\le i,j \\le 6)$ satisfy $i-j \\equiv k \\pmod 6$ for some $k=0,1,\\dots,5$. Hence there are six diagonals.\n\nDetermine if it is possible to fill it with the numbers $1,2,\\dots,36$ (each exactly once) such that each row, each column, and each of the six diagonals has the same sum.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h598539p3551861",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2014-07-18",
+      "retrieved": "2026-12-29",
+      "contestName": "Taiwan IMO Team Selection Test"
+    },
+    "other:2014:Taiwan TST 3J 2": {
+      "text": "Alice and Bob play the following game. They alternate selecting distinct nonzero digits (from $1$ to $9$) until they have chosen seven such digits, and then consider the resulting seven-digit number by concatenating the digits in the order selected, with the seventh digit appearing last (i.e. $\\overline{A_1B_2A_3B_4A_6B_6A_7}$). Alice wins if and only if the resulting number is the last seven decimal digits of some perfect seventh power. Please determine which player has the winning strategy.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h598541p3551870",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2014-07-18",
+      "retrieved": "2026-12-29",
+      "contestName": "Taiwan IMO Team Selection Test"
+    },
+    "other:2014:Taiwan TST 3J 5": {
+      "text": "Positive integers $x_1, x_2, \\dots, x_n$ ($n \\ge 4$) are arranged in a circle such that each $x_i$ divides the sum of the neighbors; that is\n\n\\[\\frac{x_{i-1}+x_{i+1}}{x_i} = k_i\\]\n\nis an integer for each $i$, where $x_0 = x_n$, $x_{n+1} = x_1$. Prove that\n\n\\[2n \\le k_1 + k_2 + \\dots + k_n < 3n.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h598545p3551877",
+      "post": 1,
+      "author": "v_Enhance",
+      "postDate": "2014-07-18",
+      "retrieved": "2026-12-29",
+      "contestName": "Taiwan IMO Team Selection Test"
+    },
+    "other:2017:Taiwan TST 2J 4": {
+      "text": "Given a $\\triangle ABC$ and three points $D, E, F$ such that $DB = DC,$ $EC = EA,$ $FA = FB,$ $\\measuredangle BDC = \\measuredangle CEA = \\measuredangle AFB.$ Let $\\Omega_D$ be the circle with center $D$ passing through $B, C$ and similarly for $\\Omega_E, \\Omega_F.$ Prove that the radical center of $\\Omega_D, \\Omega_E, \\Omega_F$ lies on the Euler line of $\\triangle DEF.$\n\nProposed by Telv Cohl",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1437579p8154634",
+      "post": 1,
+      "author": "TelvCohl",
+      "postDate": "2017-04-26",
+      "retrieved": "2026-12-29",
+      "contestName": "Taiwan IMO Team Selection Test"
+    },
+    "other:2025:Taiwan TST 3J 2N": {
+      "text": "Let $f:\\mathbb{N} \\rightarrow \\mathbb{N}$ be a function satisfying the following conditions:\n\n(a) For all $m, n \\in \\mathbb{N}$, if $m > n$ and $f(m) > f(n)$, then $f(m-n) = f(n)$;\n\n(b) $f$ is surjective.\n\nFind the maximum possible value of $f(2025)$.\n\nProposed by snap7822",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h3560151p34713890",
+      "post": 1,
+      "author": "snap7822",
+      "postDate": "2025-05-01",
+      "retrieved": "2026-12-29",
+      "contestName": "Taiwan IMO Team Selection Test"
     }
   }
 }

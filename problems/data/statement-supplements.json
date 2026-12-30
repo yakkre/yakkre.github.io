@@ -28789,6 +28789,39 @@
       "postDate": "2022-10-04",
       "retrieved": "2026-12-30",
       "contestName": "Indonesian Mathematical Olympiad"
+    },
+    "other:2025:Swiss TST 5": {
+      "text": "Let $\\alpha$ be a real number satisfying $0<\\alpha<180$. For Leo’s birthday, Frieder has placed $2025$ gnomes at arbitrary points inside his garden. No three gnomes are collinear and no two gnomes coincide. Each gnome has a field of view spanning $\\alpha$ degrees (including the boundary). After Frieder places the gnomes down, Leo wants to rotate the gnomes such that, for each gnome, the number of other gnomes it sees is different.\n\nDetermine all values of $\\alpha$ for which Leo can achieve this, regardless of how the gnomes are placed.\n\n![A gnome’s field of view with angle alpha](figures/swiss-2025-tst5.png)\n\nAn example of the field of view of a gnome. It extends infinitely between the boundary rays.",
+      "kind": "official",
+      "sourceUrl": "https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2025/Selection/Exam/englishSelection2025.pdf",
+      "sourceYear": 2025,
+      "sourceProblem": "Swiss TST 5",
+      "sourceFormat": "pdf",
+      "sourceSection": "Swiss IMO Selection 2025/5",
+      "sourceLabel": "Swiss Mathematical Olympiad, IMO Selection 2025, English exam, second day, problem 5",
+      "sourcePage": 2,
+      "sourceSha256": "28121f6bd93bbf9c9f229834dcb302f532b3c9a10d9f16de6e517968706c0f77",
+      "verified": "2026-12-30",
+      "contestName": "Swiss IMO Team Selection Test",
+      "figures": [
+        {
+          "src": "figures/swiss-2025-tst5.png",
+          "sourceUrl": "https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2025/Selection/Exam/englishSelection2025.pdf",
+          "sourcePage": 2,
+          "sourceSha256": "28121f6bd93bbf9c9f229834dcb302f532b3c9a10d9f16de6e517968706c0f77",
+          "cropped": "2026-12-30"
+        }
+      ]
+    },
+    "other:2014:Poland 5": {
+      "text": "Find all pairs $(x,y)$ of positive integers that satisfy\n\n\\[2^x+17=y^4.\\]",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1279423p6724588",
+      "post": 1,
+      "author": "j___d",
+      "postDate": "2016-07-27",
+      "retrieved": "2026-12-30",
+      "contestName": "Polish Mathematical Olympiad"
     }
   }
 }

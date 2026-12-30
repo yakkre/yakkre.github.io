@@ -28699,6 +28699,96 @@
       "postDate": "2021-10-06",
       "retrieved": "2026-12-29",
       "contestName": "Pan-American Girls’ Mathematical Olympiad"
+    },
+    "other:2010:Iran R2 6": {
+      "text": "A school has $n$ students and some super classes are provided for them. Each student can participate in any number of classes that he/she wants. Every class has at least two students participating in it. We know that if two different classes have at least two common students, then the number of the students in the first of these two classes is different from the number of the students in the second one. Prove that the number of classes is not greater that $\\left(n-1\\right)^2$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h347468p1862077",
+      "post": 1,
+      "author": "Amir Hossein",
+      "postDate": "2010-04-30",
+      "retrieved": "2026-12-30",
+      "contestName": "Iranian Mathematical Olympiad"
+    },
+    "other:2018:IOM 4": {
+      "text": "Let $1 = d_0 < d_1 < \\dots < d_m = 4k$ be all positive divisors of $4k$, where $k$ is a positive integer. Prove that there exists $i \\in \\{1, \\dots, m\\}$ such that $d_i - d_{i-1} = 2$.\n\nIvan Mitrofanov",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h1703434p10953624",
+      "post": 1,
+      "author": "62861",
+      "postDate": "2018-09-05",
+      "retrieved": "2026-12-30",
+      "contestName": "International Olympiad of Metropolises"
+    },
+    "other:2002:Brazil 3": {
+      "text": "The squares of an $m\\times n$ board are labeled from $1$ to $mn$ so that the squares labeled $i$ and $i+1$ always have a side in common. Show that for some $k$ the squares $k$ and $k+3$ have a side in common.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h61584p369714",
+      "post": 1,
+      "author": "cyshine",
+      "postDate": "2005-11-15",
+      "retrieved": "2026-12-30",
+      "contestName": "Brazilian Mathematical Olympiad"
+    },
+    "other:2007:Brazil 2": {
+      "text": "Find the number of integers $c$ such that $-2007 \\leq c \\leq 2007$ and there exists an integer $x$ such that $x^2 + c$ is a multiple of $2^{2007}$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h173069p957989",
+      "post": 1,
+      "author": "cyshine",
+      "postDate": "2007-11-01",
+      "retrieved": "2026-12-30",
+      "contestName": "Brazilian Mathematical Olympiad"
+    },
+    "other:2013:Brazil 2": {
+      "text": "Arnaldo and Bernaldo play the following game: given a fixed finite set of positive integers $A$ known by both players, Arnaldo picks a number $a \\in A$ but doesn't tell it to anyone. Bernaldo thens pick an arbitrary positive integer $b$ (not necessarily in $A$). Then Arnaldo tells the number of divisors of $ab$. Show that Bernaldo can choose $b$ in a way that he can find out the number $a$ chosen by Arnaldo.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h559593p3256067",
+      "post": 1,
+      "author": "proglote",
+      "postDate": "2013-10-24",
+      "retrieved": "2026-12-30",
+      "contestName": "Brazilian Mathematical Olympiad"
+    },
+    "other:2013:Brazil 6": {
+      "text": "The incircle of triangle $ABC$ touches sides $BC, CA$ and $AB$ at points $D, E$ and $F$, respectively. Let $P$ be the intersection of lines $AD$ and $BE$. The reflections of $P$ with respect to $EF, FD$ and $DE$ are $X,Y$ and $Z$, respectively. Prove that lines $AX, BY$ and $CZ$ are concurrent at a point on line $IO$, where $I$ and $O$ are the incenter and circumcenter of triangle $ABC$.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h559592p3256066",
+      "post": 1,
+      "author": "proglote",
+      "postDate": "2013-10-24",
+      "retrieved": "2026-12-30",
+      "contestName": "Brazilian Mathematical Olympiad"
+    },
+    "other:2020:Brazil 5": {
+      "text": "Let $n$ and $k$ be positive integers with $k$ $\\le$ $n$. In a group of $n$ people, each one or always speak the truth or always lie. Arnaldo can ask questions for any of these people provided these questions are of the type: “In set $A$, what is the parity of people who speak to true? ”, where $A$ is a subset of size $k$ of the set of $n$ people. The answer can only be “$even$” or “$odd$”.\n\na) For which values of $n$ and $k$ is it possible to determine which people speak the truth and which people always lie?\n\nb) What is the minimum number of questions required to determine which people speak the truth and which people always lie, when that number is finite?",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2494130p21012476",
+      "post": 1,
+      "author": "betongblander",
+      "postDate": "2021-03-18",
+      "retrieved": "2026-12-30",
+      "contestName": "Brazilian Mathematical Olympiad"
+    },
+    "other:2011:Argentina TST 2": {
+      "text": "A wizard kidnaps $31$ members from party $A$, $28$ members from party $B$, $23$ members from party $C$, and $19$ members from party $D$, keeping them isolated in individual rooms in his castle, where he forces them to work.\n\nEvery day, after work, the kidnapped people can walk in the park and talk with each other. However, when three members of three different parties start talking with each other, the wizard reconverts them to the fourth party (there are no conversations with $4$ or more people involved).\n\na) Find out whether it is possible that, after some time, all of the kidnapped people belong to the same party. If the answer is yes, determine to which party they will belong.\n\nb) Find all quartets of positive integers that add up to $101$ that if they were to be considered the number of members from the four parties, it is possible that, after some time, all of the kidnapped people belong to the same party, under the same rules imposed by the wizard.",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h604394p3589498",
+      "post": 1,
+      "author": "Leicich",
+      "postDate": "2014-08-29",
+      "retrieved": "2026-12-30",
+      "contestName": "Argentina IMO Team Selection Test"
+    },
+    "other:2022:Indonesia 8": {
+      "text": "Determine the smallest positive real $K$ such that the inequality\n\n\\[K + \\frac{a + b + c}{3} \\ge (K + 1) \\sqrt{\\frac{a^2 + b^2 + c^2}{3}}\\]\n\nholds for any real numbers $0 \\le a,b,c \\le 1$.\n\nProposed by Fajar Yuliawan, Indonesia",
+      "kind": "forum",
+      "sourceUrl": "https://artofproblemsolving.com/community/c6h2935151p26265601",
+      "post": 1,
+      "author": "GorgonMathDota",
+      "postDate": "2022-10-04",
+      "retrieved": "2026-12-30",
+      "contestName": "Indonesian Mathematical Olympiad"
     }
   }
 }

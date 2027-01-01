@@ -39084,6 +39084,228 @@
       "sourcePage": 1,
       "sourceSha256": "ed888772926a84488fbcb61acf91db11d0653151d0a5cf48be42e1d5766eabf4",
       "verified": "2027-01-01"
+    },
+    "cmo:2005:1": {
+      "text": "Consider an equilateral triangle of side length $n$, which is divided into unit triangles, as shown. Let $f(n)$ be the number of paths from the triangle in the top row to the middle triangle in the bottom row, such that adjacent triangles in our path share a common edge and the path never travels up (from a lower row to a higher row) or revisits a triangle. An example of one such path is illustrated below for $n=5$. Determine the value of $f(2005)$.\n\n![An example path through the triangular grid for n equal to five](figures/cmo-2005-1.png)",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2005.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2005/1",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "da0bdf22b55e8c9fbce1a3a237801a04c538330fed6fc74a9a120eb838a5f3ed",
+      "verified": "2027-01-01",
+      "figures": [
+        {
+          "src": "figures/cmo-2005-1.png",
+          "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2005.pdf",
+          "sourcePage": 1,
+          "sourceSha256": "da0bdf22b55e8c9fbce1a3a237801a04c538330fed6fc74a9a120eb838a5f3ed",
+          "cropped": "2027-01-01"
+        }
+      ]
+    },
+    "cmo:2005:2": {
+      "text": "Let $(a,b,c)$ be a Pythagorean triple, i.e., a triplet of positive integers with $a^2+b^2=c^2$.\n\na) Prove that $(c/a+c/b)^2>8$.\n\nb) Prove that there does not exist any integer $n$ for which we can find a Pythagorean triple $(a,b,c)$ satisfying $(c/a+c/b)^2=n$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2005.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2005/2",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "da0bdf22b55e8c9fbce1a3a237801a04c538330fed6fc74a9a120eb838a5f3ed",
+      "verified": "2027-01-01"
+    },
+    "cmo:2005:3": {
+      "text": "Let $S$ be a set of $n\\ge 3$ points in the interior of a circle.\n\na) Show that there are three distinct points $a,b,c\\in S$ and three distinct points $A,B,C$ on the circle such that $a$ is (strictly) closer to $A$ than any other point in $S$, $b$ is closer to $B$ than any other point in $S$ and $c$ is closer to $C$ than any other point in $S$.\n\nb) Show that for no value of $n$ can four such points in $S$ (and corresponding points on the circle) be guaranteed.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2005.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2005/3",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "da0bdf22b55e8c9fbce1a3a237801a04c538330fed6fc74a9a120eb838a5f3ed",
+      "verified": "2027-01-01"
+    },
+    "cmo:2005:4": {
+      "text": "Let $ABC$ be a triangle with circumradius $R$, perimeter $P$ and area $K$. Determine the maximum value of $KP/R^3$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2005.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2005/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "da0bdf22b55e8c9fbce1a3a237801a04c538330fed6fc74a9a120eb838a5f3ed",
+      "verified": "2027-01-01"
+    },
+    "cmo:2005:5": {
+      "text": "Let’s say that an ordered triple of positive integers $(a,b,c)$ is $n$-powerful if $a\\le b\\le c$, $\\gcd(a,b,c)=1$, and $a^n+b^n+c^n$ is divisible by $a+b+c$. For example, $(1,2,2)$ is $5$-powerful.\n\na) Determine all ordered triples (if any) which are $n$-powerful for all $n\\ge 1$.\n\nb) Determine all ordered triples (if any) which are $2004$-powerful and $2005$-powerful, but not $2007$-powerful.\n\n[Note that $\\gcd(a,b,c)$ is the greatest common divisor of $a$, $b$ and $c$.]",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2005.pdf",
+      "sourceYear": 2005,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2005/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "da0bdf22b55e8c9fbce1a3a237801a04c538330fed6fc74a9a120eb838a5f3ed",
+      "verified": "2027-01-01"
+    },
+    "cmo:2004:1": {
+      "text": "Find all ordered triples $(x,y,z)$ of real numbers which satisfy the following system of equations:\n\n\\[\\begin{cases}xy=z-x-y\\\\xz=y-x-z\\\\yz=x-y-z\\end{cases}\\]",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2004.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2004/1",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "27b1c240a9e536ca32dadf3789eac37831f937c696bfc870f2e290eeb13208ab",
+      "verified": "2027-01-01"
+    },
+    "cmo:2004:2": {
+      "text": "How many ways can $8$ mutually non-attacking rooks be placed on the $9\\times9$ chessboard (shown here) so that all $8$ rooks are on squares of the same colour?\n\n![Nine by nine chessboard, black in the upper-left corner](figures/cmo-2004-2.png)\n\n[Two rooks are said to be attacking each other if they are placed in the same row or column of the board.]",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2004.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2004/2",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "27b1c240a9e536ca32dadf3789eac37831f937c696bfc870f2e290eeb13208ab",
+      "verified": "2027-01-01",
+      "figures": [
+        {
+          "src": "figures/cmo-2004-2.png",
+          "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2004.pdf",
+          "sourcePage": 1,
+          "sourceSha256": "27b1c240a9e536ca32dadf3789eac37831f937c696bfc870f2e290eeb13208ab",
+          "cropped": "2027-01-01"
+        }
+      ]
+    },
+    "cmo:2004:3": {
+      "text": "Let $A,B,C,D$ be four points on a circle (occurring in clockwise order), with $AB<AD$ and $BC>CD$. Let the bisector of angle $BAD$ meet the circle at $X$ and the bisector of angle $BCD$ meet the circle at $Y$. Consider the hexagon formed by these six points on the circle. If four of the six sides of the hexagon have equal length, prove that $BD$ must be a diameter of the circle.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2004.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2004/3",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "27b1c240a9e536ca32dadf3789eac37831f937c696bfc870f2e290eeb13208ab",
+      "verified": "2027-01-01"
+    },
+    "cmo:2004:4": {
+      "text": "Let $p$ be an odd prime. Prove that\n\n\\[\\sum_{k=1}^{p-1}k^{2p-1}\\equiv\\frac{p(p+1)}{2}\\pmod{p^2}.\\]\n\n[Note that $a\\equiv b\\pmod m$ means that $a-b$ is divisible by $m$.]",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2004.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2004/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "27b1c240a9e536ca32dadf3789eac37831f937c696bfc870f2e290eeb13208ab",
+      "verified": "2027-01-01"
+    },
+    "cmo:2004:5": {
+      "text": "Let $T$ be the set of all positive integer divisors of $2004^{100}$. What is the largest possible number of elements that a subset $S$ of $T$ can have if no element of $S$ is an integer multiple of any other element of $S$?",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2004.pdf",
+      "sourceYear": 2004,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2004/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "27b1c240a9e536ca32dadf3789eac37831f937c696bfc870f2e290eeb13208ab",
+      "verified": "2027-01-01"
+    },
+    "cmo:2003:1": {
+      "text": "Consider a standard twelve-hour clock whose hour and minute hands move continuously. Let $m$ be an integer, with $1\\le m\\le720$. At precisely $m$ minutes after 12:00, the angle made by the hour hand and minute hand is exactly $1^\\circ$. Determine all possible values of $m$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2003.pdf",
+      "sourceYear": 2003,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2003/1",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "4359a8abc4c38900b5ca0d63546d1092a2e57a22d742be74f62881740dffedbf",
+      "verified": "2027-01-01"
+    },
+    "cmo:2003:2": {
+      "text": "Find the last three digits of the number $2003^{2002^{2001}}$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2003.pdf",
+      "sourceYear": 2003,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2003/2",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "4359a8abc4c38900b5ca0d63546d1092a2e57a22d742be74f62881740dffedbf",
+      "verified": "2027-01-01"
+    },
+    "cmo:2003:3": {
+      "text": "Find all real positive solutions (if any) to\n\n\\[x^3+y^3+z^3=x+y+z,\\ \\text{and}\\]\n\n\\[x^2+y^2+z^2=xyz.\\]",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2003.pdf",
+      "sourceYear": 2003,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2003/3",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "4359a8abc4c38900b5ca0d63546d1092a2e57a22d742be74f62881740dffedbf",
+      "verified": "2027-01-01"
+    },
+    "cmo:2003:4": {
+      "text": "Prove that when three circles share the same chord $AB$, every line through $A$ different from $AB$ determines the same ratio $XY:YZ$, where $X$ is an arbitrary point different from $B$ on the first circle while $Y$ and $Z$ are the points where $AX$ intersects the other two circles (labelled so that $Y$ is between $X$ and $Z$).\n\n![Three circles with common chord AB cut by a line through A at X, Y and Z](figures/cmo-2003-4.png)",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2003.pdf",
+      "sourceYear": 2003,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2003/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "4359a8abc4c38900b5ca0d63546d1092a2e57a22d742be74f62881740dffedbf",
+      "verified": "2027-01-01",
+      "figures": [
+        {
+          "src": "figures/cmo-2003-4.png",
+          "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2003.pdf",
+          "sourcePage": 1,
+          "sourceSha256": "4359a8abc4c38900b5ca0d63546d1092a2e57a22d742be74f62881740dffedbf",
+          "cropped": "2027-01-01"
+        }
+      ]
+    },
+    "cmo:2003:5": {
+      "text": "Let $S$ be a set of $n$ points in the plane such that any two points of $S$ are at least $1$ unit apart. Prove there is a subset $T$ of $S$ with at least $n/7$ points such that any two points of $T$ are at least $\\sqrt{3}$ units apart.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2003.pdf",
+      "sourceYear": 2003,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2003/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "4359a8abc4c38900b5ca0d63546d1092a2e57a22d742be74f62881740dffedbf",
+      "verified": "2027-01-01"
     }
   }
 }

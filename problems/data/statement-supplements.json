@@ -39513,6 +39513,154 @@
       "sourcePage": 1,
       "sourceSha256": "7a10e802c1b7147d27e973451e3c1f495477ba848ec62f8ff6e47da54c6f3675",
       "verified": "2027-01-02"
+    },
+    "cmo:2001:1": {
+      "text": "Randy: “Hi Rachel, that’s an interesting quadratic equation you have written down. What are its roots?”\n\nRachel: “The roots are two positive integers. One of the roots is my age, and the other root is the age of my younger brother, Jimmy.”\n\nRandy: “That is very neat! Let me see if I can figure out how old you and Jimmy are. That shouldn’t be too difficult since all of your coefficients are integers. By the way, I notice that the sum of the three coefficients is a prime number.”\n\nRachel: “Interesting. Now figure out how old I am.”\n\nRandy: “Instead, I will guess your age and substitute it for $x$ in your quadratic equation $\\ldots$ darn, that gives me $-55$, and not $0$.”\n\nRachel: “Oh, leave me alone!”\n\n(a) Prove that Jimmy is two years old.\n\n(b) Determine Rachel’s age.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2001.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2001/1",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "00f6596be4743dbea512018d51994d156bd190d1394af3b8bc7977edc8ee1b8e",
+      "verified": "2027-01-02"
+    },
+    "cmo:2001:2": {
+      "text": "There is a board numbered $-10$ to $10$ as shown. Each square is coloured either red or white, and the sum of the numbers on the red squares is $n$. Maureen starts with a token on the square labeled $0$. She then tosses a fair coin ten times. Every time she flips heads, she moves the token one square to the right. Every time she flips tails, she moves the token one square to the left. At the end of the ten flips, the probability that the token finishes on a red square is a rational number of the form $\\frac{a}{b}$. Given that $a+b=2001$, determine the largest possible value for $n$.\n\n![A single row of squares numbered from minus ten through ten](figures/cmo-2001-2.png)",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2001.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2001/2",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "00f6596be4743dbea512018d51994d156bd190d1394af3b8bc7977edc8ee1b8e",
+      "verified": "2027-01-02",
+      "figures": [
+        {
+          "src": "figures/cmo-2001-2.png",
+          "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2001.pdf",
+          "sourcePage": 1,
+          "sourceSha256": "00f6596be4743dbea512018d51994d156bd190d1394af3b8bc7977edc8ee1b8e",
+          "cropped": "2027-01-02"
+        }
+      ]
+    },
+    "cmo:2001:3": {
+      "text": "Let $ABC$ be a triangle with $AC>AB$. Let $P$ be the intersection point of the perpendicular bisector of $BC$ and the internal angle bisector of $\\angle A$. Construct points $X$ on $AB$ (extended) and $Y$ on $AC$ such that $PX$ is perpendicular to $AB$ and $PY$ is perpendicular to $AC$. Let $Z$ be the intersection point of $XY$ and $BC$. Determine the value of $BZ/ZC$.\n\n![Triangle ABC with the perpendiculars from P, midpoint M and intersection Z](figures/cmo-2001-3.png)",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2001.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2001/3",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "00f6596be4743dbea512018d51994d156bd190d1394af3b8bc7977edc8ee1b8e",
+      "verified": "2027-01-02",
+      "figures": [
+        {
+          "src": "figures/cmo-2001-3.png",
+          "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2001.pdf",
+          "sourcePage": 1,
+          "sourceSha256": "00f6596be4743dbea512018d51994d156bd190d1394af3b8bc7977edc8ee1b8e",
+          "cropped": "2027-01-02"
+        }
+      ]
+    },
+    "cmo:2001:4": {
+      "text": "Let $n$ be a positive integer. Nancy is given a rectangular table in which each entry is a positive integer. She is permitted to make either of the following two moves:\n\n(a) select a row and multiply each entry in this row by $n$.\n\n(b) select a column and subtract $n$ from each entry in this column.\n\nFind all possible values of $n$ for which the following statement is true:\n\nGiven any rectangular table, it is possible for Nancy to perform a finite sequence of moves to create a table in which each entry is $0$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2001.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2001/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "00f6596be4743dbea512018d51994d156bd190d1394af3b8bc7977edc8ee1b8e",
+      "verified": "2027-01-02"
+    },
+    "cmo:2001:5": {
+      "text": "Let $P_0$, $P_1$, $P_2$ be three points on the circumference of a circle with radius $1$, where $P_1P_2=t<2$. For each $i\\ge 3$, define $P_i$ to be the centre of the circumcircle of $\\triangle P_{i-1}P_{i-2}P_{i-3}$.\n\n(a) Prove that the points $P_1,P_5,P_9,P_{13},\\ldots$ are collinear.\n\n(b) Let $x$ be the distance from $P_1$ to $P_{1001}$, and let $y$ be the distance from $P_{1001}$ to $P_{2001}$. Determine all values of $t$ for which $\\sqrt[500]{x/y}$ is an integer.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2001.pdf",
+      "sourceYear": 2001,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2001/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "00f6596be4743dbea512018d51994d156bd190d1394af3b8bc7977edc8ee1b8e",
+      "verified": "2027-01-02"
+    },
+    "cmo:2000:1": {
+      "text": "At 12:00 noon, Anne, Beth and Carmen begin running laps around a circular track of length three hundred meters, all starting from the same point on the track. Each jogger maintains a constant speed in one of the two possible directions for an indefinite period of time. Show that if Anne’s speed is different from the other two speeds, then at some later time Anne will be at least one hundred meters from each of the other runners. (Here, distance is measured along the shorter of the two arcs separating two runners.)",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2000.pdf",
+      "sourceYear": 2000,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2000/1",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "f36543a40692de6de3df9c46e43b61b77577293e9ffc75e1e67ac348abb18b85",
+      "verified": "2027-01-02"
+    },
+    "cmo:2000:2": {
+      "text": "A permutation of the integers $1901,1902,\\ldots,2000$ is a sequence $a_1,a_2,\\ldots,a_{100}$ in which each of those integers appears exactly once. Given such a permutation, we form the sequence of partial sums\n\n\\[s_1=a_1,\\quad s_2=a_1+a_2,\\quad s_3=a_1+a_2+a_3,\\quad\\ldots,\\quad s_{100}=a_1+a_2+\\cdots+a_{100}.\\]\n\nHow many of these permutations will have no terms of the sequence $s_1,\\ldots,s_{100}$ divisible by three?",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2000.pdf",
+      "sourceYear": 2000,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2000/2",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "f36543a40692de6de3df9c46e43b61b77577293e9ffc75e1e67ac348abb18b85",
+      "verified": "2027-01-02"
+    },
+    "cmo:2000:3": {
+      "text": "Let $A=(a_1,a_2,\\ldots,a_{2000})$ be a sequence of integers each lying in the interval $[-1000,1000]$. Suppose that the entries in $A$ sum to $1$. Show that some nonempty subsequence of $A$ sums to zero.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2000.pdf",
+      "sourceYear": 2000,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2000/3",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "f36543a40692de6de3df9c46e43b61b77577293e9ffc75e1e67ac348abb18b85",
+      "verified": "2027-01-02"
+    },
+    "cmo:2000:4": {
+      "text": "Let $ABCD$ be a convex quadrilateral with\n\n\\[\\begin{aligned}\\angle CBD&=2\\angle ADB,\\\\\\angle ABD&=2\\angle CDB\\\\\\text{and}\\qquad AB&=CB.\\end{aligned}\\]\n\nProve that $AD=CD$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2000.pdf",
+      "sourceYear": 2000,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2000/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "f36543a40692de6de3df9c46e43b61b77577293e9ffc75e1e67ac348abb18b85",
+      "verified": "2027-01-02"
+    },
+    "cmo:2000:5": {
+      "text": "Suppose that the real numbers $a_1,a_2,\\ldots,a_{100}$ satisfy\n\n\\[\\begin{aligned}a_1\\ge a_2\\ge \\cdots\\ge a_{100}&\\ge 0,\\\\a_1+a_2&\\le 100\\\\\\text{and}\\qquad a_3+a_4+\\cdots+a_{100}&\\le 100.\\end{aligned}\\]\n\nDetermine the maximum possible value of $a_1^2+a_2^2+\\cdots+a_{100}^2$, and find all possible sequences $a_1,a_2,\\ldots,a_{100}$ which achieve this maximum.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2000.pdf",
+      "sourceYear": 2000,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2000/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "f36543a40692de6de3df9c46e43b61b77577293e9ffc75e1e67ac348abb18b85",
+      "verified": "2027-01-02"
     }
   }
 }

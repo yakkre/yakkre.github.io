@@ -39306,6 +39306,213 @@
       "sourcePage": 1,
       "sourceSha256": "4359a8abc4c38900b5ca0d63546d1092a2e57a22d742be74f62881740dffedbf",
       "verified": "2027-01-01"
+    },
+    "cmo:2010:1": {
+      "text": "For a positive integer $n$, an $n$-staircase is a figure consisting of unit squares, with one square in the first row, two squares in the second row, and so on, up to $n$ squares in the $n^{\\text{th}}$ row, such that all the left-most squares in each row are aligned vertically. For example, the $5$-staircase is shown below.\n\n![The five-staircase with its left edges aligned](figures/cmo-2010-1-a.png)\n\nLet $f(n)$ denote the minimum number of square tiles required to tile the $n$-staircase, where the side lengths of the square tiles can be any positive integer. For example, $f(2)=3$ and $f(4)=7$.\n\n![Examples of square tilings for the two-staircase and four-staircase](figures/cmo-2010-1-b.png)\n\n(a) Find all $n$ such that $f(n)=n$.\n\n(b) Find all $n$ such that $f(n)=n+1$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2010.pdf",
+      "sourceYear": 2010,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2010/1",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "7987a060667c43d5d7298f428770d3af29b366c1c2b98f0047ff368d4dff6179",
+      "verified": "2027-01-02",
+      "figures": [
+        {
+          "src": "figures/cmo-2010-1-a.png",
+          "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2010.pdf",
+          "sourcePage": 1,
+          "sourceSha256": "7987a060667c43d5d7298f428770d3af29b366c1c2b98f0047ff368d4dff6179",
+          "cropped": "2027-01-02"
+        },
+        {
+          "src": "figures/cmo-2010-1-b.png",
+          "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2010.pdf",
+          "sourcePage": 1,
+          "sourceSha256": "7987a060667c43d5d7298f428770d3af29b366c1c2b98f0047ff368d4dff6179",
+          "cropped": "2027-01-02"
+        }
+      ]
+    },
+    "cmo:2010:2": {
+      "text": "Let $A,B,P$ be three points on a circle. Prove that if $a$ and $b$ are the distances from $P$ to the tangents at $A$ and $B$ and $c$ is the distance from $P$ to the chord $AB$, then $c^2=ab$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2010.pdf",
+      "sourceYear": 2010,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2010/2",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "7987a060667c43d5d7298f428770d3af29b366c1c2b98f0047ff368d4dff6179",
+      "verified": "2027-01-02"
+    },
+    "cmo:2010:3": {
+      "text": "Three speed skaters have a friendly “race” on a skating oval. They all start from the same point and skate in the same direction, but with different speeds that they maintain throughout the race. The slowest skater does $1$ lap a minute, the fastest one does $3.14$ laps a minute, and the middle one does $L$ laps a minute for some $1<L<3.14$. The race ends at the moment when all three skaters again come together to the same point on the oval (which may differ from the starting point.) Find how many different choices for $L$ are there such that exactly $117$ passings occur before the end of the race. (A passing is defined when one skater passes another one. The beginning and the end of the race when all three skaters are together are not counted as passings.)",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2010.pdf",
+      "sourceYear": 2010,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2010/3",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "7987a060667c43d5d7298f428770d3af29b366c1c2b98f0047ff368d4dff6179",
+      "verified": "2027-01-02"
+    },
+    "cmo:2010:4": {
+      "text": "Each vertex of a finite graph can be coloured either black or white. Initially all vertices are black. We are allowed to pick a vertex $P$ and change the colour of $P$ and all of its neighbours. Is it possible to change the colour of every vertex from black to white by a sequence of operations of this type?\n\n(A finite graph consists of a finite set of vertices and a finite set of edges between vertices. If there is an edge between vertex $A$ and vertex $B$, then $B$ is called a neighbour of $A$.)",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2010.pdf",
+      "sourceYear": 2010,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2010/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "7987a060667c43d5d7298f428770d3af29b366c1c2b98f0047ff368d4dff6179",
+      "verified": "2027-01-02"
+    },
+    "cmo:2010:5": {
+      "text": "Let $P(x)$ and $Q(x)$ be polynomials with integer coefficients. Let $a_n=n!+n$. Show that if $P(a_n)/Q(a_n)$ is an integer for every $n$, then $P(n)/Q(n)$ is an integer for every integer $n$ such that $Q(n)\\ne 0$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2010.pdf",
+      "sourceYear": 2010,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2010/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 2,
+      "sourceSha256": "7987a060667c43d5d7298f428770d3af29b366c1c2b98f0047ff368d4dff6179",
+      "verified": "2027-01-02"
+    },
+    "cmo:2007:1": {
+      "text": "What is the maximum number of non-overlapping $2\\times 1$ dominoes that can be placed on a $8\\times 9$ checkerboard if six of them are placed as shown? Each domino must be placed horizontally or vertically so as to cover two adjacent squares of the board.\n\n![The six shaded dominoes in their given positions on the eight by nine checkerboard](figures/cmo-2007-1.png)",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2007.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2007/1",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "01bd0c443f12789d5e519098a77a2a9ff9bb88c4ca99573edc49491842d3cdc0",
+      "verified": "2027-01-02",
+      "figures": [
+        {
+          "src": "figures/cmo-2007-1.png",
+          "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2007.pdf",
+          "sourcePage": 1,
+          "sourceSha256": "01bd0c443f12789d5e519098a77a2a9ff9bb88c4ca99573edc49491842d3cdc0",
+          "cropped": "2027-01-02"
+        }
+      ]
+    },
+    "cmo:2007:3": {
+      "text": "Suppose that $f$ is a real-valued function for which\n\n\\[f(xy)+f(y-x)\\ge f(y+x)\\]\n\nfor all real numbers $x$ and $y$.\n\n(a) Give a nonconstant polynomial that satisfies the condition.\n\n(b) Prove that $f(x)\\ge 0$ for all real $x$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2007.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2007/3",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "01bd0c443f12789d5e519098a77a2a9ff9bb88c4ca99573edc49491842d3cdc0",
+      "verified": "2027-01-02"
+    },
+    "cmo:2007:4": {
+      "text": "For two real numbers $a,b$, with $ab\\ne 1$, define the $\\ast$ operation by\n\n\\[a\\ast b=\\frac{a+b-2ab}{1-ab}.\\]\n\nStart with a list of $n\\ge 2$ real numbers whose entries $x$ all satisfy $0<x<1$. Select any two numbers $a$ and $b$ in the list; remove them and put the number $a\\ast b$ at the end of the list, thereby reducing its length by one. Repeat this procedure until a single number remains.\n\n(a) Prove that this single number is the same regardless of the choice of pair at each stage.\n\n(b) Suppose that the condition on the numbers $x$ in $S$ is weakened to $0<x\\le 1$. What happens if $S$ contains exactly one $1$?",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2007.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2007/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "01bd0c443f12789d5e519098a77a2a9ff9bb88c4ca99573edc49491842d3cdc0",
+      "verified": "2027-01-02"
+    },
+    "cmo:2007:5": {
+      "text": "Let the incircle of triangle $ABC$ touch sides $BC$, $CA$ and $AB$ at $D$, $E$ and $F$, respectively. Let $\\Gamma,\\Gamma_1,\\Gamma_2$ and $\\Gamma_3$ denote the circumcircles of triangle $ABC$, $AEF$, $BDF$ and $CDE$ respectively. Let $\\Gamma$ and $\\Gamma_1$ intersect at $A$ and $P$, $\\Gamma$ and $\\Gamma_2$ intersect at $B$ and $Q$, and $\\Gamma$ and $\\Gamma_3$ intersect at $C$ and $R$.\n\n(a) Prove that the circles $\\Gamma_1$, $\\Gamma_2$ and $\\Gamma_3$ intersect in a common point.\n\n(b) Show that $PD$, $QE$ and $RF$ are concurrent.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2007.pdf",
+      "sourceYear": 2007,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2007/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "01bd0c443f12789d5e519098a77a2a9ff9bb88c4ca99573edc49491842d3cdc0",
+      "verified": "2027-01-02"
+    },
+    "cmo:2002:1": {
+      "text": "Let $S$ be a subset of $\\{1,2,\\ldots,9\\}$, such that the sums formed by adding each unordered pair of distinct numbers from $S$ are all different. For example, the subset $\\{1,2,3,5\\}$ has this property, but $\\{1,2,3,4,5\\}$ does not, since the pairs $\\{1,4\\}$ and $\\{2,3\\}$ have the same sum, namely $5$.\n\nWhat is the maximum number of elements that $S$ can contain?",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2002.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "1",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2002/1",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "7a10e802c1b7147d27e973451e3c1f495477ba848ec62f8ff6e47da54c6f3675",
+      "verified": "2027-01-02"
+    },
+    "cmo:2002:2": {
+      "text": "Call a positive integer $n$ practical if every positive integer less than or equal to $n$ can be written as the sum of distinct divisors of $n$.\n\nFor example, the divisors of $6$ are $1$, $2$, $3$ and $6$. Since\n\n\\[1=1,\\quad 2=2,\\quad 3=3,\\quad 4=1+3,\\quad 5=2+3,\\quad 6=6,\\]\n\nwe see that $6$ is practical.\n\nProve that the product of two practical numbers is also practical.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2002.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "2",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2002/2",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "7a10e802c1b7147d27e973451e3c1f495477ba848ec62f8ff6e47da54c6f3675",
+      "verified": "2027-01-02"
+    },
+    "cmo:2002:3": {
+      "text": "Prove that for all positive real numbers $a$, $b$ and $c$,\n\n\\[\\frac{a^3}{bc}+\\frac{b^3}{ca}+\\frac{c^3}{ab}\\ge a+b+c,\\]\n\nand determine when equality occurs.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2002.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "3",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2002/3",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "7a10e802c1b7147d27e973451e3c1f495477ba848ec62f8ff6e47da54c6f3675",
+      "verified": "2027-01-02"
+    },
+    "cmo:2002:4": {
+      "text": "Let $\\Gamma$ be a circle with radius $r$. Let $A$ and $B$ be distinct points on $\\Gamma$ such that $AB<\\sqrt{3}r$. Let the circle with centre $B$ and radius $AB$ meet $\\Gamma$ again at $C$. Let $P$ be the point inside $\\Gamma$ such that triangle $ABP$ is equilateral. Finally, let the line $CP$ meet $\\Gamma$ again at $Q$.\n\nProve that $PQ=r$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2002.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "4",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2002/4",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "7a10e802c1b7147d27e973451e3c1f495477ba848ec62f8ff6e47da54c6f3675",
+      "verified": "2027-01-02"
+    },
+    "cmo:2002:5": {
+      "text": "Let $N=\\{0,1,2,\\ldots\\}$. Determine all functions $f:N\\to N$ such that\n\n\\[xf(y)+yf(x)=(x+y)f(x^2+y^2)\\]\n\nfor all $x$ and $y$ in $N$.",
+      "kind": "official",
+      "sourceUrl": "https://cms.math.ca/wp-content/uploads/2019/07/exam2002.pdf",
+      "sourceYear": 2002,
+      "sourceProblem": "5",
+      "sourceFormat": "pdf",
+      "sourceSection": "CMO 2002/5",
+      "sourceLabel": "Official Canadian Mathematical Society CMO problem paper",
+      "sourcePage": 1,
+      "sourceSha256": "7a10e802c1b7147d27e973451e3c1f495477ba848ec62f8ff6e47da54c6f3675",
+      "verified": "2027-01-02"
     }
   }
 }
